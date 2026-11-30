@@ -2,16 +2,16 @@
   "schema": 1,
   "algoVersion": 3,
   "identity": "category|Category:Photographs by Mateusz Malta",
-  "asOf": "2026-11-23T12:32:53.824Z",
+  "asOf": "2026-11-30T13:35:13.115Z",
   "input": {
     "type": "category",
     "title": "Category:Photographs by Mateusz Malta"
   },
   "type": "category",
   "count": 3,
-  "addedThrough": "2026-11-22T08:32:24Z",
+  "addedThrough": "2026-11-29T15:15:42Z",
   "uncapped": true,
-  "scanned": 298,
+  "scanned": 340,
   "pending": [],
   "done": [
     "en:Alasdair Beckett-King",
@@ -70,7 +70,27 @@
     "en:Naomi Ackie",
     "en:Anjali Goswami",
     "en:Sandra Knapp",
-    "en:Tom Scott (presenter)"
+    "en:Tom Scott (presenter)",
+    "en:Alex Clark (journalist)",
+    "en:Andrea Mara",
+    "en:Anne Enright",
+    "en:Caoilinn Hughes",
+    "en:Djamel White",
+    "en:Doireann Ní Ghríofa",
+    "en:Eoin McNamee",
+    "en:Jessica Traynor",
+    "en:Lisa Dwan",
+    "en:Liz Nugent",
+    "en:Louise Kennedy (writer)",
+    "en:Martina Evans",
+    "en:Micheál Ó Conghaile (writer)",
+    "en:Peter Curran (presenter)",
+    "en:Sara Baume",
+    "en:Sinéad Gleeson",
+    "en:Vanessa O'Loughlin",
+    "en:Wendy Erskine",
+    "en:William Keohane",
+    "en:Éilís Ní Dhuibhne"
   ],
   "people": [
     {
@@ -339,7 +359,7 @@
       "qid": "Q17388335",
       "topRev": 1376901927,
       "more": false,
-      "lead": "File:Esther Perel at SXSW London 2026.jpg",
+      "lead": "File:Esther Perel at SXSW London 2026 (cropped).jpg",
       "timeline": [
         {
           "file": "File:Esther Perel at SXSW London 2026.jpg",
@@ -1384,12 +1404,412 @@
           "user": "Strugglehouse"
         }
       ]
+    },
+    {
+      "lang": "en",
+      "article": "Alex Clark (journalist)",
+      "label": "Alex Clark",
+      "qid": "Q22000711",
+      "topRev": 1388568626,
+      "more": false,
+      "lead": "File:Alex Clark in 2026.jpg",
+      "timeline": [
+        {
+          "file": "File:Alex Clark in 2026.jpg",
+          "rev": 1388568626,
+          "ts": "2026-11-28T21:03:30Z",
+          "user": "Landsil"
+        },
+        {
+          "file": "File:Alex clark 2023 1.jpg",
+          "rev": 1387006217,
+          "ts": "2026-11-21T23:38:19Z",
+          "user": "Jouissance414"
+        }
+      ]
+    },
+    {
+      "lang": "en",
+      "article": "Andrea Mara",
+      "label": "Andrea Mara",
+      "qid": "Q134461722",
+      "topRev": 1388689049,
+      "more": false,
+      "lead": "File:Andrea Mara 01.jpg",
+      "timeline": [
+        {
+          "file": "File:Andrea Mara 01.jpg",
+          "rev": 1388689049,
+          "ts": "2026-11-29T13:42:10Z",
+          "user": "Landsil"
+        }
+      ]
+    },
+    {
+      "lang": "en",
+      "article": "Anne Enright",
+      "label": "Anne Enright",
+      "qid": "Q73176",
+      "topRev": 1388688017,
+      "more": true,
+      "lead": "File:Anne Enright in 2026.jpg",
+      "timeline": [
+        {
+          "file": "File:Anne Enright in 2026.jpg",
+          "rev": 1388688017,
+          "ts": "2026-11-29T13:30:07Z",
+          "user": "Landsil"
+        },
+        {
+          "file": "File:Enright Anne koeln literaturhaus 181108.jpg",
+          "rev": 1388461807,
+          "ts": "2026-11-28T08:01:22Z",
+          "user": "GreenC bot"
+        }
+      ]
+    },
+    {
+      "lang": "en",
+      "article": "Caoilinn Hughes",
+      "label": "Caoilinn Hughes",
+      "qid": "Q66013661",
+      "topRev": 1388568562,
+      "more": false,
+      "lead": "File:Caoilinn Hughes in 2026 01.jpg",
+      "timeline": [
+        {
+          "file": "File:Caoilinn Hughes in 2026 01.jpg",
+          "rev": 1388568562,
+          "ts": "2026-11-28T21:03:05Z",
+          "user": "Landsil"
+        },
+        {
+          "file": "File:Caoilinn hughes 8315752.jpg",
+          "rev": 1371654209,
+          "ts": "2026-08-27T17:35:04Z",
+          "user": "Proscribe"
+        },
+        {
+          "file": "File:Caoilinn Hughes.jpg",
+          "rev": 920052351,
+          "ts": "2019-10-07T11:52:40Z",
+          "user": "2001:984:7C4E:1:DDE6:576F:8D6E:6601"
+        }
+      ]
+    },
+    {
+      "lang": "en",
+      "article": "Djamel White",
+      "label": "Djamel White",
+      "qid": "Q141159520",
+      "topRev": 1388688964,
+      "more": false,
+      "lead": "File:Djamel White 01.jpg",
+      "timeline": [
+        {
+          "file": "File:Djamel White 01.jpg",
+          "rev": 1388688964,
+          "ts": "2026-11-29T13:41:21Z",
+          "user": "Landsil"
+        }
+      ]
+    },
+    {
+      "lang": "en",
+      "article": "Doireann Ní Ghríofa",
+      "label": "Doireann Ní Ghríofa",
+      "qid": "Q15494756",
+      "topRev": 1388688192,
+      "more": false,
+      "lead": "File:Doireann Ní Ghríofa in 2026 02.jpg",
+      "timeline": [
+        {
+          "file": "File:Doireann Ní Ghríofa in 2026 02.jpg",
+          "rev": 1388688192,
+          "ts": "2026-11-29T13:32:02Z",
+          "user": "Landsil"
+        }
+      ]
+    },
+    {
+      "lang": "en",
+      "article": "Eoin McNamee",
+      "label": "Eoin McNamee",
+      "qid": "Q5381731",
+      "topRev": 1388688271,
+      "more": false,
+      "lead": "File:Eoin McNamee in 2026.jpg",
+      "timeline": [
+        {
+          "file": "File:Eoin McNamee in 2026.jpg",
+          "rev": 1388688271,
+          "ts": "2026-11-29T13:32:58Z",
+          "user": "Landsil"
+        }
+      ]
+    },
+    {
+      "lang": "en",
+      "article": "Jessica Traynor",
+      "label": "Jessica Traynor",
+      "qid": "Q105465767",
+      "topRev": 1388689158,
+      "more": false,
+      "lead": "File:Jessica Traynor 01.jpg",
+      "timeline": [
+        {
+          "file": "File:Jessica Traynor 01.jpg",
+          "rev": 1388689158,
+          "ts": "2026-11-29T13:43:24Z",
+          "user": "Landsil"
+        }
+      ]
+    },
+    {
+      "lang": "en",
+      "article": "Lisa Dwan",
+      "label": "Lisa Dwan",
+      "qid": "Q1827725",
+      "topRev": 1388697519,
+      "more": false,
+      "lead": "File:Lisa Dwan 01.jpg",
+      "timeline": [
+        {
+          "file": "File:Lisa Dwan 01.jpg",
+          "rev": 1388697519,
+          "ts": "2026-11-29T15:18:49Z",
+          "user": "Landsil"
+        },
+        {
+          "file": "File:lisa dwan 2022 1.jpg",
+          "rev": 1381674793,
+          "ts": "2026-10-24T01:57:19Z",
+          "user": "1isall"
+        },
+        {
+          "file": "File:Tv mystic knights deirdre.jpg",
+          "rev": 831043207,
+          "ts": "2018-03-18T11:45:26Z",
+          "user": "WereSpielChequers"
+        }
+      ]
+    },
+    {
+      "lang": "en",
+      "article": "Liz Nugent",
+      "label": "Liz Nugent",
+      "qid": "Q28869964",
+      "topRev": 1388689377,
+      "more": false,
+      "lead": "File:Liz Nugent 01.jpg",
+      "timeline": [
+        {
+          "file": "File:Liz Nugent 01.jpg",
+          "rev": 1388689377,
+          "ts": "2026-11-29T13:46:04Z",
+          "user": "Landsil"
+        }
+      ]
+    },
+    {
+      "lang": "en",
+      "article": "Louise Kennedy (writer)",
+      "label": "Louise Kennedy",
+      "qid": "Q119134873",
+      "topRev": 1388743093,
+      "more": false,
+      "lead": "File:Louise Kennedy in 2026 01.jpg",
+      "timeline": [
+        {
+          "file": "File:Louise Kennedy in 2026 01.jpg",
+          "rev": 1388743093,
+          "ts": "2026-11-29T22:00:03Z",
+          "user": "PamD"
+        },
+        {
+          "file": "File:Louise Kennedy.jpg",
+          "rev": 1387398230,
+          "ts": "2026-11-23T19:57:48Z",
+          "user": "Haricari"
+        }
+      ]
+    },
+    {
+      "lang": "en",
+      "article": "Martina Evans",
+      "label": "Martina Evans",
+      "qid": "Q107598302",
+      "topRev": 1388689250,
+      "more": false,
+      "lead": "File:Martina Evans 01.jpg",
+      "timeline": [
+        {
+          "file": "File:Martina Evans 01.jpg",
+          "rev": 1388689250,
+          "ts": "2026-11-29T13:44:27Z",
+          "user": "Landsil"
+        }
+      ]
+    },
+    {
+      "lang": "en",
+      "article": "Micheál Ó Conghaile (writer)",
+      "label": "Mícheál Ó Conghaile",
+      "qid": "Q3331520",
+      "topRev": 1388568497,
+      "more": false,
+      "lead": "File:Micheál Ó Conghaile in 2026 01.jpg",
+      "timeline": [
+        {
+          "file": "File:Micheál Ó Conghaile in 2026 01.jpg",
+          "rev": 1388568497,
+          "ts": "2026-11-28T21:02:41Z",
+          "user": "Landsil"
+        }
+      ]
+    },
+    {
+      "lang": "en",
+      "article": "Peter Curran (presenter)",
+      "label": "Peter Curran",
+      "qid": "Q7173483",
+      "topRev": 1388688593,
+      "more": false,
+      "lead": "File:Peter Curran in 2026 01.jpg",
+      "timeline": [
+        {
+          "file": "File:Peter Curran in 2026 01.jpg",
+          "rev": 1388688593,
+          "ts": "2026-11-29T13:36:46Z",
+          "user": "Landsil"
+        },
+        {
+          "file": "File:Peter Curran IMG 0249.jpg",
+          "rev": 1384591451,
+          "ts": "2026-11-09T01:13:48Z",
+          "user": "Christymaybs"
+        },
+        {
+          "file": "File:Peter Curran, November 2024.jpg",
+          "rev": 1262283720,
+          "ts": "2024-12-10T16:15:40Z",
+          "user": "Pretzelles"
+        }
+      ]
+    },
+    {
+      "lang": "en",
+      "article": "Sara Baume",
+      "label": "Sara Baume",
+      "qid": "Q29167923",
+      "topRev": 1388689464,
+      "more": false,
+      "lead": "File:Sara Baume 01.jpg",
+      "timeline": [
+        {
+          "file": "File:Sara Baume 01.jpg",
+          "rev": 1388689464,
+          "ts": "2026-11-29T13:47:15Z",
+          "user": "Landsil"
+        }
+      ]
+    },
+    {
+      "lang": "en",
+      "article": "Sinéad Gleeson",
+      "label": "Sinéad Gleeson",
+      "qid": "Q64936259",
+      "topRev": 1388689563,
+      "more": false,
+      "lead": "File:Sinéad Gleeson 01.jpg",
+      "timeline": [
+        {
+          "file": "File:Sinéad Gleeson 01.jpg",
+          "rev": 1388689563,
+          "ts": "2026-11-29T13:48:34Z",
+          "user": "Landsil"
+        }
+      ]
+    },
+    {
+      "lang": "en",
+      "article": "Vanessa O'Loughlin",
+      "label": "Vanessa Fox O'Loughlin",
+      "qid": "Q21063251",
+      "topRev": 1388690600,
+      "more": false,
+      "lead": "File:Vanessa O'Loughlin 01.jpg",
+      "timeline": [
+        {
+          "file": "File:Vanessa O'Loughlin 01.jpg",
+          "rev": 1388690600,
+          "ts": "2026-11-29T14:01:40Z",
+          "user": "Landsil"
+        }
+      ]
+    },
+    {
+      "lang": "en",
+      "article": "Wendy Erskine",
+      "label": "Wendy Erskine",
+      "qid": "Q135225559",
+      "topRev": 1388830900,
+      "more": false,
+      "lead": "File:Wendy Erskine in 2026 02.jpg",
+      "timeline": [
+        {
+          "file": "File:Wendy Erskine in 2026 02.jpg",
+          "rev": 1388830900,
+          "ts": "2026-11-30T09:23:30Z",
+          "user": "FictionWitch"
+        },
+        {
+          "file": "File:wendy erskine 2023 1.jpg",
+          "rev": 1369784164,
+          "ts": "2026-08-17T03:38:31Z",
+          "user": "Ser Amantio di Nicolao"
+        }
+      ]
+    },
+    {
+      "lang": "en",
+      "article": "William Keohane",
+      "label": "William Keohane",
+      "qid": "Q116920199",
+      "topRev": 1388690353,
+      "more": false,
+      "lead": "File:William Keohane 01.jpg",
+      "timeline": [
+        {
+          "file": "File:William Keohane 01.jpg",
+          "rev": 1388690353,
+          "ts": "2026-11-29T13:58:59Z",
+          "user": "Landsil"
+        }
+      ]
+    },
+    {
+      "lang": "en",
+      "article": "Éilís Ní Dhuibhne",
+      "label": "Éilís Ní Dhuibhne",
+      "qid": "Q8078168",
+      "topRev": 1388568450,
+      "more": false,
+      "lead": "File:Éilís Ní Dhuibhne in 2026 01.jpg",
+      "timeline": [
+        {
+          "file": "File:Éilís Ní Dhuibhne in 2026 01.jpg",
+          "rev": 1388568450,
+          "ts": "2026-11-28T21:02:20Z",
+          "user": "Landsil"
+        }
+      ]
     }
   ],
   "depth": 1,
   "bg": {
     "lastFull": "2026-11-01T09:08:12.737Z",
-    "lastRun": "2026-11-23T12:32:53.824Z",
+    "lastRun": "2026-11-30T13:35:13.115Z",
     "lastMode": "new"
   }
 }
