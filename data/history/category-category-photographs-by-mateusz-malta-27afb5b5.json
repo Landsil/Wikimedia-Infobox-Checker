@@ -2,16 +2,16 @@
   "schema": 1,
   "algoVersion": 3,
   "identity": "category|Category:Photographs by Mateusz Malta",
-  "asOf": "2026-11-30T13:35:13.115Z",
+  "asOf": "2026-12-01T19:06:00.103Z",
   "input": {
     "type": "category",
     "title": "Category:Photographs by Mateusz Malta"
   },
   "type": "category",
   "count": 3,
-  "addedThrough": "2026-11-29T15:15:42Z",
+  "addedThrough": "2026-11-30T16:07:58Z",
   "uncapped": true,
-  "scanned": 340,
+  "scanned": 341,
   "pending": [],
   "done": [
     "en:Alasdair Beckett-King",
@@ -618,7 +618,7 @@
       "qid": "Q4354675",
       "topRev": 1379464474,
       "more": false,
-      "lead": "File:Luke Roberts at ComicCon 2026.jpg",
+      "lead": "File:Luke Roberts at ComicCon 2026 (cropped).jpg",
       "timeline": [
         {
           "file": "File:Luke Roberts at ComicCon 2026.jpg",
@@ -1808,8 +1808,8 @@
   ],
   "depth": 1,
   "bg": {
-    "lastFull": "2026-11-01T09:08:12.737Z",
-    "lastRun": "2026-11-30T13:35:13.115Z",
-    "lastMode": "new"
+    "lastFull": "2026-12-01T19:06:00.102Z",
+    "lastRun": "2026-12-01T19:06:00.102Z",
+    "lastMode": "full"
   }
 }
