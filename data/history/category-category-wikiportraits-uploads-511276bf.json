@@ -2,19 +2,19 @@
   "schema": 1,
   "algoVersion": 3,
   "identity": "category|Category:WikiPortraits uploads",
-  "asOf": "2026-11-30T13:46:41.809Z",
+  "asOf": "2026-12-01T19:59:15.532Z",
   "input": {
     "type": "category",
     "title": "Category:WikiPortraits uploads"
   },
   "type": "category",
   "count": 3,
-  "addedThrough": "2026-11-30T11:56:48Z",
+  "addedThrough": "2026-12-01T19:05:54Z",
   "exclude": [
     "Category:WikiPortraits photos of animals"
   ],
   "uncapped": true,
-  "scanned": 138959,
+  "scanned": 139350,
   "pending": [],
   "done": [
     "fr:Laurène Marx",
@@ -9872,7 +9872,142 @@
     "en:Yunus Akgün",
     "en:Arnar Freyr Arnarsson",
     "en:Emil Bergholt",
-    "en:Simon Möller"
+    "en:Simon Möller",
+    "en:Andrea Trinchieri",
+    "en:Damien Inglis",
+    "en:David DiLeo",
+    "en:Georgios Dedas",
+    "en:Georgios Tsiaras",
+    "en:Kyle Alexander",
+    "en:Luka Mitrović",
+    "en:Mateusz Ponitka",
+    "en:Nasos Bazinas",
+    "en:Leo Ajkic",
+    "en:Saliha Şahin",
+    "en:Joseph Osmundson",
+    "en:Jaden Greathouse",
+    "en:Nolan James Jr.",
+    "en:Jerome Bettis Jr.",
+    "en:Jonaz Walton",
+    "en:Anoyd",
+    "en:Camila Fernández",
+    "en:Federico Vindver",
+    "en:Milo J",
+    "en:Tatool",
+    "en:Silvana Estrada",
+    "en:Trueno (rapper)",
+    "en:Harvey Mason Jr.",
+    "de:Tamara Flores",
+    "ca:Violeta Hódar",
+    "en:Joaquina (musician)",
+    "es:Catalina García",
+    "es:Aria Vega",
+    "pt:Mosquito (cantor)",
+    "es:Juan Pablo Vega",
+    "en:Marcos Witt",
+    "en:Yami Safdie",
+    "en:Leiva (singer)",
+    "es:Salomé Limón",
+    "en:Xande de Pilares",
+    "en:Ender Thomas",
+    "en:Anitta (singer)",
+    "en:Bia Ferreira",
+    "en:Yerai Cortés",
+    "en:Maye (singer)",
+    "en:Debi Nova",
+    "en:Roselyn Sánchez",
+    "en:Camila Cabello",
+    "en:PJ Sin Suela",
+    "en:Raquel Sofía",
+    "en:Vivir Quintana",
+    "en:Rosalía",
+    "en:Raniero Palm",
+    "en:Daddy Yankee",
+    "en:Greeicy",
+    "en:Lenny Tavárez",
+    "en:Emilia Dides",
+    "en:Kevin Aguilar (singer)",
+    "en:Nicolle Horbath",
+    "en:Carlos Ponce",
+    "en:Amara La Negra",
+    "en:Ovy on the Drums",
+    "es:Emmanuel Horvilleur",
+    "en:Daniela di Giacomo",
+    "en:Emilio Osorio",
+    "en:Clarissa Molina",
+    "en:Francisca Valenzuela",
+    "en:Isadora Sofia Figueroa",
+    "es:La Granja del Borrego",
+    "en:Ami Rodríguez",
+    "en:Valentina Ferrer",
+    "en:Mon Laferte",
+    "en:Kristen Broady",
+    "ro:Adrian Văncică",
+    "en:Aleksandar Đorđević",
+    "it:Alessandro Aronadio",
+    "en:Allen Covert",
+    "es:Ana Karina Olaya",
+    "en:Angelina Anderson",
+    "it:Annamarie Dodson",
+    "en:Ariana Grande",
+    "en:Asim Waqif",
+    "en:Ayça Aykaç",
+    "fr:Bamby",
+    "en:Beth Ann Fennelly",
+    "en:Elfie Donnelly",
+    "en:Brie Bella",
+    "en:Bryce Wettstein",
+    "en:Carla Gugino",
+    "fr:Carolina Bianchi",
+    "pt:Carolina Leite",
+    "en:Caroline Gueye",
+    "it:Cheickh Niang",
+    "en:Christine Vachon",
+    "en:Conan Gray",
+    "en:Danko Jones (musician)",
+    "fy:Daphne Wellens",
+    "en:Diaris Pérez",
+    "en:Edgaras Ulanovas",
+    "en:Ege Melisa Bükmen",
+    "ru:Пипунырова, Екатерина Викторовна",
+    "en:Emil Kheri Imsgard",
+    "en:Erik Palladino",
+    "en:Faretta (model)",
+    "en:Gijs Naber",
+    "en:Giorgos Fillios",
+    "en:Henrik Jakobsen (handballer)",
+    "en:Dawn Song",
+    "en:India Pagán",
+    "en:James Sands",
+    "en:Ke Huy Quan",
+    "en:Kehlani",
+    "en:Keon Thompson",
+    "en:Kevin Gulliksen",
+    "en:Marine Fauthoux",
+    "de:Marleen Valien",
+    "en:Marquesha Davis",
+    "fr:Maxence Lemoine",
+    "fr:Neftali Difuidi",
+    "en:Wiaan Mulder",
+    "en:Richard Illingworth",
+    "en:Ramla Ali",
+    "en:Ron Wasserman",
+    "en:Russell Tovey",
+    "tr:Rüzgar Fenemen",
+    "fr:Sam Alajiki",
+    "it:Saverio Santangelo",
+    "da:Mikael Rieks",
+    "en:Pepa Blanes",
+    "ca:Sandra Sánchez",
+    "en:Raumesh Akbari",
+    "en:Siang Lu",
+    "en:Tomas Masiulis",
+    "en:Travis Scott",
+    "fr:Tymu Chenery",
+    "en:Ulrich Köhler (director)",
+    "de:Vincho Nchogu",
+    "tr:Yahya Başaran",
+    "en:Zooey Deschanel"
   ],
   "people": [
     {
@@ -68756,15 +68891,22 @@
       "article": "Richie Follin",
       "label": "Richie Follin",
       "qid": "Q28540593",
-      "topRev": 1368066551,
+      "topRev": 1389083353,
       "more": false,
-      "lead": "File:Richie James Follin at SIFF 2026.jpg",
+      "lead": "File:Richie James Follin.jpg",
+      "outside": true,
       "timeline": [
         {
+          "file": "File:Richie James Follin.jpg",
+          "rev": 1389083353,
+          "ts": "2026-12-01T18:36:59Z",
+          "user": "Richiefollinwikiedit"
+        },
+        {
           "file": "File:Richie James Follin at SIFF 2026.jpg",
-          "rev": 1368066551,
-          "ts": "2026-08-06T20:42:00Z",
-          "user": "HendrixGarfield"
+          "rev": 1389078564,
+          "ts": "2026-12-01T18:03:07Z",
+          "user": "CheeseAndJamSamdwich"
         },
         {
           "file": "File:Richie James Follin.jpg",
@@ -72166,15 +72308,16 @@
       "article": "Katherine Devlin",
       "label": "Katherine Devlin",
       "qid": "Q119654589",
-      "topRev": 1386273973,
+      "topRev": 1388868348,
       "more": false,
-      "lead": "File:Katherine Devlin at BAFTAs 2026 03.jpg",
+      "lead": null,
+      "outside": true,
       "timeline": [
         {
           "file": "File:Katherine Devlin at BAFTAs 2026 03.jpg",
-          "rev": 1382909625,
-          "ts": "2026-10-30T23:28:23Z",
-          "user": "~2026-58186-42"
+          "rev": 1388868271,
+          "ts": "2026-11-30T16:10:45Z",
+          "user": "~2026-61878-46"
         },
         {
           "file": "File:Katherine Devlin NY paparazzi.jpg",
@@ -87065,27 +87208,27 @@
       "article": "Jim Starlin",
       "label": "Jim Starlin",
       "qid": "Q1376982",
-      "topRev": 1371585253,
+      "topRev": 1388882265,
       "more": false,
-      "lead": "File:Jim Starlin at Galaxy Con Richmond (cropped).jpg",
+      "lead": "File:Jim Starlin at GalaxyCon Oklahoma City, May, 22, 2026-2.jpg",
       "timeline": [
         {
+          "file": "File:Jim Starlin at GalaxyCon Oklahoma City, May, 22, 2026-2.jpg",
+          "rev": 1388882265,
+          "ts": "2026-11-30T18:07:09Z",
+          "user": "Npgeek73"
+        },
+        {
           "file": "File:Jim Starlin at Galaxy Con Richmond (cropped).jpg",
-          "rev": 1371585253,
-          "ts": "2026-08-27T06:49:56Z",
-          "user": "AnomieBOT"
+          "rev": 1387127616,
+          "ts": "2026-11-22T18:07:33Z",
+          "user": "ZackBot"
         },
         {
           "file": "File:Jim Starlin by Gage Skidmore.jpg",
           "rev": 1342822169,
           "ts": "2026-03-10T21:35:02Z",
           "user": "Zxcvbnm"
-        },
-        {
-          "file": "File:4.29.18JimStarlinByLuigiNovi1.jpg",
-          "rev": 1045489188,
-          "ts": "2021-09-20T20:26:37Z",
-          "user": "2601:188:C502:7F50:CDB2:7FE3:4BE2:B5C8"
         }
       ]
     },
@@ -88979,27 +89122,27 @@
       "article": "Jack Champion",
       "label": "Jack Champion",
       "qid": "Q65966450",
-      "topRev": 1375534822,
+      "topRev": 1389074572,
       "more": false,
-      "lead": "File:Jack Champion at the 53rd Saturn Awards 02.jpg",
+      "lead": "File:Jack Champion at 53rd Saturn Awards 2026-04.jpg",
       "timeline": [
         {
+          "file": "File:Jack Champion at 53rd Saturn Awards 2026-04.jpg",
+          "rev": 1389074572,
+          "ts": "2026-12-01T17:40:28Z",
+          "user": "Adriannoberto2002"
+        },
+        {
           "file": "File:Jack Champion at the 53rd Saturn Awards 02.jpg",
-          "rev": 1375534822,
-          "ts": "2026-09-18T11:15:13Z",
-          "user": "Theys York 2"
+          "rev": 1386030107,
+          "ts": "2026-11-16T13:52:01Z",
+          "user": "~2026-57962-98"
         },
         {
           "file": "File:Jack Champion at 53rd Saturn Awards 2026-03.jpg",
           "rev": 1347987799,
           "ts": "2026-04-10T00:49:01Z",
           "user": "Nicole jeisiisndnddidisndj"
-        },
-        {
-          "file": "File:Jack Champion 2025 06.jpg",
-          "rev": 1342543603,
-          "ts": "2026-03-09T15:05:37Z",
-          "user": "~2026-14859-90"
         }
       ]
     },
@@ -136318,27 +136461,28 @@
       "article": "Francis Ford Coppola",
       "label": "Francis Ford Coppola",
       "qid": "Q56094",
-      "topRev": 1379369146,
+      "topRev": 1388914232,
       "more": false,
-      "lead": "File:Lena Herzog Francis Ford Coppola Wernder Herzog Venice Film Festival (cropped).jpg",
+      "lead": "File:Francis Ford Coppola on December 8, 2024 in the White House Oval Office (cropped).jpg",
+      "outside": true,
       "timeline": [
         {
+          "file": "File:Francis Ford Coppola on December 8, 2024 in the White House Oval Office (cropped).jpg",
+          "rev": 1388914232,
+          "ts": "2026-11-30T21:50:35Z",
+          "user": "Ackiwoman"
+        },
+        {
           "file": "File:Lena Herzog Francis Ford Coppola Wernder Herzog Venice Film Festival (cropped).jpg",
-          "rev": 1379369146,
-          "ts": "2026-10-09T15:23:01Z",
-          "user": "NatGertler"
+          "rev": 1385051647,
+          "ts": "2026-11-11T16:47:19Z",
+          "user": "Celjski Grad"
         },
         {
           "file": "File:Francis Ford Coppola on December 8, 2024 in the White House Oval Office (cropped).jpg",
           "rev": 1362821051,
           "ts": "2026-07-06T11:47:17Z",
           "user": "AUC2012"
-        },
-        {
-          "file": "File:https://www.tft.ucla.edu/app/uploads/2023/04/francis-ford-coppola.jpg",
-          "rev": 1334973593,
-          "ts": "2026-01-26T17:38:35Z",
-          "user": "Aloor-ulm"
         }
       ]
     },
@@ -168909,7 +169053,6 @@
       "topRev": 1385988300,
       "more": false,
       "lead": "File:27th Latin GRAMMY Awards - Red Carpet 0127 -Jorge Drexler.jpg",
-      "outside": true,
       "timeline": [
         {
           "file": "File:27th Latin GRAMMY Awards - Red Carpet 0127 -Jorge Drexler.jpg",
@@ -181749,27 +181892,27 @@
       "article": "Angelina Jolie",
       "label": "Angelina Jolie",
       "qid": "Q13909",
-      "topRev": 1380427666,
+      "topRev": 1389001736,
       "more": false,
-      "lead": "File:Angelina Jolie-643531 (cropped).jpg",
+      "lead": "File:Angelina Jolie at the 2024 Toronto International Film Festival (cropped).jpg",
       "timeline": [
         {
+          "file": "File:Angelina Jolie at the 2024 Toronto International Film Festival (cropped).jpg",
+          "rev": 1389001736,
+          "ts": "2026-12-01T07:58:37Z",
+          "user": "Amit.li0"
+        },
+        {
           "file": "File:Angelina Jolie-643531 (cropped).jpg",
-          "rev": 1380427666,
-          "ts": "2026-10-15T17:31:55Z",
-          "user": "KyleBYerrick"
+          "rev": 1388534558,
+          "ts": "2026-11-28T17:31:02Z",
+          "user": "GreenC bot"
         },
         {
           "file": "File:Angelina Jolie at the 2024 Toronto International Film Festival (cropped).jpg",
           "rev": 1380006381,
           "ts": "2026-10-13T06:04:09Z",
           "user": "Amit.li0"
-        },
-        {
-          "file": "File:Angelina Jolie-643531 (cropped).jpg",
-          "rev": 1378282547,
-          "ts": "2026-10-03T20:27:58Z",
-          "user": "GreyZoneLife"
         }
       ]
     },
@@ -194285,26 +194428,26 @@
       "article": "Marcquise Reed",
       "label": "Marcquise Reed",
       "qid": "Q51923601",
-      "topRev": 1377077289,
+      "topRev": 1389043680,
       "more": false,
-      "lead": "File:Marcquise Reed 0 Trabzonspor MB TBSL 20260419 (4).jpg",
+      "lead": "File:Marcquise Reed 0 Bahçeşehir Koleji SK TBSL 20260927 (2) (cropped).JPG",
       "timeline": [
         {
+          "file": "File:Marcquise Reed 0 Bahçeşehir Koleji SK TBSL 20260927 (2) (cropped).JPG",
+          "rev": 1389043680,
+          "ts": "2026-12-01T13:26:58Z",
+          "user": "Zafer"
+        },
+        {
           "file": "File:Marcquise Reed 0 Trabzonspor MB TBSL 20260419 (4).jpg",
-          "rev": 1377077289,
-          "ts": "2026-09-27T19:57:38Z",
-          "user": "Erincoktem"
+          "rev": 1385794704,
+          "ts": "2026-11-15T06:29:35Z",
+          "user": "ZackBot"
         },
         {
           "file": "File:Marcquise Reed 0 Tofaş SK TBSL 20250106 (1).jpg",
           "rev": 1353642414,
           "ts": "2026-05-11T14:08:18Z",
-          "user": "Erincoktem"
-        },
-        {
-          "file": "File:Marcquise Reed Clemson (half bust).jpg",
-          "rev": 1292808506,
-          "ts": "2025-05-28T23:02:54Z",
           "user": "Erincoktem"
         }
       ]
@@ -200167,7 +200310,7 @@
       "qid": "Q112650425",
       "topRev": 1383263089,
       "more": false,
-      "lead": "File:Vita Akimova 22 Galatasaray WV TWVL 20261018 (2).JPG",
+      "lead": "File:Vita Akimova 22 Galatasaray WV TWVL 20261018 (2) (cropped).JPG",
       "timeline": [
         {
           "file": "File:Vita Akimova 22 Galatasaray WV TWVL 20261018 (2).JPG",
@@ -208254,27 +208397,27 @@
       "article": "Arina Fedorovtseva",
       "label": "Arina Fedorovtseva",
       "qid": "Q106857085",
-      "topRev": 1363181987,
+      "topRev": 1388999992,
       "more": false,
-      "lead": "File:Arina Fedorovtseva 10 Fenerbahçe WV TWVL 20260416 (9).jpg",
+      "lead": "File:Arina Fedorovtseva 10 Fenerbahçe WV TWVL 20261025 (1) (cropped).JPG",
       "timeline": [
         {
+          "file": "File:Arina Fedorovtseva 10 Fenerbahçe WV TWVL 20261025 (1) (cropped).JPG",
+          "rev": 1388999992,
+          "ts": "2026-12-01T07:46:17Z",
+          "user": "Zafer"
+        },
+        {
           "file": "File:Arina Fedorovtseva 10 Fenerbahçe WV TWVL 20260416 (9).jpg",
-          "rev": 1363181987,
-          "ts": "2026-07-08T15:45:26Z",
-          "user": "Luffyomi"
+          "rev": 1383689613,
+          "ts": "2026-11-04T04:59:27Z",
+          "user": "~2026-58474-21"
         },
         {
           "file": "File:Arina Fedorovtseva, 2025.jpg",
           "rev": 1347833083,
           "ts": "2026-04-09T02:36:56Z",
           "user": "Wooze"
-        },
-        {
-          "file": "File:Arina Fedorovtseva in 2020 - 01 (cropped).jpg",
-          "rev": 1347430321,
-          "ts": "2026-04-06T17:28:07Z",
-          "user": "Maniakilljoy97"
         }
       ]
     },
@@ -222345,7 +222488,7 @@
       "qid": "Q4354675",
       "topRev": 1379464474,
       "more": false,
-      "lead": "File:Luke Roberts at ComicCon 2026.jpg",
+      "lead": "File:Luke Roberts at ComicCon 2026 (cropped).jpg",
       "timeline": [
         {
           "file": "File:Luke Roberts at ComicCon 2026.jpg",
@@ -223144,7 +223287,7 @@
       "qid": "Q108203260",
       "topRev": 1382205393,
       "more": false,
-      "lead": "File:Olivia Nelson-Ododa 9 Galatasaray WB TKBSL 20261025 (5).JPG",
+      "lead": "File:Olivia Nelson-Ododa 9 Galatasaray WB TKBSL 20261025 (5) (cropped).JPG",
       "timeline": [
         {
           "file": "File:Olivia Nelson-Ododa 9 Galatasaray WB TKBSL 20261025 (5).JPG",
@@ -224907,27 +225050,27 @@
       "article": "Alen Smailagić",
       "label": "Alen Smailagić",
       "qid": "Q61787946",
-      "topRev": 1382206415,
+      "topRev": 1389023762,
       "more": false,
-      "lead": "File:Alen Smailagić 9 Galatasaray MB TBSL 20261012 (7).JPG",
+      "lead": "File:Alen Smailagić 9 Galatasaray MB TBSL 20261012 (9) (cropped).JPG",
       "timeline": [
         {
+          "file": "File:Alen Smailagić 9 Galatasaray MB TBSL 20261012 (9) (cropped).JPG",
+          "rev": 1389023762,
+          "ts": "2026-12-01T10:27:50Z",
+          "user": "Zafer"
+        },
+        {
           "file": "File:Alen Smailagić 9 Galatasaray MB TBSL 20261012 (7).JPG",
-          "rev": 1382206415,
-          "ts": "2026-10-27T08:10:09Z",
-          "user": "Ozanozan"
+          "rev": 1386772545,
+          "ts": "2026-11-20T13:56:30Z",
+          "user": "InternetArchiveBot"
         },
         {
           "file": "File:Alen Smailagić 18 BC Žalgiris EuroLeague 20250117 (5).jpg",
           "rev": 1377005009,
           "ts": "2026-09-27T11:21:29Z",
           "user": "Erincoktem"
-        },
-        {
-          "file": "File:Alen Smailagić na utakmici između KK Budućnost i KK Partizan, 21. 4. 2023 (cropped).jpg",
-          "rev": 1278487230,
-          "ts": "2025-03-02T19:32:56Z",
-          "user": "Konepe123"
         }
       ]
     },
@@ -235411,7 +235554,7 @@
       "qid": "Q104217167",
       "topRev": 1383263347,
       "more": false,
-      "lead": "File:İlkin Aydın 2 Galatasaray WV TWVL 20261018 (3).JPG",
+      "lead": "File:İlkin Aydın 2 Galatasaray WV TWVL 20261018 (3) (cropped).JPG",
       "timeline": [
         {
           "file": "File:İlkin Aydın 2 Galatasaray WV TWVL 20261018 (3).JPG",
@@ -239318,12 +239461,3051 @@
           "user": null
         }
       ]
+    },
+    {
+      "lang": "en",
+      "article": "Andrea Trinchieri",
+      "label": "Andrea Trinchieri",
+      "qid": "Q1532469",
+      "topRev": 1389037803,
+      "more": false,
+      "lead": "File:Andrea Trinchieri PAOK BC Eurocup 20261027 (2) (cropped).JPG",
+      "timeline": [
+        {
+          "file": "File:Andrea Trinchieri PAOK BC Eurocup 20261027 (2) (cropped).JPG",
+          "rev": 1389037803,
+          "ts": "2026-12-01T12:34:07Z",
+          "user": "Zafer"
+        },
+        {
+          "file": "File:Andrea Trinchieri BC Žalgiris EuroLeague 20250117 (2) (cropped).jpg",
+          "rev": 1386058115,
+          "ts": "2026-11-16T17:55:07Z",
+          "user": "GreenC bot"
+        },
+        {
+          "file": "File:Andrea Trinchieri BC Žalgiris EuroLeague 20250117 (1).jpg",
+          "rev": 1343020621,
+          "ts": "2026-03-11T20:34:13Z",
+          "user": "~2026-15593-97"
+        }
+      ]
+    },
+    {
+      "lang": "en",
+      "article": "Damien Inglis",
+      "label": "Damien Inglis",
+      "qid": "Q16236789",
+      "topRev": 1389044631,
+      "more": false,
+      "lead": "File:Damien Inglis 7 Bahçeşehir Koleji SK Eurocup 20261027 (2) (cropped).JPG",
+      "timeline": [
+        {
+          "file": "File:Damien Inglis 7 Bahçeşehir Koleji SK Eurocup 20261027 (2) (cropped).JPG",
+          "rev": 1389044631,
+          "ts": "2026-12-01T13:38:27Z",
+          "user": "Zafer"
+        },
+        {
+          "file": "File:Damien Inglis Roanne.jpg",
+          "rev": 1385761446,
+          "ts": "2026-11-15T02:45:59Z",
+          "user": "ZackBot"
+        },
+        {
+          "file": "File:Damien Inglis (2).jpg",
+          "rev": 636842573,
+          "ts": "2014-12-06T03:48:26Z",
+          "user": "Kwamikagami"
+        }
+      ]
+    },
+    {
+      "lang": "en",
+      "article": "David DiLeo",
+      "label": "David DiLeo",
+      "qid": "Q96830820",
+      "topRev": 1389045836,
+      "more": false,
+      "lead": "File:David DiLeo 51 Bahçeşehir Koleji SK Eurocup 20261027 (2) (cropped).JPG",
+      "timeline": [
+        {
+          "file": "File:David DiLeo 51 Bahçeşehir Koleji SK Eurocup 20261027 (2) (cropped).JPG",
+          "rev": 1389045836,
+          "ts": "2026-12-01T13:50:09Z",
+          "user": "Zafer"
+        },
+        {
+          "file": "File:David DiLeo 2.jpg",
+          "rev": 1385806321,
+          "ts": "2026-11-15T08:16:54Z",
+          "user": "ZackBot"
+        },
+        {
+          "file": "File:David DiLeo.jpg",
+          "rev": 1043770315,
+          "ts": "2021-09-11T22:08:43Z",
+          "user": "2601:249:8680:1C70:8458:B805:B15D:9AA7"
+        }
+      ]
+    },
+    {
+      "lang": "en",
+      "article": "Georgios Dedas",
+      "label": "Giorgos Dedas",
+      "qid": "Q3390389",
+      "topRev": 1389041640,
+      "more": false,
+      "lead": "File:Georgios Dedas PAOK BC Eurocup 20261027 (1) (cropped).JPG",
+      "timeline": [
+        {
+          "file": "File:Georgios Dedas PAOK BC Eurocup 20261027 (1) (cropped).JPG",
+          "rev": 1389041640,
+          "ts": "2026-12-01T13:06:41Z",
+          "user": "Zafer"
+        },
+        {
+          "file": "File:GDedas.jpg",
+          "rev": 1385746162,
+          "ts": "2026-11-15T01:27:01Z",
+          "user": "ZackBot"
+        }
+      ]
+    },
+    {
+      "lang": "en",
+      "article": "Georgios Tsiaras",
+      "label": "Giorgos Tsiaras",
+      "qid": "Q2838055",
+      "topRev": 1389041201,
+      "more": false,
+      "lead": "File:Georgios Tsiaras PAOK BC Eurocup 20261027 (1) (cropped).JPG",
+      "timeline": [
+        {
+          "file": "File:Georgios Tsiaras PAOK BC Eurocup 20261027 (1) (cropped).JPG",
+          "rev": 1389041201,
+          "ts": "2026-12-01T13:03:08Z",
+          "user": "Zafer"
+        },
+        {
+          "file": "File:http://resources.sport-fm.gr/supersportFM/images/news/15/08/24/153447.jpg",
+          "rev": 1221227658,
+          "ts": "2024-04-28T17:15:45Z",
+          "user": "Erincoktem"
+        },
+        {
+          "file": "File:http://3.bp.blogspot.com/ X19eSJiaG18/SJjNdXyfqeI/AAAAAAAAB84/H8Q5ENB35to/s320/tsiaras.jpg",
+          "rev": 312970841,
+          "ts": "2009-09-10T11:21:35Z",
+          "user": "Mrharisgr"
+        }
+      ]
+    },
+    {
+      "lang": "en",
+      "article": "Kyle Alexander",
+      "label": "Kyle Alexander",
+      "qid": "Q69418107",
+      "topRev": 1389042684,
+      "more": false,
+      "lead": "File:Kyle Alexander 8 PAOK BC Eurocup 20261027 (1) (cropped).JPG",
+      "timeline": [
+        {
+          "file": "File:Kyle Alexander 8 PAOK BC Eurocup 20261027 (1) (cropped).JPG",
+          "rev": 1389042684,
+          "ts": "2026-12-01T13:15:43Z",
+          "user": "Zafer"
+        },
+        {
+          "file": "File:2023-08-09 Deutschland gegen Kanada (Basketball-Länderspiel) by Sandro Halank–018.jpg",
+          "rev": 1385803169,
+          "ts": "2026-11-15T07:53:44Z",
+          "user": "ZackBot"
+        },
+        {
+          "file": "File:Kyle Alexander.jpg",
+          "rev": 1168676865,
+          "ts": "2023-08-04T08:17:59Z",
+          "user": "Erincoktem"
+        }
+      ]
+    },
+    {
+      "lang": "en",
+      "article": "Luka Mitrović",
+      "label": "Luka Mitrović",
+      "qid": "Q6701616",
+      "topRev": 1389047088,
+      "more": false,
+      "lead": "File:Luka Mitrović 99 Bahçeşehir Koleji SK Eurocup 20261027 (5) (cropped).JPG",
+      "timeline": [
+        {
+          "file": "File:Luka Mitrović 99 Bahçeşehir Koleji SK Eurocup 20261027 (5) (cropped).JPG",
+          "rev": 1389047088,
+          "ts": "2026-12-01T14:02:39Z",
+          "user": "Zafer"
+        },
+        {
+          "file": "File:2022-11-22 ALBA Berlin gegen KK Crvena zvezda (EuroLeague 2022-23) by Sandro Halank–045.jpg",
+          "rev": 1385750170,
+          "ts": "2026-11-15T01:50:02Z",
+          "user": "ZackBot"
+        },
+        {
+          "file": "File:Luka Mitrović.JPG",
+          "rev": 1109879024,
+          "ts": "2022-09-12T10:14:05Z",
+          "user": "Citation bot"
+        }
+      ]
+    },
+    {
+      "lang": "en",
+      "article": "Mateusz Ponitka",
+      "label": "Mateusz Ponitka",
+      "qid": "Q245948",
+      "topRev": 1389050198,
+      "more": false,
+      "lead": "File:Mateusz Ponitka 38 Bahçeşehir Koleji SK Eurocup 20261027 (2) (cropped).JPG",
+      "timeline": [
+        {
+          "file": "File:Mateusz Ponitka 38 Bahçeşehir Koleji SK Eurocup 20261027 (2) (cropped).JPG",
+          "rev": 1389050198,
+          "ts": "2026-12-01T14:29:13Z",
+          "user": "Zafer"
+        },
+        {
+          "file": "File:Mateusz Ponitka 20 Bahçeşehir Koleji SK TBSL 20241011 (1) (cropped).jpg",
+          "rev": 1385764814,
+          "ts": "2026-11-15T03:05:56Z",
+          "user": "ZackBot"
+        },
+        {
+          "file": "File:EuroBasket 2017 Finland vs Poland 22.jpg",
+          "rev": 1249121606,
+          "ts": "2024-10-03T08:36:54Z",
+          "user": "NalydWorldwide"
+        }
+      ]
+    },
+    {
+      "lang": "en",
+      "article": "Nasos Bazinas",
+      "label": "Nasos Bazinas",
+      "qid": "Q106610998",
+      "topRev": 1389050983,
+      "more": false,
+      "lead": "File:Nasos Bazinas 77 PAOK BC Eurocup 20261027 (8) (cropped).JPG",
+      "timeline": [
+        {
+          "file": "File:Nasos Bazinas 77 PAOK BC Eurocup 20261027 (8) (cropped).JPG",
+          "rev": 1389050983,
+          "ts": "2026-12-01T14:37:53Z",
+          "user": "Zafer"
+        }
+      ]
+    },
+    {
+      "lang": "en",
+      "article": "Leo Ajkic",
+      "label": "Leo Ajkic",
+      "qid": "Q11983743",
+      "topRev": 1389035383,
+      "more": false,
+      "lead": "File:Leo Ajkic True Crime Festival Arendal Norway 2026-13.jpg",
+      "timeline": [
+        {
+          "file": "File:Leo Ajkic True Crime Festival Arendal Norway 2026-13.jpg",
+          "rev": 1389035383,
+          "ts": "2026-12-01T12:14:58Z",
+          "user": "Arjayay"
+        },
+        {
+          "file": "File:Leo Ajkic.jpg",
+          "rev": 1376137369,
+          "ts": "2026-09-22T07:38:06Z",
+          "user": "FlammableBot"
+        }
+      ]
+    },
+    {
+      "lang": "en",
+      "article": "Saliha Şahin",
+      "label": "Saliha Şahin",
+      "qid": "Q65950006",
+      "topRev": 1389029945,
+      "more": false,
+      "lead": "File:Saliha Sahin 16 Fenerbahçe WV TWVL 20261004 (1) (cropped).JPG",
+      "timeline": [
+        {
+          "file": "File:Saliha Sahin 16 Fenerbahçe WV TWVL 20261004 (1) (cropped).JPG",
+          "rev": 1389029945,
+          "ts": "2026-12-01T11:28:00Z",
+          "user": "Zafer"
+        },
+        {
+          "file": "File:Saliha Şahin 6 Beşiktaş WV TWVL 20241019 (2).jpg",
+          "rev": 1388058363,
+          "ts": "2026-11-26T12:50:44Z",
+          "user": "LionmerterTHE"
+        },
+        {
+          "file": "File:Saliha Sahin (3).jpg",
+          "rev": 1336537811,
+          "ts": "2026-02-04T10:05:01Z",
+          "user": "CeeGee"
+        }
+      ]
+    },
+    {
+      "lang": "en",
+      "article": "Joseph Osmundson",
+      "label": "Joseph Osmundson",
+      "qid": "Q54954705",
+      "topRev": 1388950971,
+      "more": false,
+      "lead": "File:Joseph Osmundson at the 2026 National Book Awards Finalist Reading (cropped).jpg",
+      "timeline": [
+        {
+          "file": "File:Joseph Osmundson at the 2026 National Book Awards Finalist Reading (cropped).jpg",
+          "rev": 1388950971,
+          "ts": "2026-12-01T02:09:10Z",
+          "user": "Dodoeggs"
+        }
+      ]
+    },
+    {
+      "lang": "en",
+      "article": "Jaden Greathouse",
+      "label": "Jaden Greathouse",
+      "qid": "Q125635823",
+      "topRev": 1385724517,
+      "more": false,
+      "lead": "File:12270348cfb-nd-navy31oct26.jpg",
+      "timeline": [
+        {
+          "file": "File:12270348cfb-nd-navy31oct26.jpg",
+          "rev": 1385724517,
+          "ts": "2026-11-14T23:15:43Z",
+          "user": "IndyBallFan"
+        }
+      ]
+    },
+    {
+      "lang": "en",
+      "article": "Nolan James Jr.",
+      "label": "Nolan James Jr.",
+      "qid": "Q141504209",
+      "topRev": 1385724764,
+      "more": false,
+      "lead": "File:12284579cfb-nd-navy31oct26.jpg",
+      "timeline": [
+        {
+          "file": "File:12284579cfb-nd-navy31oct26.jpg",
+          "rev": 1385724764,
+          "ts": "2026-11-14T23:17:27Z",
+          "user": "IndyBallFan"
+        }
+      ]
+    },
+    {
+      "lang": "en",
+      "article": "Jerome Bettis Jr.",
+      "label": "Jerome Bettis Jr.",
+      "qid": "Q141518199",
+      "topRev": 1385723990,
+      "more": false,
+      "lead": "File:14300482cfb-nd-navy31oct26.jpg",
+      "timeline": [
+        {
+          "file": "File:14300482cfb-nd-navy31oct26.jpg",
+          "rev": 1385723990,
+          "ts": "2026-11-14T23:12:28Z",
+          "user": "IndyBallFan"
+        }
+      ]
+    },
+    {
+      "lang": "en",
+      "article": "Jonaz Walton",
+      "label": "Jonaz Walton",
+      "qid": "Q141630845",
+      "topRev": 1388675374,
+      "more": false,
+      "lead": "File:14472326cfb-nd-navy31oct26.jpg",
+      "timeline": [
+        {
+          "file": "File:14472326cfb-nd-navy31oct26.jpg",
+          "rev": 1388675374,
+          "ts": "2026-11-29T10:35:58Z",
+          "user": "~2026-62719-94"
+        }
+      ]
+    },
+    {
+      "lang": "en",
+      "article": "Anoyd",
+      "label": "Anoyd",
+      "qid": "Q136091772",
+      "topRev": 1383199559,
+      "more": false,
+      "lead": "File:2025 01 24 Sundance Film Festival-26 Full.jpg",
+      "timeline": [
+        {
+          "file": "File:2025 01 24 Sundance Film Festival-26 Full.jpg",
+          "rev": 1383199559,
+          "ts": "2026-11-01T13:52:22Z",
+          "user": "Rorschach"
+        }
+      ]
+    },
+    {
+      "lang": "en",
+      "article": "Camila Fernández",
+      "label": "Camila Fernández",
+      "qid": "Q21598768",
+      "topRev": 1386534834,
+      "more": false,
+      "lead": "File:27th Annual Latin GRAMMY Awards - Press room - Camila Fernández - JJxFile 0075.jpg",
+      "timeline": [
+        {
+          "file": "File:27th Annual Latin GRAMMY Awards - Press room - Camila Fernández - JJxFile 0075.jpg",
+          "rev": 1386534834,
+          "ts": "2026-11-19T01:55:39Z",
+          "user": "JJxFile"
+        },
+        {
+          "file": "File:camila1.jpg",
+          "rev": 1385868772,
+          "ts": "2026-11-15T18:09:05Z",
+          "user": "Magiciandude"
+        }
+      ]
+    },
+    {
+      "lang": "en",
+      "article": "Federico Vindver",
+      "label": "Federico Vindver",
+      "qid": "Q72423733",
+      "topRev": 1387883454,
+      "more": false,
+      "lead": "File:27th Annual Latin GRAMMY Awards - Press room - Federico Vindver - JJxFile 0045 (cropped).jpg",
+      "timeline": [
+        {
+          "file": "File:27th Annual Latin GRAMMY Awards - Press room - Federico Vindver - JJxFile 0045 (cropped).jpg",
+          "rev": 1387883454,
+          "ts": "2026-11-25T21:37:50Z",
+          "user": "Leo Mercury"
+        }
+      ]
+    },
+    {
+      "lang": "en",
+      "article": "Milo J",
+      "label": "Milo J",
+      "qid": "Q120734926",
+      "topRev": 1386709741,
+      "more": false,
+      "lead": "File:27th Annual Latin GRAMMY Awards - Press room - Milo J - JJxFile 0021 (cropped).jpg",
+      "timeline": [
+        {
+          "file": "File:27th Annual Latin GRAMMY Awards - Press room - Milo J - JJxFile 0021 (cropped).jpg",
+          "rev": 1386709741,
+          "ts": "2026-11-20T02:45:07Z",
+          "user": "Enmanuelgac"
+        },
+        {
+          "file": "File:Milo j (LVEMC).jpg",
+          "rev": 1386491876,
+          "ts": "2026-11-18T21:22:11Z",
+          "user": "Despechi.ro"
+        },
+        {
+          "file": "File:Milo J (cropped).jpg",
+          "rev": 1366712498,
+          "ts": "2026-07-29T18:45:29Z",
+          "user": "Amogus502"
+        }
+      ]
+    },
+    {
+      "lang": "en",
+      "article": "Tatool",
+      "label": "Tatool",
+      "qid": "Q141440776",
+      "topRev": 1386534819,
+      "more": false,
+      "lead": "File:27th Annual Latin GRAMMY Awards - Press room - Santiago Ruiz \"Tatool\" - JJxFile 0006.jpg",
+      "timeline": [
+        {
+          "file": "File:27th Annual Latin GRAMMY Awards - Press room - Santiago Ruiz \"Tatool\" - JJxFile 0006.jpg",
+          "rev": 1386534819,
+          "ts": "2026-11-19T01:55:34Z",
+          "user": "JJxFile"
+        }
+      ]
+    },
+    {
+      "lang": "en",
+      "article": "Silvana Estrada",
+      "label": "Silvana Estrada",
+      "qid": "Q62066618",
+      "topRev": 1386842297,
+      "more": false,
+      "lead": "File:27th Annual Latin GRAMMY Awards - Press room - Silvana Estrada - JJxFile 0054 (cropped).jpg",
+      "timeline": [
+        {
+          "file": "File:27th Annual Latin GRAMMY Awards - Press room - Silvana Estrada - JJxFile 0054 (cropped).jpg",
+          "rev": 1386842297,
+          "ts": "2026-11-20T23:40:26Z",
+          "user": "GanzKnusper"
+        },
+        {
+          "file": "File:Silvana Estrada 5 (cropped).jpg",
+          "rev": 1385738540,
+          "ts": "2026-11-15T00:37:06Z",
+          "user": "Ashiq sagi"
+        }
+      ]
+    },
+    {
+      "lang": "en",
+      "article": "Trueno (rapper)",
+      "label": "Trueno",
+      "qid": "Q98273264",
+      "topRev": 1388782005,
+      "more": false,
+      "lead": "File:27th Annual Latin GRAMMY Awards - Press room - Trueno - JJxFile 0107 (cropped).jpg",
+      "timeline": [
+        {
+          "file": "File:27th Annual Latin GRAMMY Awards - Press room - Trueno - JJxFile 0107 (cropped).jpg",
+          "rev": 1388782005,
+          "ts": "2026-11-30T02:05:05Z",
+          "user": "Didarrius"
+        },
+        {
+          "file": "File:27th Annual Latin GRAMMY Awards - Press room - Trueno - JJxFile 0110 (cropped).jpg",
+          "rev": 1388357265,
+          "ts": "2026-11-27T20:46:08Z",
+          "user": "ClueBot NG"
+        },
+        {
+          "file": "File:27th Latin GRAMMY Awards - Red Carpet 0221 - Mateo Palacios Corazzina aka Trueno.jpg",
+          "rev": 1386661894,
+          "ts": "2026-11-19T20:26:13Z",
+          "user": "Skrewter"
+        }
+      ]
+    },
+    {
+      "lang": "en",
+      "article": "Harvey Mason Jr.",
+      "label": "Harvey Mason Jr.",
+      "qid": "Q3128041",
+      "topRev": 1388347309,
+      "more": false,
+      "lead": "File:27th Latin GRAMMY Awards - Red Carpet - Harvey Mason jr. 5.jpg",
+      "timeline": [
+        {
+          "file": "File:27th Latin GRAMMY Awards - Red Carpet - Harvey Mason jr. 5.jpg",
+          "rev": 1388347309,
+          "ts": "2026-11-27T19:31:50Z",
+          "user": "GreenC bot"
+        },
+        {
+          "file": "File:LOW RES HM Headshot 2024.jpg",
+          "rev": 1374227592,
+          "ts": "2026-09-10T17:23:43Z",
+          "user": "Justdoowit665"
+        },
+        {
+          "file": "File:HMJ Wiki Photo.jpg",
+          "rev": 1302037079,
+          "ts": "2025-07-23T01:07:34Z",
+          "user": "129.228.8.169"
+        }
+      ]
+    },
+    {
+      "lang": "de",
+      "article": "Tamara Flores",
+      "label": "Tamara Flores",
+      "qid": "Q141728053",
+      "topRev": 272198030,
+      "more": false,
+      "lead": "File:27th Latin GRAMMY Awards - Red Carpet 0003 -Tamara Flores.jpg",
+      "timeline": [
+        {
+          "file": "File:27th Latin GRAMMY Awards - Red Carpet 0003 -Tamara Flores.jpg",
+          "rev": null,
+          "ts": null,
+          "user": null
+        }
+      ]
+    },
+    {
+      "lang": "ca",
+      "article": "Violeta Hódar",
+      "label": "Violeta Hódar",
+      "qid": "Q123504010",
+      "topRev": 39101265,
+      "more": false,
+      "lead": "File:27th Latin GRAMMY Awards - Red Carpet 0005 - Violeta Hódar.jpg",
+      "timeline": [
+        {
+          "file": "File:27th Latin GRAMMY Awards - Red Carpet 0005 - Violeta Hódar.jpg",
+          "rev": null,
+          "ts": null,
+          "user": null
+        }
+      ]
+    },
+    {
+      "lang": "en",
+      "article": "Joaquina (musician)",
+      "label": "Joaquina",
+      "qid": "Q123583606",
+      "topRev": 1386686904,
+      "more": false,
+      "lead": "File:27th Latin GRAMMY Awards - Red Carpet 0021 - Joaquina (cropped).jpg",
+      "timeline": [
+        {
+          "file": "File:27th Latin GRAMMY Awards - Red Carpet 0021 - Joaquina (cropped).jpg",
+          "rev": 1386686904,
+          "ts": "2026-11-20T00:05:26Z",
+          "user": "JJxFile"
+        },
+        {
+          "file": "File:Joaquina2023.jpg",
+          "rev": 1366222827,
+          "ts": "2026-07-26T22:49:54Z",
+          "user": "Hasekidms"
+        }
+      ]
+    },
+    {
+      "lang": "es",
+      "article": "Catalina García",
+      "label": "Catalina García",
+      "qid": "Q28702166",
+      "topRev": 176378146,
+      "more": false,
+      "lead": "File:27th Latin GRAMMY Awards - Red Carpet 0026 - Catalina García and Santiago Prieto (cropped).jpg",
+      "timeline": [
+        {
+          "file": "File:27th Latin GRAMMY Awards - Red Carpet 0026 - Catalina García and Santiago Prieto (cropped).jpg",
+          "rev": null,
+          "ts": null,
+          "user": null
+        }
+      ]
+    },
+    {
+      "lang": "es",
+      "article": "Aria Vega",
+      "label": "Aria Vega",
+      "qid": "Q138646207",
+      "topRev": 176520807,
+      "more": false,
+      "lead": "File:27th Latin GRAMMY Awards - Red Carpet 0054 - Aria Vega.jpg",
+      "timeline": [
+        {
+          "file": "File:27th Latin GRAMMY Awards - Red Carpet 0054 - Aria Vega.jpg",
+          "rev": null,
+          "ts": null,
+          "user": null
+        }
+      ]
+    },
+    {
+      "lang": "pt",
+      "article": "Mosquito (cantor)",
+      "label": "Mosquito",
+      "qid": "Q21020174",
+      "topRev": 73464814,
+      "more": false,
+      "lead": "File:27th Latin GRAMMY Awards - Red Carpet 0081 Pedro Assad Medeiros Torres aka Mosquito.jpg",
+      "timeline": [
+        {
+          "file": "File:27th Latin GRAMMY Awards - Red Carpet 0081 Pedro Assad Medeiros Torres aka Mosquito.jpg",
+          "rev": null,
+          "ts": null,
+          "user": null
+        }
+      ]
+    },
+    {
+      "lang": "es",
+      "article": "Juan Pablo Vega",
+      "label": "Juan Pablo Vega",
+      "qid": "Q28073919",
+      "topRev": 176378325,
+      "more": false,
+      "lead": "File:27th Latin GRAMMY Awards - Red Carpet 0091 - Juan Pablo Vega (cropped).jpg",
+      "timeline": [
+        {
+          "file": "File:27th Latin GRAMMY Awards - Red Carpet 0091 - Juan Pablo Vega (cropped).jpg",
+          "rev": null,
+          "ts": null,
+          "user": null
+        }
+      ]
+    },
+    {
+      "lang": "en",
+      "article": "Marcos Witt",
+      "label": "Marcos Witt",
+      "qid": "Q2407212",
+      "topRev": 1385995606,
+      "more": false,
+      "lead": "File:27th Latin GRAMMY Awards - Red Carpet 0095 Marcos Witt.jpg",
+      "timeline": [
+        {
+          "file": "File:27th Latin GRAMMY Awards - Red Carpet 0095 Marcos Witt.jpg",
+          "rev": 1385995606,
+          "ts": "2026-11-16T08:30:14Z",
+          "user": "Linxedits28"
+        },
+        {
+          "file": "File:Marcos Witt 2019.jpg",
+          "rev": 1362798700,
+          "ts": "2026-07-06T07:35:53Z",
+          "user": "Starchix001"
+        },
+        {
+          "file": "File:Marcos Witt 2018.jpg",
+          "rev": 872587250,
+          "ts": "2018-12-07T22:37:01Z",
+          "user": "Davidmunozh"
+        }
+      ]
+    },
+    {
+      "lang": "en",
+      "article": "Yami Safdie",
+      "label": "Yami Safdie",
+      "qid": "Q123362208",
+      "topRev": 1387845541,
+      "more": false,
+      "lead": "File:27th Latin GRAMMY Awards - Red Carpet 0102 - Yami safdie.jpg",
+      "timeline": [
+        {
+          "file": "File:27th Latin GRAMMY Awards - Red Carpet 0102 - Yami safdie.jpg",
+          "rev": 1387845541,
+          "ts": "2026-11-25T18:47:47Z",
+          "user": "~2026-61869-30"
+        },
+        {
+          "file": "File:Yami Safdie 02.jpg",
+          "rev": 1383110367,
+          "ts": "2026-11-01T01:15:25Z",
+          "user": "Ortizesp"
+        },
+        {
+          "file": "File:[[File:Yami Safdie 02.jpg",
+          "rev": 1361000290,
+          "ts": "2026-06-25T00:35:47Z",
+          "user": "ELENAREDONDOL"
+        }
+      ]
+    },
+    {
+      "lang": "en",
+      "article": "Leiva (singer)",
+      "label": "Leiva",
+      "qid": "Q11686081",
+      "topRev": 1385995909,
+      "more": false,
+      "lead": "File:27th Latin GRAMMY Awards - Red Carpet 0111 Leiva.jpg",
+      "timeline": [
+        {
+          "file": "File:27th Latin GRAMMY Awards - Red Carpet 0111 Leiva.jpg",
+          "rev": 1385995909,
+          "ts": "2026-11-16T08:32:46Z",
+          "user": "Linxedits28"
+        },
+        {
+          "file": "File:Premios Goya 2018 - Leiva.jpg",
+          "rev": 1371066449,
+          "ts": "2026-08-24T11:18:44Z",
+          "user": "Jevansen"
+        },
+        {
+          "file": "File:Leiva 2.jpg",
+          "rev": 832868558,
+          "ts": "2018-03-28T12:35:21Z",
+          "user": "Binksternet"
+        }
+      ]
+    },
+    {
+      "lang": "es",
+      "article": "Salomé Limón",
+      "label": "Salomé Limón",
+      "qid": "Q111978969",
+      "topRev": 175732878,
+      "more": false,
+      "lead": "File:27th Latin GRAMMY Awards - Red Carpet 0122 - Salomé Limón.jpg",
+      "timeline": [
+        {
+          "file": "File:27th Latin GRAMMY Awards - Red Carpet 0122 - Salomé Limón.jpg",
+          "rev": null,
+          "ts": null,
+          "user": null
+        }
+      ]
+    },
+    {
+      "lang": "en",
+      "article": "Xande de Pilares",
+      "label": "Xande de Pilares",
+      "qid": "Q23905439",
+      "topRev": 1386689175,
+      "more": false,
+      "lead": "File:27th Latin GRAMMY Awards - Red Carpet 0125 - Thay Pereira aka Mikimbeth & Xande de Pilares (cropped).jpg",
+      "timeline": [
+        {
+          "file": "File:27th Latin GRAMMY Awards - Red Carpet 0125 - Thay Pereira aka Mikimbeth & Xande de Pilares (cropped).jpg",
+          "rev": 1386689175,
+          "ts": "2026-11-20T00:20:51Z",
+          "user": "JJxFile"
+        },
+        {
+          "file": "File:Xande de Pilares - Programa Variedades (cropped).jpg",
+          "rev": 1367541540,
+          "ts": "2026-08-03T18:37:40Z",
+          "user": "พงศกร ธนพงศ์"
+        }
+      ]
+    },
+    {
+      "lang": "en",
+      "article": "Ender Thomas",
+      "label": "Ender Thomas",
+      "qid": "Q5376056",
+      "topRev": 1385993612,
+      "more": false,
+      "lead": "File:27th Latin GRAMMY Awards - Red Carpet 0143 - Ender Thomas.jpg",
+      "timeline": [
+        {
+          "file": "File:27th Latin GRAMMY Awards - Red Carpet 0143 - Ender Thomas.jpg",
+          "rev": 1385993612,
+          "ts": "2026-11-16T08:13:44Z",
+          "user": "Linxedits28"
+        },
+        {
+          "file": "File:Ender Thomas.jpg",
+          "rev": 716196543,
+          "ts": "2016-04-20T14:04:50Z",
+          "user": "KasparBot"
+        }
+      ]
+    },
+    {
+      "lang": "en",
+      "article": "Anitta (singer)",
+      "label": "Anitta",
+      "qid": "Q13476301",
+      "topRev": 1388329504,
+      "more": false,
+      "lead": "File:27th Latin GRAMMY Awards - Red Carpet 0163- Anitta (cropped).jpg",
+      "timeline": [
+        {
+          "file": "File:27th Latin GRAMMY Awards - Red Carpet 0163- Anitta (cropped).jpg",
+          "rev": 1388329504,
+          "ts": "2026-11-27T17:11:31Z",
+          "user": "~2026-62441-75"
+        },
+        {
+          "file": "File:27th Latin GRAMMY Awards - Red Carpet 0164 -Anitta (cropped).jpg",
+          "rev": 1385869076,
+          "ts": "2026-11-15T18:12:16Z",
+          "user": "Magiciandude"
+        },
+        {
+          "file": "File:Anitta for Attractive Mindset podcast 02.jpg",
+          "rev": 1385717544,
+          "ts": "2026-11-14T22:28:18Z",
+          "user": "Ashiq sagi"
+        }
+      ]
+    },
+    {
+      "lang": "en",
+      "article": "Bia Ferreira",
+      "label": "Bia Ferreira",
+      "qid": "Q56349192",
+      "topRev": 1385993998,
+      "more": false,
+      "lead": "File:27th Latin GRAMMY Awards - Red Carpet 0212 - Bia Ferreira.jpg",
+      "timeline": [
+        {
+          "file": "File:27th Latin GRAMMY Awards - Red Carpet 0212 - Bia Ferreira.jpg",
+          "rev": 1385993998,
+          "ts": "2026-11-16T08:17:12Z",
+          "user": "Linxedits28"
+        },
+        {
+          "file": "File:Bia Ferreira Rudolstadt 2023 04.jpg",
+          "rev": 1365157111,
+          "ts": "2026-07-20T16:39:36Z",
+          "user": "Victor Lopes"
+        },
+        {
+          "file": "File:Bia ferreira womex22 by yannis psathas 1.jpg",
+          "rev": 1258525594,
+          "ts": "2024-11-20T05:45:37Z",
+          "user": "Web-julio"
+        }
+      ]
+    },
+    {
+      "lang": "en",
+      "article": "Yerai Cortés",
+      "label": "Yerai Cortés",
+      "qid": "Q130337149",
+      "topRev": 1385994300,
+      "more": false,
+      "lead": "File:27th Latin GRAMMY Awards - Red Carpet 0218- Yerai Cortés.jpg",
+      "timeline": [
+        {
+          "file": "File:27th Latin GRAMMY Awards - Red Carpet 0218- Yerai Cortés.jpg",
+          "rev": 1385994300,
+          "ts": "2026-11-16T08:19:48Z",
+          "user": "Linxedits28"
+        }
+      ]
+    },
+    {
+      "lang": "en",
+      "article": "Maye (singer)",
+      "label": "Maye",
+      "qid": "Q107360524",
+      "topRev": 1385994867,
+      "more": false,
+      "lead": "File:27th Latin GRAMMY Awards - Red Carpet 0226 - Maria Alejandra Osorio aka Maye.jpg",
+      "timeline": [
+        {
+          "file": "File:27th Latin GRAMMY Awards - Red Carpet 0226 - Maria Alejandra Osorio aka Maye.jpg",
+          "rev": 1385994867,
+          "ts": "2026-11-16T08:24:37Z",
+          "user": "Linxedits28"
+        }
+      ]
+    },
+    {
+      "lang": "en",
+      "article": "Debi Nova",
+      "label": "Debi Nova",
+      "qid": "Q3364612",
+      "topRev": 1386314458,
+      "more": true,
+      "lead": "File:27th Latin GRAMMY Awards - Red Carpet 0231 - Debi Nova (cropped).jpg",
+      "timeline": [
+        {
+          "file": "File:27th Latin GRAMMY Awards - Red Carpet 0231 - Debi Nova (cropped).jpg",
+          "rev": 1386314458,
+          "ts": "2026-11-17T21:58:39Z",
+          "user": "Enmanuelgac"
+        },
+        {
+          "file": "File:Debi nova 00.jpg",
+          "rev": 1382313615,
+          "ts": "2026-10-28T00:03:20Z",
+          "user": "PHONECIANaLPHABET"
+        }
+      ]
+    },
+    {
+      "lang": "en",
+      "article": "Roselyn Sánchez",
+      "label": "Roselyn Sánchez",
+      "qid": "Q73352",
+      "topRev": 1388905632,
+      "more": false,
+      "lead": "File:27th Latin GRAMMY Awards - Red Carpet 0236 - Roselyn Sánchez.jpg",
+      "timeline": [
+        {
+          "file": "File:27th Latin GRAMMY Awards - Red Carpet 0236 - Roselyn Sánchez.jpg",
+          "rev": 1388905632,
+          "ts": "2026-11-30T20:44:30Z",
+          "user": "Jaortega111"
+        },
+        {
+          "file": "File:27th Latin GRAMMY Awards - Red Carpet 0232 - Roselyn Sánchez.jpg",
+          "rev": 1385988680,
+          "ts": "2026-11-16T07:40:36Z",
+          "user": "Enmanuelgac"
+        },
+        {
+          "file": "File:Roselyn Sánchez in Tadashi Shoji - 8452951082 (cropped).jpg",
+          "rev": 1385376457,
+          "ts": "2026-11-13T01:13:42Z",
+          "user": "Enmanuelgac"
+        }
+      ]
+    },
+    {
+      "lang": "en",
+      "article": "Camila Cabello",
+      "label": "Camila Cabello",
+      "qid": "Q18810940",
+      "topRev": 1388921415,
+      "more": false,
+      "lead": "File:27th Latin GRAMMY Awards - Red Carpet 0261 - Camila Cabello (cropped).jpg",
+      "timeline": [
+        {
+          "file": "File:27th Latin GRAMMY Awards - Red Carpet 0261 - Camila Cabello (cropped).jpg",
+          "rev": 1388921415,
+          "ts": "2026-11-30T22:37:14Z",
+          "user": "Ponyo"
+        },
+        {
+          "file": "File:Camila Cabello Sundance 2024 Cropped (cropped).jpg",
+          "rev": 1385402547,
+          "ts": "2026-11-13T03:50:19Z",
+          "user": "Enmanuelgac"
+        },
+        {
+          "file": "File:Camila Cabello AMAs 2019.png",
+          "rev": 1350029786,
+          "ts": "2026-04-19T23:46:22Z",
+          "user": "Tinton5"
+        }
+      ]
+    },
+    {
+      "lang": "en",
+      "article": "PJ Sin Suela",
+      "label": "PJ Sin Suela",
+      "qid": "Q96587575",
+      "topRev": 1387537425,
+      "more": false,
+      "lead": "File:27th Latin GRAMMY Awards - Red Carpet 0269 - Pedro Juan Vázquez Bragan aka PJ Sin Suela (cropped).jpg",
+      "timeline": [
+        {
+          "file": "File:27th Latin GRAMMY Awards - Red Carpet 0269 - Pedro Juan Vázquez Bragan aka PJ Sin Suela (cropped).jpg",
+          "rev": 1387537425,
+          "ts": "2026-11-24T11:59:31Z",
+          "user": "CommonsDelinker"
+        },
+        {
+          "file": "File:27th Latin GRAMMY Awards - Red Carpet 0269- Pedro Juan Vázquez Braganaka PJ Sin Suela (cropped).jpg",
+          "rev": 1387340673,
+          "ts": "2026-11-23T14:06:48Z",
+          "user": "Epicgenius"
+        },
+        {
+          "file": "File:Sinsuela season-19 copy 2.jpg",
+          "rev": 1386058304,
+          "ts": "2026-11-16T17:56:24Z",
+          "user": "~2026-60631-00"
+        }
+      ]
+    },
+    {
+      "lang": "en",
+      "article": "Raquel Sofía",
+      "label": "Raquel Sofía",
+      "qid": "Q21066968",
+      "topRev": 1386081298,
+      "more": false,
+      "lead": "File:27th Latin GRAMMY Awards - Red Carpet 0271 - Raquel Sofía.jpg",
+      "timeline": [
+        {
+          "file": "File:27th Latin GRAMMY Awards - Red Carpet 0271 - Raquel Sofía.jpg",
+          "rev": 1386081298,
+          "ts": "2026-11-16T20:32:23Z",
+          "user": "GanzKnusper"
+        }
+      ]
+    },
+    {
+      "lang": "en",
+      "article": "Vivir Quintana",
+      "label": "Vivir Quintana",
+      "qid": "Q104526025",
+      "topRev": 1388268701,
+      "more": false,
+      "lead": "File:27th Latin GRAMMY Awards - Red Carpet 0272 - Vivir Quintana (cropped).jpg",
+      "timeline": [
+        {
+          "file": "File:27th Latin GRAMMY Awards - Red Carpet 0272 - Vivir Quintana (cropped).jpg",
+          "rev": 1388268701,
+          "ts": "2026-11-27T10:13:15Z",
+          "user": "GanzKnusper"
+        },
+        {
+          "file": "File:VIVIR QUINTANA XXI FILZ.jpg",
+          "rev": 1326726035,
+          "ts": "2025-12-10T14:31:56Z",
+          "user": "Emilysmithabvqgquqboq"
+        }
+      ]
+    },
+    {
+      "lang": "en",
+      "article": "Rosalía",
+      "label": "Rosalía",
+      "qid": "Q28843759",
+      "topRev": 1388779610,
+      "more": false,
+      "lead": "File:27th Latin GRAMMY Awards - Red Carpet 0275 - Rosalía Vila Tobella (cropped 2).jpg",
+      "timeline": [
+        {
+          "file": "File:27th Latin GRAMMY Awards - Red Carpet 0275 - Rosalía Vila Tobella (cropped 2).jpg",
+          "rev": 1388779610,
+          "ts": "2026-11-30T01:49:24Z",
+          "user": "Didarrius"
+        },
+        {
+          "file": "File:27th Latin GRAMMY Awards - Red Carpet 0278 Rosalía Vila Tobella (cropped).jpg",
+          "rev": 1388449904,
+          "ts": "2026-11-28T06:41:58Z",
+          "user": "Enmanuelgac"
+        },
+        {
+          "file": "File:27th Latin GRAMMY Awards - Red Carpet 0282 - Rosalía Vila Tobella (cropped).jpg",
+          "rev": 1387316792,
+          "ts": "2026-11-23T11:07:47Z",
+          "user": "Ascarboro97"
+        }
+      ]
+    },
+    {
+      "lang": "en",
+      "article": "Raniero Palm",
+      "label": "Raniero Palm",
+      "qid": "Q112049369",
+      "topRev": 1386320923,
+      "more": false,
+      "lead": "File:27th Latin GRAMMY Awards - Red Carpet 0305 - Raniero Palm (cropped).jpg",
+      "timeline": [
+        {
+          "file": "File:27th Latin GRAMMY Awards - Red Carpet 0305 - Raniero Palm (cropped).jpg",
+          "rev": 1386320923,
+          "ts": "2026-11-17T22:38:14Z",
+          "user": "JJxFile"
+        },
+        {
+          "file": "File:Raniero Perfil Photo.jpg",
+          "rev": 1373530045,
+          "ts": "2026-09-06T13:59:01Z",
+          "user": "FlammableBot"
+        },
+        {
+          "file": "File:Raniero Palm 2022 At Victoria Records Studio.png",
+          "rev": 1218533755,
+          "ts": "2024-04-12T08:17:15Z",
+          "user": "RussBot"
+        }
+      ]
+    },
+    {
+      "lang": "en",
+      "article": "Daddy Yankee",
+      "label": "Daddy Yankee",
+      "qid": "Q272591",
+      "topRev": 1388789739,
+      "more": false,
+      "lead": "File:27th Latin GRAMMY Awards - Red Carpet 0320 - Daddy Yankee (cropped).jpg",
+      "timeline": [
+        {
+          "file": "File:27th Latin GRAMMY Awards - Red Carpet 0320 - Daddy Yankee (cropped).jpg",
+          "rev": 1388789739,
+          "ts": "2026-11-30T03:03:56Z",
+          "user": "Didarrius"
+        },
+        {
+          "file": "File:27th Annual Latin GRAMMY Awards - Press room - Daddy Yankee - JJxFile 0081.jpg",
+          "rev": 1388338753,
+          "ts": "2026-11-27T18:27:39Z",
+          "user": "GreenC bot"
+        },
+        {
+          "file": "File:27th Latin GRAMMY Awards - Red Carpet 0319 - Daddy Yankee.jpg",
+          "rev": 1386288469,
+          "ts": "2026-11-17T19:05:44Z",
+          "user": "Enmanuelgac"
+        }
+      ]
+    },
+    {
+      "lang": "en",
+      "article": "Greeicy",
+      "label": "Greeicy",
+      "qid": "Q8965024",
+      "topRev": 1386288954,
+      "more": false,
+      "lead": "File:27th Latin GRAMMY Awards - Red Carpet 0349 - Greeicy Rendón.jpg",
+      "timeline": [
+        {
+          "file": "File:27th Latin GRAMMY Awards - Red Carpet 0349 - Greeicy Rendón.jpg",
+          "rev": 1386288954,
+          "ts": "2026-11-17T19:09:35Z",
+          "user": "Enmanuelgac"
+        },
+        {
+          "file": "File:Greeicy 2020.jpg",
+          "rev": 1385392809,
+          "ts": "2026-11-13T02:45:59Z",
+          "user": "Enmanuelgac"
+        },
+        {
+          "file": "File:Greeicy Rendón.jpg",
+          "rev": 1059665766,
+          "ts": "2021-12-10T20:57:45Z",
+          "user": "2800:E2:2480:44B:9D55:4478:D395:3D97"
+        }
+      ]
+    },
+    {
+      "lang": "en",
+      "article": "Lenny Tavárez",
+      "label": "Lenny Tavárez",
+      "qid": "Q54850195",
+      "topRev": 1386321988,
+      "more": false,
+      "lead": "File:27th Latin GRAMMY Awards - Red Carpet 0359 - Lenny Tavarez (cropped).jpg",
+      "timeline": [
+        {
+          "file": "File:27th Latin GRAMMY Awards - Red Carpet 0359 - Lenny Tavarez (cropped).jpg",
+          "rev": 1386321988,
+          "ts": "2026-11-17T22:45:29Z",
+          "user": "JJxFile"
+        },
+        {
+          "file": "File:Lennytavarez.png",
+          "rev": 1296828169,
+          "ts": "2025-06-22T15:04:39Z",
+          "user": "Giovanni 0331"
+        }
+      ]
+    },
+    {
+      "lang": "en",
+      "article": "Emilia Dides",
+      "label": "Emilia Dides",
+      "qid": "Q131299259",
+      "topRev": 1388762335,
+      "more": false,
+      "lead": "File:27th Latin GRAMMY Awards - Red Carpet 0369 - Emilia Dides (cropped).jpg",
+      "timeline": [
+        {
+          "file": "File:27th Latin GRAMMY Awards - Red Carpet 0369 - Emilia Dides (cropped).jpg",
+          "rev": 1388762335,
+          "ts": "2026-11-30T00:05:58Z",
+          "user": "Mithoron"
+        }
+      ]
+    },
+    {
+      "lang": "en",
+      "article": "Kevin Aguilar (singer)",
+      "label": "Kevin Aguilar",
+      "qid": "Q137303290",
+      "topRev": 1388780266,
+      "more": false,
+      "lead": "File:27th Latin GRAMMY Awards - Red Carpet 0375 - Kevin Aguilar (cropped).jpg",
+      "timeline": [
+        {
+          "file": "File:27th Latin GRAMMY Awards - Red Carpet 0375 - Kevin Aguilar (cropped).jpg",
+          "rev": null,
+          "ts": null,
+          "user": null
+        }
+      ]
+    },
+    {
+      "lang": "en",
+      "article": "Nicolle Horbath",
+      "label": "Nicolle Horbath",
+      "qid": "Q130629597",
+      "topRev": 1386494905,
+      "more": false,
+      "lead": "File:27th Latin GRAMMY Awards - Red Carpet 0432 - Nicolle Horbath.jpg",
+      "timeline": [
+        {
+          "file": "File:27th Latin GRAMMY Awards - Red Carpet 0432 - Nicolle Horbath.jpg",
+          "rev": 1386494905,
+          "ts": "2026-11-18T21:40:08Z",
+          "user": "GanzKnusper"
+        }
+      ]
+    },
+    {
+      "lang": "en",
+      "article": "Carlos Ponce",
+      "label": "Carlos Ponce",
+      "qid": "Q743870",
+      "topRev": 1386534840,
+      "more": false,
+      "lead": "File:27th Latin GRAMMY Awards - Red Carpet 0456 - Carlos Ponce.jpg",
+      "timeline": [
+        {
+          "file": "File:27th Latin GRAMMY Awards - Red Carpet 0456 - Carlos Ponce.jpg",
+          "rev": 1386534840,
+          "ts": "2026-11-19T01:55:40Z",
+          "user": "JJxFile"
+        },
+        {
+          "file": "File:Carlos Ponce en 2019.jpg",
+          "rev": 1384815069,
+          "ts": "2026-11-10T04:31:24Z",
+          "user": "~2026-59437-37"
+        },
+        {
+          "file": "File:Carlos Ponce Vacationitis (cropped).jpg",
+          "rev": 915837421,
+          "ts": "2019-09-15T15:35:26Z",
+          "user": "Monkbot"
+        }
+      ]
+    },
+    {
+      "lang": "en",
+      "article": "Amara La Negra",
+      "label": "Amara La Negra",
+      "qid": "Q51540171",
+      "topRev": 1387194981,
+      "more": false,
+      "lead": "File:27th Latin GRAMMY Awards - Red Carpet 0469 - Amara La Negra.jpg",
+      "timeline": [
+        {
+          "file": "File:27th Latin GRAMMY Awards - Red Carpet 0469 - Amara La Negra.jpg",
+          "rev": 1387194981,
+          "ts": "2026-11-23T00:12:35Z",
+          "user": "Trappist the monk"
+        },
+        {
+          "file": "File:Amara La Negra Dec 2018.png",
+          "rev": 1374285279,
+          "ts": "2026-09-11T01:31:42Z",
+          "user": "GreenC bot"
+        },
+        {
+          "file": "File:Sukihana Black Dress.jpg",
+          "rev": 979711872,
+          "ts": "2020-09-22T10:14:47Z",
+          "user": "Gowonyakubu"
+        }
+      ]
+    },
+    {
+      "lang": "en",
+      "article": "Ovy on the Drums",
+      "label": "Ovy On The Drums",
+      "qid": "Q116697951",
+      "topRev": 1386629103,
+      "more": false,
+      "lead": "File:27th Latin GRAMMY Awards - Red Carpet 0479 - Ovy on the Drums (cropped).jpg",
+      "timeline": [
+        {
+          "file": "File:27th Latin GRAMMY Awards - Red Carpet 0479 - Ovy on the Drums (cropped).jpg",
+          "rev": 1386629103,
+          "ts": "2026-11-19T16:02:49Z",
+          "user": "Boredintheevening"
+        }
+      ]
+    },
+    {
+      "lang": "es",
+      "article": "Emmanuel Horvilleur",
+      "label": "Emmanuel Horvilleur",
+      "qid": "Q5831537",
+      "topRev": 176363918,
+      "more": true,
+      "lead": "File:27th Latin GRAMMY Awards - Red Carpet 0494 - Emmanuel Horvilleur.jpg",
+      "timeline": [
+        {
+          "file": "File:27th Latin GRAMMY Awards - Red Carpet 0494 - Emmanuel Horvilleur.jpg",
+          "rev": null,
+          "ts": null,
+          "user": null
+        }
+      ]
+    },
+    {
+      "lang": "en",
+      "article": "Daniela di Giacomo",
+      "label": "Daniela Di Giacomo",
+      "qid": "Q604398",
+      "topRev": 1386534823,
+      "more": false,
+      "lead": "File:27th Latin GRAMMY Awards - Red Carpet 0548 - Daniela Di Giacomo.jpg",
+      "timeline": [
+        {
+          "file": "File:27th Latin GRAMMY Awards - Red Carpet 0548 - Daniela Di Giacomo.jpg",
+          "rev": 1386534823,
+          "ts": "2026-11-19T01:55:35Z",
+          "user": "JJxFile"
+        },
+        {
+          "file": "File:Replace this image female.svg",
+          "rev": 395768961,
+          "ts": "2010-11-09T16:50:12Z",
+          "user": "John KB"
+        }
+      ]
+    },
+    {
+      "lang": "en",
+      "article": "Emilio Osorio",
+      "label": "Emilio Osorio",
+      "qid": "Q20747616",
+      "topRev": 1386687423,
+      "more": false,
+      "lead": "File:27th Latin GRAMMY Awards - Red Carpet 0549 - Emilio Osorio (cropped).jpg",
+      "timeline": [
+        {
+          "file": "File:27th Latin GRAMMY Awards - Red Carpet 0549 - Emilio Osorio (cropped).jpg",
+          "rev": 1386687423,
+          "ts": "2026-11-20T00:08:59Z",
+          "user": "JJxFile"
+        },
+        {
+          "file": "File:Emilio Osorio (cropped).jpg",
+          "rev": 1371171038,
+          "ts": "2026-08-25T00:50:41Z",
+          "user": "Aspects"
+        },
+        {
+          "file": "File:Emilio (cropped).jpg",
+          "rev": 1002447236,
+          "ts": "2021-01-24T14:29:31Z",
+          "user": "177.222.63.112"
+        }
+      ]
+    },
+    {
+      "lang": "en",
+      "article": "Clarissa Molina",
+      "label": "Clarissa Molina",
+      "qid": "Q19571638",
+      "topRev": 1386534845,
+      "more": false,
+      "lead": "File:27th Latin GRAMMY Awards - Red Carpet 0551 - Clarissa Molina.jpg",
+      "timeline": [
+        {
+          "file": "File:27th Latin GRAMMY Awards - Red Carpet 0551 - Clarissa Molina.jpg",
+          "rev": 1386534845,
+          "ts": "2026-11-19T01:55:42Z",
+          "user": "JJxFile"
+        },
+        {
+          "file": "File:Clarissa Molina en 2022.jpg",
+          "rev": 1379124464,
+          "ts": "2026-10-08T03:09:59Z",
+          "user": "Zackmann08"
+        },
+        {
+          "file": "File:Clarissa Molina 2022.jpg",
+          "rev": 1255933164,
+          "ts": "2024-11-07T10:05:37Z",
+          "user": "Mitch Ames"
+        }
+      ]
+    },
+    {
+      "lang": "en",
+      "article": "Francisca Valenzuela",
+      "label": "Francisca Valenzuela",
+      "qid": "Q4383494",
+      "topRev": 1388288660,
+      "more": false,
+      "lead": "File:27th Latin GRAMMY Awards - Red Carpet 0588 - Francisca Valenzuela (cropped).jpg",
+      "timeline": [
+        {
+          "file": "File:27th Latin GRAMMY Awards - Red Carpet 0588 - Francisca Valenzuela (cropped).jpg",
+          "rev": 1388288660,
+          "ts": "2026-11-27T12:30:29Z",
+          "user": "LionmerterTHE"
+        },
+        {
+          "file": "File:Premios Pulsar 2019 25.jpg",
+          "rev": 1385899095,
+          "ts": "2026-11-15T21:43:41Z",
+          "user": "Paradisetoshutdown"
+        },
+        {
+          "file": "File:Francisca Valenzuela.jpg",
+          "rev": 1137811915,
+          "ts": "2023-02-06T15:58:25Z",
+          "user": "Ser Amantio di Nicolao"
+        }
+      ]
+    },
+    {
+      "lang": "en",
+      "article": "Isadora Sofia Figueroa",
+      "label": "Isadora Sofia Figueroa",
+      "qid": "Q137221669",
+      "topRev": 1386715910,
+      "more": false,
+      "lead": "File:27th Latin GRAMMY Awards - Red Carpet 0615 - Isadora Figueroa.jpg",
+      "timeline": [
+        {
+          "file": "File:27th Latin GRAMMY Awards - Red Carpet 0615 - Isadora Figueroa.jpg",
+          "rev": 1386715910,
+          "ts": "2026-11-20T03:32:10Z",
+          "user": "Zackmann08"
+        }
+      ]
+    },
+    {
+      "lang": "es",
+      "article": "La Granja del Borrego",
+      "label": "El Borrego",
+      "qid": "Q123558918",
+      "topRev": 176454426,
+      "more": false,
+      "lead": "File:27th Latin GRAMMY Awards - Red Carpet 0621 - Carlos Alberto Díaz.jpg",
+      "timeline": [
+        {
+          "file": "File:27th Latin GRAMMY Awards - Red Carpet 0621 - Carlos Alberto Díaz.jpg",
+          "rev": null,
+          "ts": null,
+          "user": null
+        }
+      ]
+    },
+    {
+      "lang": "en",
+      "article": "Ami Rodríguez",
+      "label": "Ami Rodríguez",
+      "qid": "Q101109531",
+      "topRev": 1386534830,
+      "more": false,
+      "lead": "File:27th Latin GRAMMY Awards - Red Carpet 0635 - Ami Rodríguez.jpg",
+      "timeline": [
+        {
+          "file": "File:27th Latin GRAMMY Awards - Red Carpet 0635 - Ami Rodríguez.jpg",
+          "rev": 1386534830,
+          "ts": "2026-11-19T01:55:37Z",
+          "user": "JJxFile"
+        },
+        {
+          "file": "File:Ami Rodriguez01.png",
+          "rev": 1362457458,
+          "ts": "2026-07-04T01:41:06Z",
+          "user": "Streetr4"
+        },
+        {
+          "file": "File:https://es.wikipedia.org/wiki/Archivo:Diomedesdiaz2.png",
+          "rev": 1249144187,
+          "ts": "2024-10-03T12:43:51Z",
+          "user": "181.48.53.149"
+        }
+      ]
+    },
+    {
+      "lang": "en",
+      "article": "Valentina Ferrer",
+      "label": "Valentina Ferrer",
+      "qid": "Q18249571",
+      "topRev": 1386534847,
+      "more": false,
+      "lead": "File:27th Latin GRAMMY Awards - Red Carpet 0644 - Valentina Ferrer.jpg",
+      "timeline": [
+        {
+          "file": "File:27th Latin GRAMMY Awards - Red Carpet 0644 - Valentina Ferrer.jpg",
+          "rev": 1386534847,
+          "ts": "2026-11-19T01:55:44Z",
+          "user": "JJxFile"
+        },
+        {
+          "file": "File:Valentina Ferrer NY 2025.jpg",
+          "rev": 1386156973,
+          "ts": "2026-11-17T00:55:20Z",
+          "user": "Enmanuelgac"
+        },
+        {
+          "file": "File:Valentina Ferrer Argentinian model.jpg",
+          "rev": 1288015704,
+          "ts": "2025-04-29T21:33:22Z",
+          "user": "Saraninox"
+        }
+      ]
+    },
+    {
+      "lang": "en",
+      "article": "Mon Laferte",
+      "label": "Mon Laferte",
+      "qid": "Q2836528",
+      "topRev": 1385857700,
+      "more": false,
+      "lead": "File:27th Latin GRAMMY Awards - Red Carpet 0678- Mon Laferte (cropped).jpg",
+      "timeline": [
+        {
+          "file": "File:27th Latin GRAMMY Awards - Red Carpet 0678- Mon Laferte (cropped).jpg",
+          "rev": 1385857700,
+          "ts": "2026-11-15T16:26:15Z",
+          "user": "Wikisteveb4"
+        },
+        {
+          "file": "File:Mon Laferte en el Museo de la Ciudad de México (cropped).jpg",
+          "rev": 1385377336,
+          "ts": "2026-11-13T01:18:23Z",
+          "user": "Enmanuelgac"
+        },
+        {
+          "file": "File:MX TV GESTOS MON LAFERTE (49651087132) (cropped).jpg",
+          "rev": 1312738357,
+          "ts": "2025-09-22T10:01:54Z",
+          "user": "SchlurcherBot"
+        }
+      ]
+    },
+    {
+      "lang": "en",
+      "article": "Kristen Broady",
+      "label": "Kristen Broady",
+      "qid": "Q136644801",
+      "topRev": 1385860403,
+      "more": false,
+      "lead": "File:ASSA 2026 - Kristen Broady 02 (cropped).jpg",
+      "timeline": [
+        {
+          "file": "File:ASSA 2026 - Kristen Broady 02 (cropped).jpg",
+          "rev": 1385860403,
+          "ts": "2026-11-15T16:51:23Z",
+          "user": "AbigailBuccaneer"
+        },
+        {
+          "file": "File:https://diversity.ucdavis.edu/sites/g/files/dgvnsk731/files/inline-images/Theanne%20Griffith%2028%20copy 0.jpg",
+          "rev": 1029099542,
+          "ts": "2021-06-17T21:58:49Z",
+          "user": "AngieTheMicro"
+        }
+      ]
+    },
+    {
+      "lang": "ro",
+      "article": "Adrian Văncică",
+      "label": "Adrian Văncică",
+      "qid": "Q23914171",
+      "topRev": 18106665,
+      "more": false,
+      "lead": "File:Adrian Văncică at the 79th Locarno Film Festival 2026 03.jpg",
+      "timeline": [
+        {
+          "file": "File:Adrian Văncică at the 79th Locarno Film Festival 2026 03.jpg",
+          "rev": null,
+          "ts": null,
+          "user": null
+        }
+      ]
+    },
+    {
+      "lang": "en",
+      "article": "Aleksandar Đorđević",
+      "label": "Aleksandar Đorđević",
+      "qid": "Q380033",
+      "topRev": 1389035696,
+      "more": false,
+      "lead": "File:Aleksandar Đorđević Bahçeşehir Koleji SK Eurocup 20261027 (1).JPG",
+      "timeline": [
+        {
+          "file": "File:Aleksandar Đorđević Bahçeşehir Koleji SK Eurocup 20261027 (1).JPG",
+          "rev": 1389035696,
+          "ts": "2026-12-01T12:17:50Z",
+          "user": "Zafer"
+        },
+        {
+          "file": "File:Djordjevic 2021 (cropped).jpg",
+          "rev": 1386674387,
+          "ts": "2026-11-19T22:11:50Z",
+          "user": "InternetArchiveBot"
+        },
+        {
+          "file": "File:Aleksandar Đorđević Fenerbahçe Basketball 20210913 (1) (cropped).jpg",
+          "rev": 1350479187,
+          "ts": "2026-04-22T04:33:12Z",
+          "user": "Unsoppingdrycat"
+        }
+      ]
+    },
+    {
+      "lang": "it",
+      "article": "Alessandro Aronadio",
+      "label": "Alessandro Aronadio",
+      "qid": "Q59311592",
+      "topRev": 153628895,
+      "more": false,
+      "lead": "File:Alessandro Aronadio (2026).png",
+      "timeline": [
+        {
+          "file": "File:Alessandro Aronadio (2026).png",
+          "rev": null,
+          "ts": null,
+          "user": null
+        }
+      ]
+    },
+    {
+      "lang": "en",
+      "article": "Allen Covert",
+      "label": "Allen Covert",
+      "qid": "Q1713151",
+      "topRev": 1386040958,
+      "more": false,
+      "lead": "File:Allen Covert GalaxyCon St Louis 10-23-2026 0039.jpg",
+      "timeline": [
+        {
+          "file": "File:Allen Covert GalaxyCon St Louis 10-23-2026 0039.jpg",
+          "rev": 1386040958,
+          "ts": "2026-11-16T15:33:51Z",
+          "user": "Npgeek73"
+        },
+        {
+          "file": "File:Allen Covert (2025).jpg",
+          "rev": 1377937698,
+          "ts": "2026-10-02T01:39:43Z",
+          "user": "Jiltedsquirrel"
+        },
+        {
+          "file": "File:Allencovert.webp",
+          "rev": 1217103348,
+          "ts": "2024-04-03T21:16:20Z",
+          "user": "CruddierLemon68"
+        }
+      ]
+    },
+    {
+      "lang": "es",
+      "article": "Ana Karina Olaya",
+      "label": "Ana Karina Olaya",
+      "qid": "Q113552313",
+      "topRev": 175346240,
+      "more": false,
+      "lead": "File:Ana Karina Olaya 55 Aras Kargo SK WV TWVC 20260927 (2) (cropped).JPG",
+      "timeline": [
+        {
+          "file": "File:Ana Karina Olaya 55 Aras Kargo SK WV TWVC 20260927 (2) (cropped).JPG",
+          "rev": null,
+          "ts": null,
+          "user": null
+        }
+      ]
+    },
+    {
+      "lang": "en",
+      "article": "Angelina Anderson",
+      "label": "Angelina Anderson",
+      "qid": "Q97750132",
+      "topRev": 1385170950,
+      "more": false,
+      "lead": "File:Angelina Anderson Gotham v Angel City 4 October 2026-137.jpg",
+      "timeline": [
+        {
+          "file": "File:Angelina Anderson Gotham v Angel City 4 October 2026-137.jpg",
+          "rev": 1385170950,
+          "ts": "2026-11-12T05:57:59Z",
+          "user": "24Anonymous"
+        },
+        {
+          "file": "File:Angelina Anderson Angel City 2026 (cropped).jpg",
+          "rev": 1382352591,
+          "ts": "2026-10-28T07:03:37Z",
+          "user": "ZackBot"
+        },
+        {
+          "file": "File:Angelina Anderson ACFC 2025.png",
+          "rev": 1353223771,
+          "ts": "2026-05-08T23:17:07Z",
+          "user": "Velleh"
+        }
+      ]
+    },
+    {
+      "lang": "it",
+      "article": "Annamarie Dodson",
+      "label": "Annamarie Dodson",
+      "qid": "Q135911074",
+      "topRev": 152853228,
+      "more": false,
+      "lead": "File:Annamarie Dodson 1 Zeren SK WV TWVL 20261014 (2).JPG",
+      "timeline": [
+        {
+          "file": "File:Annamarie Dodson 1 Zeren SK WV TWVL 20261014 (2).JPG",
+          "rev": null,
+          "ts": null,
+          "user": null
+        }
+      ]
+    },
+    {
+      "lang": "en",
+      "article": "Ariana Grande",
+      "label": "Ariana Grande",
+      "qid": "Q151892",
+      "topRev": 1389083706,
+      "more": false,
+      "lead": "File:ArianaGrande-byPhilipRomano6 (crop 1).jpg",
+      "timeline": [
+        {
+          "file": "File:ArianaGrande-byPhilipRomano6 (crop 1).jpg",
+          "rev": 1389083706,
+          "ts": "2026-12-01T18:39:41Z",
+          "user": "NextGenStudent"
+        },
+        {
+          "file": "File:Ariana Grande promoting Wicked (2024).jpg",
+          "rev": 1386259385,
+          "ts": "2026-11-17T15:34:31Z",
+          "user": "Is it Juan?"
+        },
+        {
+          "file": "File:ArianaGrande-byPhilipRomano.jpg",
+          "rev": 1385933157,
+          "ts": "2026-11-16T00:50:26Z",
+          "user": "Sadslug"
+        }
+      ]
+    },
+    {
+      "lang": "en",
+      "article": "Asim Waqif",
+      "label": "Asim Waqif",
+      "qid": "Q96002205",
+      "topRev": 1388454410,
+      "more": false,
+      "lead": "File:Asim Waqif at the 2026 Venice Biennale 2026 02.jpg",
+      "timeline": [
+        {
+          "file": "File:Asim Waqif at the 2026 Venice Biennale 2026 02.jpg",
+          "rev": 1388454410,
+          "ts": "2026-11-28T07:13:11Z",
+          "user": "Mangroves"
+        }
+      ]
+    },
+    {
+      "lang": "en",
+      "article": "Ayça Aykaç",
+      "label": "Ayça Aykaç",
+      "qid": "Q46021258",
+      "topRev": 1383261934,
+      "more": false,
+      "lead": "File:Ayça Aykaç 5 Galatasaray WV TWVL 20261018 (3).JPG",
+      "timeline": [
+        {
+          "file": "File:Ayça Aykaç 5 Galatasaray WV TWVL 20261018 (3).JPG",
+          "rev": 1383261934,
+          "ts": "2026-11-01T20:18:02Z",
+          "user": "Ozanozan"
+        },
+        {
+          "file": "File:Ayça Aykaç 5 VakıfBank SK 20250409 (1) (cropped).jpg",
+          "rev": 1382723989,
+          "ts": "2026-10-29T23:36:44Z",
+          "user": "Zackmann08"
+        },
+        {
+          "file": "File:Ayça Aykaç.jpg",
+          "rev": 1280779447,
+          "ts": "2025-03-16T12:11:14Z",
+          "user": "Rucar2025"
+        }
+      ]
+    },
+    {
+      "lang": "fr",
+      "article": "Bamby",
+      "label": "Bamby",
+      "qid": "Q48747211",
+      "topRev": 241612497,
+      "more": false,
+      "lead": "File:Bamby at the 2026 Montreux Jazz Festival 04.jpg",
+      "timeline": [
+        {
+          "file": "File:Bamby at the 2026 Montreux Jazz Festival 04.jpg",
+          "rev": 241612497,
+          "ts": "2026-11-23T18:29:29Z",
+          "user": "~2026-61945-83"
+        },
+        {
+          "file": "File:Bamby at Quai54 2025 (25) (cropped).jpg",
+          "rev": 240372551,
+          "ts": "2026-10-14T19:47:01Z",
+          "user": "Nicolas22g"
+        },
+        {
+          "file": "File:Bamby.jpg",
+          "rev": 240361624,
+          "ts": "2026-10-14T12:42:47Z",
+          "user": "Joelille"
+        }
+      ]
+    },
+    {
+      "lang": "en",
+      "article": "Beth Ann Fennelly",
+      "label": "Beth Ann Fennelly",
+      "qid": "Q13563255",
+      "topRev": 1384708003,
+      "more": false,
+      "lead": "File:Beth Ann Fennelly at 2026 AWP.jpg",
+      "timeline": [
+        {
+          "file": "File:Beth Ann Fennelly at 2026 AWP.jpg",
+          "rev": 1384708003,
+          "ts": "2026-11-09T18:39:43Z",
+          "user": "Rosiestep"
+        },
+        {
+          "file": "File:Fennelly Hall-Waters Prize.jpg",
+          "rev": 1371558620,
+          "ts": "2026-08-27T03:19:07Z",
+          "user": "CommonsDelinker"
+        },
+        {
+          "file": "File:Beth Ann Fennelly 5160216.jpg",
+          "rev": 1355056737,
+          "ts": "2026-05-19T18:16:25Z",
+          "user": "Locolala"
+        }
+      ]
+    },
+    {
+      "lang": "en",
+      "article": "Elfie Donnelly",
+      "label": "Elfie Donnelly",
+      "qid": "Q749027",
+      "topRev": 1386004308,
+      "more": false,
+      "lead": "File:Book Fair 2026, Frankfurt (20261010-P1098478) (cropped).jpg",
+      "timeline": [
+        {
+          "file": "File:Book Fair 2026, Frankfurt (20261010-P1098478) (cropped).jpg",
+          "rev": 1386004308,
+          "ts": "2026-11-16T09:41:57Z",
+          "user": "Haemmerli"
+        }
+      ]
+    },
+    {
+      "lang": "en",
+      "article": "Brie Bella",
+      "label": "Brie Bella",
+      "qid": "Q3644601",
+      "topRev": 1387591265,
+      "more": true,
+      "lead": "File:Brie Bella Sonoma 2026.jpg",
+      "timeline": [
+        {
+          "file": "File:Brie Bella Sonoma 2026.jpg",
+          "rev": 1387591265,
+          "ts": "2026-11-24T18:33:25Z",
+          "user": "Blacksesamebao"
+        },
+        {
+          "file": "File:Brie Bella 2016.png",
+          "rev": 1385973843,
+          "ts": "2026-11-16T05:27:09Z",
+          "user": "Blainster"
+        }
+      ]
+    },
+    {
+      "lang": "en",
+      "article": "Bryce Wettstein",
+      "label": "Bryce Wettstein",
+      "qid": "Q62127691",
+      "topRev": 1384091912,
+      "more": false,
+      "lead": "File:Bryce Wettstein at Red Bull Bowl Rippers 2026.jpg",
+      "timeline": [
+        {
+          "file": "File:Bryce Wettstein at Red Bull Bowl Rippers 2026.jpg",
+          "rev": 1384091912,
+          "ts": "2026-11-06T15:06:54Z",
+          "user": "Runawaymo"
+        }
+      ]
+    },
+    {
+      "lang": "en",
+      "article": "Carla Gugino",
+      "label": "Carla Gugino",
+      "qid": "Q228871",
+      "topRev": 1388799199,
+      "more": false,
+      "lead": "File:Carla Gugino at the 2024 New York Film Festival 1 (cropped).jpg",
+      "timeline": [
+        {
+          "file": "File:Carla Gugino at the 2024 New York Film Festival 1 (cropped).jpg",
+          "rev": 1388799199,
+          "ts": "2026-11-30T04:09:42Z",
+          "user": "Seasider53"
+        },
+        {
+          "file": "File:Carla Gugino at Brussels Comic Con 2025 (54514613642).jpg",
+          "rev": 1386280204,
+          "ts": "2026-11-17T18:06:43Z",
+          "user": "CANthony0125"
+        },
+        {
+          "file": "File:2025-05-10 15-19-29 ILCE-7C DSC13060 Kiri.jpg",
+          "rev": 1366465146,
+          "ts": "2026-07-28T04:33:54Z",
+          "user": "Destinyokhiria"
+        }
+      ]
+    },
+    {
+      "lang": "fr",
+      "article": "Carolina Bianchi",
+      "label": "Carolina Bianchi",
+      "qid": "Q135422777",
+      "topRev": 241486143,
+      "more": false,
+      "lead": "File:Carolina Bianchi at Venice Biennale Danza 2025.jpg",
+      "timeline": [
+        {
+          "file": "File:Carolina Bianchi at Venice Biennale Danza 2025.jpg",
+          "rev": 241486143,
+          "ts": "2026-11-19T17:05:24Z",
+          "user": "Isacre"
+        }
+      ]
+    },
+    {
+      "lang": "pt",
+      "article": "Carolina Leite",
+      "label": "Carolina Leite",
+      "qid": "Q123416227",
+      "topRev": 73344435,
+      "more": false,
+      "lead": "File:Carolina Leite 3 Manisa BB WV TWVL 20261004 (1).JPG",
+      "timeline": [
+        {
+          "file": "File:Carolina Leite 3 Manisa BB WV TWVL 20261004 (1).JPG",
+          "rev": null,
+          "ts": null,
+          "user": null
+        }
+      ]
+    },
+    {
+      "lang": "en",
+      "article": "Caroline Gueye",
+      "label": "Caroline Gueye",
+      "qid": "Q139760622",
+      "topRev": 1385879037,
+      "more": false,
+      "lead": "File:Caroline Gueye at the 2026 Venice Biennale 01.jpg",
+      "timeline": [
+        {
+          "file": "File:Caroline Gueye at the 2026 Venice Biennale 01.jpg",
+          "rev": 1385879037,
+          "ts": "2026-11-15T19:32:16Z",
+          "user": "Victuallers"
+        }
+      ]
+    },
+    {
+      "lang": "it",
+      "article": "Cheickh Niang",
+      "label": "Cheickh Niang",
+      "qid": "Q136242432",
+      "topRev": 153589879,
+      "more": false,
+      "lead": "File:Cheickh Niang 7 Aquila Basket Trento EuroCup 20251112 (1).jpg",
+      "timeline": [
+        {
+          "file": "File:Cheickh Niang 7 Aquila Basket Trento EuroCup 20251112 (1).jpg",
+          "rev": null,
+          "ts": null,
+          "user": null
+        }
+      ]
+    },
+    {
+      "lang": "en",
+      "article": "Christine Vachon",
+      "label": "Christine Vachon",
+      "qid": "Q436847",
+      "topRev": 1386210995,
+      "more": false,
+      "lead": "File:Christine Vachon attends the UK premiere of the documentary \"Queer Edward II\" during the 70th BFI London Film Festival 03.jpg",
+      "timeline": [
+        {
+          "file": "File:Christine Vachon attends the UK premiere of the documentary \"Queer Edward II\" during the 70th BFI London Film Festival 03.jpg",
+          "rev": 1386210995,
+          "ts": "2026-11-17T07:51:46Z",
+          "user": "NathanielTheBold"
+        },
+        {
+          "file": "File:Christine Vachon (cropped).jpg",
+          "rev": 1375245257,
+          "ts": "2026-09-16T17:26:54Z",
+          "user": "King10"
+        },
+        {
+          "file": "File:Replace this image female.svg",
+          "rev": 443504960,
+          "ts": "2011-08-07T13:20:43Z",
+          "user": "Bovineboy2008"
+        }
+      ]
+    },
+    {
+      "lang": "en",
+      "article": "Conan Gray",
+      "label": "Conan Gray",
+      "qid": "Q65214814",
+      "topRev": 1386534061,
+      "more": false,
+      "lead": "File:Conan Gray at 2026 Montreux Jazz Festival-05.jpg",
+      "timeline": [
+        {
+          "file": "File:Conan Gray at 2026 Montreux Jazz Festival-05.jpg",
+          "rev": 1386534061,
+          "ts": "2026-11-19T01:51:06Z",
+          "user": "MattMauler"
+        },
+        {
+          "file": "File:Conan Gray hottest photo.png",
+          "rev": 1386338371,
+          "ts": "2026-11-18T00:49:09Z",
+          "user": "~2026-60618-90"
+        },
+        {
+          "file": "File:Conan Gray at 2026 Montreux Jazz Festival-05.jpg",
+          "rev": 1386252269,
+          "ts": "2026-11-17T14:40:17Z",
+          "user": "MusikBot II"
+        }
+      ]
+    },
+    {
+      "lang": "en",
+      "article": "Danko Jones (musician)",
+      "label": "Danko Jones",
+      "qid": "Q63967009",
+      "topRev": 1385148150,
+      "more": false,
+      "lead": "File:Danko Jones at 2026 Montreux Jazz Festival-6.jpg",
+      "timeline": [
+        {
+          "file": "File:Danko Jones at 2026 Montreux Jazz Festival-6.jpg",
+          "rev": 1385148150,
+          "ts": "2026-11-12T03:24:21Z",
+          "user": "Linxedits28"
+        },
+        {
+          "file": "File:Danko Jones - 2024172193617 2024-06-20 Alpen Flair - Sven - 1D X MK II - 1486 - AK8I9327 (cropped).jpg",
+          "rev": 1334286862,
+          "ts": "2026-01-22T17:07:13Z",
+          "user": "Flemza"
+        },
+        {
+          "file": "File:Danko Jones – Wacken Open Air 2015 01.jpg",
+          "rev": 1228427307,
+          "ts": "2024-06-11T05:12:49Z",
+          "user": "Mike Selinker"
+        }
+      ]
+    },
+    {
+      "lang": "fy",
+      "article": "Daphne Wellens",
+      "label": "Daphne Wellens",
+      "qid": "Q2185291",
+      "topRev": 1245823,
+      "more": false,
+      "lead": "File:Daphne Wellens (2026).png",
+      "timeline": [
+        {
+          "file": "File:Daphne Wellens (2026).png",
+          "rev": null,
+          "ts": null,
+          "user": null
+        }
+      ]
+    },
+    {
+      "lang": "en",
+      "article": "Diaris Pérez",
+      "label": "Diaris Pérez",
+      "qid": "Q66948531",
+      "topRev": 1382746581,
+      "more": false,
+      "lead": "File:Diaris Pérez 25 Nilüfer Belediye SK WV TWVL 20261018 (5).JPG",
+      "timeline": [
+        {
+          "file": "File:Diaris Pérez 25 Nilüfer Belediye SK WV TWVL 20261018 (5).JPG",
+          "rev": null,
+          "ts": null,
+          "user": null
+        }
+      ]
+    },
+    {
+      "lang": "en",
+      "article": "Edgaras Ulanovas",
+      "label": "Edgaras Ulanovas",
+      "qid": "Q5337548",
+      "topRev": 1387499529,
+      "more": false,
+      "lead": "File:Edgaras Ulanovas 92 BC Žalgiris EuroLeague 20261013 (2).JPG",
+      "timeline": [
+        {
+          "file": "File:Edgaras Ulanovas 92 BC Žalgiris EuroLeague 20261013 (2).JPG",
+          "rev": 1387499529,
+          "ts": "2026-11-24T06:02:07Z",
+          "user": "Zafer"
+        },
+        {
+          "file": "File:Edgaras Ulanovas 92 BC Žalgiris EuroLeague 20250117 (3).jpg",
+          "rev": 1385753369,
+          "ts": "2026-11-15T02:06:11Z",
+          "user": "ZackBot"
+        },
+        {
+          "file": "File:Edgaras Ulanovas by Augustas Didzgalvis.jpg",
+          "rev": 1276754112,
+          "ts": "2025-02-20T15:14:28Z",
+          "user": "Adamadcool1"
+        }
+      ]
+    },
+    {
+      "lang": "en",
+      "article": "Ege Melisa Bükmen",
+      "label": "Ege Melisa Bükmen",
+      "qid": "Q126725289",
+      "topRev": 1383262296,
+      "more": false,
+      "lead": "File:Ege Melisa Bükmen 4 Galatasaray WV TWVL 20261018 (1).JPG",
+      "timeline": [
+        {
+          "file": "File:Ege Melisa Bükmen 4 Galatasaray WV TWVL 20261018 (1).JPG",
+          "rev": 1383262296,
+          "ts": "2026-11-01T20:20:25Z",
+          "user": "Ozanozan"
+        },
+        {
+          "file": "File:Ege Melisa Bükmen, 2025 (cropped).jpg",
+          "rev": 1382747752,
+          "ts": "2026-10-30T02:18:59Z",
+          "user": "Zackmann08"
+        }
+      ]
+    },
+    {
+      "lang": "ru",
+      "article": "Пипунырова, Екатерина Викторовна",
+      "label": "Ekaterina Pipunyrova",
+      "qid": "Q109486832",
+      "topRev": 155654709,
+      "more": false,
+      "lead": "File:Ekaterina Pipunyrova 2 Zeren SK WV TWVL 20261014.JPG",
+      "timeline": [
+        {
+          "file": "File:Ekaterina Pipunyrova 2 Zeren SK WV TWVL 20261014.JPG",
+          "rev": null,
+          "ts": null,
+          "user": null
+        }
+      ]
+    },
+    {
+      "lang": "en",
+      "article": "Emil Kheri Imsgard",
+      "label": "Emil Kheri Imsgard",
+      "qid": "Q115868247",
+      "topRev": 1388746497,
+      "more": false,
+      "lead": "File:Emil Kheri Imsgard 98 Norway 20261108 (3) (cropped).JPG",
+      "timeline": [
+        {
+          "file": "File:Emil Kheri Imsgard 98 Norway 20261108 (3) (cropped).JPG",
+          "rev": null,
+          "ts": null,
+          "user": null
+        }
+      ]
+    },
+    {
+      "lang": "en",
+      "article": "Erik Palladino",
+      "label": "Erik Palladino",
+      "qid": "Q726165",
+      "topRev": 1385884049,
+      "more": false,
+      "lead": "File:Erik Palladino at TIFF 2026 01.jpg",
+      "timeline": [
+        {
+          "file": "File:Erik Palladino at TIFF 2026 01.jpg",
+          "rev": 1385884049,
+          "ts": "2026-11-15T20:05:16Z",
+          "user": "PaulLim11"
+        },
+        {
+          "file": "File:Erik Palladino (cropped).jpg",
+          "rev": 1374682764,
+          "ts": "2026-09-13T14:14:01Z",
+          "user": "~2026-49537-92"
+        },
+        {
+          "file": "File:erik-palladino sc 768x1024.png",
+          "rev": 879977912,
+          "ts": "2019-01-24T16:11:55Z",
+          "user": "Blasphemy616"
+        }
+      ]
+    },
+    {
+      "lang": "en",
+      "article": "Faretta (model)",
+      "label": "Faretta",
+      "qid": "Q78170960",
+      "topRev": 1388457998,
+      "more": false,
+      "lead": "File:Faretta Radic at the 83rd Venice FILM festival-30 (cropped).jpg",
+      "timeline": [
+        {
+          "file": "File:Faretta Radic at the 83rd Venice FILM festival-30 (cropped).jpg",
+          "rev": 1388457998,
+          "ts": "2026-11-28T07:38:35Z",
+          "user": "Mangroves"
+        }
+      ]
+    },
+    {
+      "lang": "en",
+      "article": "Gijs Naber",
+      "label": "Gijs Naber",
+      "qid": "Q2098106",
+      "topRev": 1385705378,
+      "more": false,
+      "lead": "File:Gijs Naber (2026) (cropped).png",
+      "timeline": [
+        {
+          "file": "File:Gijs Naber (2026) (cropped).png",
+          "rev": 1385705378,
+          "ts": "2026-11-14T21:04:40Z",
+          "user": "SamuelDamianova"
+        }
+      ]
+    },
+    {
+      "lang": "en",
+      "article": "Giorgos Fillios",
+      "label": "Giorgos Fillios",
+      "qid": "Q130306657",
+      "topRev": 1389041924,
+      "more": false,
+      "lead": "File:Giorgos Fillios 20261027.JPG",
+      "timeline": [
+        {
+          "file": "File:Giorgos Fillios 20261027.JPG",
+          "rev": 1389041924,
+          "ts": "2026-12-01T13:08:58Z",
+          "user": "Zafer"
+        }
+      ]
+    },
+    {
+      "lang": "en",
+      "article": "Henrik Jakobsen (handballer)",
+      "label": "Henrik Jakobsen",
+      "qid": "Q30208409",
+      "topRev": 1381100717,
+      "more": false,
+      "lead": "File:Henrik Jakobsen (handballer) 9 Norway 20261108 (4) (cropped).JPG",
+      "timeline": [
+        {
+          "file": "File:Henrik Jakobsen (handballer) 9 Norway 20261108 (4) (cropped).JPG",
+          "rev": null,
+          "ts": null,
+          "user": null
+        }
+      ]
+    },
+    {
+      "lang": "en",
+      "article": "Dawn Song",
+      "label": "Dawn Song",
+      "qid": "Q92701",
+      "topRev": 1387413422,
+      "more": false,
+      "lead": "File:ICLR 2025 - Dawn Song 01.jpg",
+      "timeline": [
+        {
+          "file": "File:ICLR 2025 - Dawn Song 01.jpg",
+          "rev": 1387413422,
+          "ts": "2026-11-23T21:12:18Z",
+          "user": "Rodw"
+        },
+        {
+          "file": "File:Dawn Song Headshot 01.jpg",
+          "rev": 1326853470,
+          "ts": "2025-12-11T06:56:31Z",
+          "user": "Xuthoria"
+        },
+        {
+          "file": "File:ICLR 2025 - Dawn Song 01.jpg",
+          "rev": 1318546481,
+          "ts": "2025-10-24T14:41:57Z",
+          "user": "InternetArchiveBot"
+        }
+      ]
+    },
+    {
+      "lang": "en",
+      "article": "India Pagán",
+      "label": "India Pagán",
+      "qid": "Q107568235",
+      "topRev": 1384090077,
+      "more": false,
+      "lead": "File:India Pagán 33 Puerto Rico 20260906 (1).JPG",
+      "timeline": [
+        {
+          "file": "File:India Pagán 33 Puerto Rico 20260906 (1).JPG",
+          "rev": 1384090077,
+          "ts": "2026-11-06T14:51:22Z",
+          "user": "Julievdh"
+        }
+      ]
+    },
+    {
+      "lang": "en",
+      "article": "James Sands",
+      "label": "James Sands",
+      "qid": "Q39676661",
+      "topRev": 1387015420,
+      "more": false,
+      "lead": "File:James Sands NYCFC v Chicago 25 July 2026-228.jpg",
+      "timeline": [
+        {
+          "file": "File:James Sands NYCFC v Chicago 25 July 2026-228.jpg",
+          "rev": 1387015420,
+          "ts": "2026-11-22T00:46:53Z",
+          "user": "Berlination"
+        },
+        {
+          "file": "File:Thiago Martins NYCFC v Chicago 25 July 2026-224.jpg",
+          "rev": 1387015344,
+          "ts": "2026-11-22T00:46:20Z",
+          "user": "Berlination"
+        },
+        {
+          "file": "File:James Sands 2022.jpg",
+          "rev": 1384598311,
+          "ts": "2026-11-09T01:57:15Z",
+          "user": "GreenC bot"
+        }
+      ]
+    },
+    {
+      "lang": "en",
+      "article": "Ke Huy Quan",
+      "label": "Ke Huy Quan",
+      "qid": "Q445017",
+      "topRev": 1387589760,
+      "more": true,
+      "lead": "File:Ke Huy Quan GalaxyCon Raleigh July, 24, 2026 724.jpg",
+      "timeline": [
+        {
+          "file": "File:Ke Huy Quan GalaxyCon Raleigh July, 24, 2026 724.jpg",
+          "rev": 1387589760,
+          "ts": "2026-11-24T18:23:48Z",
+          "user": "Blacksesamebao"
+        },
+        {
+          "file": "File:Ke Huy Quan at the White House (52902390767) (cropped).jpg",
+          "rev": 1386799986,
+          "ts": "2026-11-20T17:53:35Z",
+          "user": "Animalparty"
+        }
+      ]
+    },
+    {
+      "lang": "en",
+      "article": "Kehlani",
+      "label": "Kehlani",
+      "qid": "Q20657541",
+      "topRev": 1388410458,
+      "more": true,
+      "lead": "File:Kehlani at ESSENCE Festival of Culture 2026 (8) (cropped).jpg",
+      "timeline": [
+        {
+          "file": "File:Kehlani at ESSENCE Festival of Culture 2026 (8) (cropped).jpg",
+          "rev": 1388410458,
+          "ts": "2026-11-28T02:20:56Z",
+          "user": "Hjanseneeee"
+        },
+        {
+          "file": "File:Kehlani-New-Zealand-Warner-Music-Interview.png",
+          "rev": 1386900658,
+          "ts": "2026-11-21T08:12:32Z",
+          "user": "GreenC bot"
+        }
+      ]
+    },
+    {
+      "lang": "en",
+      "article": "Keon Thompson",
+      "label": "Keon Thompson",
+      "qid": "Q137893039",
+      "topRev": 1386908139,
+      "more": false,
+      "lead": "File:Keon Thompson 5 Manchester Basketball FIBA Europe Cup 20261021 (3).JPG",
+      "timeline": [
+        {
+          "file": "File:Keon Thompson 5 Manchester Basketball FIBA Europe Cup 20261021 (3).JPG",
+          "rev": 1386908139,
+          "ts": "2026-11-21T09:54:42Z",
+          "user": "CalDoesIt"
+        }
+      ]
+    },
+    {
+      "lang": "en",
+      "article": "Kevin Gulliksen",
+      "label": "Kevin Gulliksen",
+      "qid": "Q49867485",
+      "topRev": 1381103608,
+      "more": false,
+      "lead": "File:Kevin Gulliksen 44 Norway 20261108 (4) (cropped).JPG",
+      "timeline": [
+        {
+          "file": "File:Kevin Gulliksen 44 Norway 20261108 (4) (cropped).JPG",
+          "rev": null,
+          "ts": null,
+          "user": null
+        }
+      ]
+    },
+    {
+      "lang": "en",
+      "article": "Marine Fauthoux",
+      "label": "Marine Fauthoux",
+      "qid": "Q55974078",
+      "topRev": 1386494114,
+      "more": false,
+      "lead": "File:Marine Fauthoux 4 Galatasaray WB EuroLeague Women 20261029 (2).JPG",
+      "timeline": [
+        {
+          "file": "File:Marine Fauthoux 4 Galatasaray WB EuroLeague Women 20261029 (2).JPG",
+          "rev": 1386494114,
+          "ts": "2026-11-18T21:35:17Z",
+          "user": "Ozanozan"
+        },
+        {
+          "file": "File:Marine Fauthoux (24.05.21).jpg",
+          "rev": 1385802532,
+          "ts": "2026-11-15T07:46:38Z",
+          "user": "ZackBot"
+        }
+      ]
+    },
+    {
+      "lang": "de",
+      "article": "Marleen Valien",
+      "label": "Marleen Valien",
+      "qid": "Q87399383",
+      "topRev": 271573901,
+      "more": false,
+      "lead": "File:Marleen Vallen 79th Locarno Film Festival-28.jpg",
+      "timeline": [
+        {
+          "file": "File:Marleen Vallen 79th Locarno Film Festival-28.jpg",
+          "rev": 271573901,
+          "ts": "2026-10-24T08:45:25Z",
+          "user": "IgorCalzone1"
+        }
+      ]
+    },
+    {
+      "lang": "en",
+      "article": "Marquesha Davis",
+      "label": "Marquesha Davis",
+      "qid": "Q119545713",
+      "topRev": 1388145336,
+      "more": false,
+      "lead": "File:Marquesha Davis 2 Botaş SK TKBSL 20251106 (1).jpg",
+      "timeline": [
+        {
+          "file": "File:Marquesha Davis 2 Botaş SK TKBSL 20251106 (1).jpg",
+          "rev": 1388145336,
+          "ts": "2026-11-26T20:12:09Z",
+          "user": "Masohpotato"
+        }
+      ]
+    },
+    {
+      "lang": "fr",
+      "article": "Maxence Lemoine",
+      "label": "Maxence Lemoine",
+      "qid": "Q132472224",
+      "topRev": 241554994,
+      "more": false,
+      "lead": "File:Maxence Lemoine 2 SIG Strasbourg BCL 20261020 (6).JPG",
+      "timeline": [
+        {
+          "file": "File:Maxence Lemoine 2 SIG Strasbourg BCL 20261020 (6).JPG",
+          "rev": 241554994,
+          "ts": "2026-11-21T22:38:38Z",
+          "user": "JiCoJiCoJiCo"
+        }
+      ]
+    },
+    {
+      "lang": "fr",
+      "article": "Neftali Difuidi",
+      "label": "Neftali Difuidi",
+      "qid": "Q108444459",
+      "topRev": 241537264,
+      "more": false,
+      "lead": "File:Neftali Difuidi 6 SIG Strasbourg BCL 20261020 (1).JPG",
+      "timeline": [
+        {
+          "file": "File:Neftali Difuidi 6 SIG Strasbourg BCL 20261020 (1).JPG",
+          "rev": 241537264,
+          "ts": "2026-11-21T11:30:23Z",
+          "user": "Rashinseita"
+        },
+        {
+          "file": "File:Neftali Difuidi a.jpg",
+          "rev": 241537233,
+          "ts": "2026-11-21T11:28:35Z",
+          "user": "Rashinseita"
+        }
+      ]
+    },
+    {
+      "lang": "en",
+      "article": "Wiaan Mulder",
+      "label": "Wiaan Mulder",
+      "qid": "Q27107148",
+      "topRev": 1388063258,
+      "more": true,
+      "lead": "File:RSA vs AUS Day 2-38.jpg",
+      "timeline": [
+        {
+          "file": "File:RSA vs AUS Day 2-38.jpg",
+          "rev": 1388063258,
+          "ts": "2026-11-26T13:07:33Z",
+          "user": "Axxter99"
+        }
+      ]
+    },
+    {
+      "lang": "en",
+      "article": "Richard Illingworth",
+      "label": "Richard Illingworth",
+      "qid": "Q7326673",
+      "topRev": 1388235806,
+      "more": true,
+      "lead": "File:RSA vs AUS Day 3-Richard Illingworth-1.jpg",
+      "timeline": [
+        {
+          "file": "File:RSA vs AUS Day 3-Richard Illingworth-1.jpg",
+          "rev": 1388235806,
+          "ts": "2026-11-27T05:22:39Z",
+          "user": "Axxter99"
+        },
+        {
+          "file": "File:Richard illingworth.jpg",
+          "rev": 1388132751,
+          "ts": "2026-11-26T19:13:09Z",
+          "user": "DadaNeem"
+        }
+      ]
+    },
+    {
+      "lang": "en",
+      "article": "Ramla Ali",
+      "label": "Ramla Ali",
+      "qid": "Q56249826",
+      "topRev": 1388513781,
+      "more": false,
+      "lead": "File:Ramla Ali at BFI LFF 2026 01 (cropped).jpg",
+      "timeline": [
+        {
+          "file": "File:Ramla Ali at BFI LFF 2026 01 (cropped).jpg",
+          "rev": 1388513781,
+          "ts": "2026-11-28T14:47:18Z",
+          "user": "Jonesey95"
+        },
+        {
+          "file": "File:RamlaAli WorldTitleWin Texas8thNovember.jpg",
+          "rev": 1386824059,
+          "ts": "2026-11-20T20:48:19Z",
+          "user": "Onptl"
+        },
+        {
+          "file": "File:Ramla Ali at BFI LFF 2026 01 (cropped).jpg",
+          "rev": 1384995021,
+          "ts": "2026-11-11T08:06:40Z",
+          "user": "Morpheus4200"
+        }
+      ]
+    },
+    {
+      "lang": "en",
+      "article": "Ron Wasserman",
+      "label": "Ron Wasserman",
+      "qid": "Q2399644",
+      "topRev": 1388524595,
+      "more": true,
+      "lead": "File:Ron Wasserman at Los Angeles Comic Con 2026-2.jpg",
+      "timeline": [
+        {
+          "file": "File:Ron Wasserman at Los Angeles Comic Con 2026-2.jpg",
+          "rev": 1388524595,
+          "ts": "2026-11-28T16:09:26Z",
+          "user": "Issac I Navarro"
+        },
+        {
+          "file": "File:Ron Wasserman by Gage Skidmore.jpg",
+          "rev": 1388395521,
+          "ts": "2026-11-28T00:44:41Z",
+          "user": "IramaTanahAir"
+        }
+      ]
+    },
+    {
+      "lang": "en",
+      "article": "Russell Tovey",
+      "label": "Russell Tovey",
+      "qid": "Q716998",
+      "topRev": 1388897840,
+      "more": false,
+      "lead": "File:Russell Tovey attends the UK premiere of the documentary \"Queer Edward II\" during the 70th BFI London Film Festival at Vue West End on October 11, 2026 in London, England. 03.jpg",
+      "timeline": [
+        {
+          "file": "File:Russell Tovey attends the UK premiere of the documentary \"Queer Edward II\" during the 70th BFI London Film Festival at Vue West End on October 11, 2026 in London, England. 03.jpg",
+          "rev": 1388897840,
+          "ts": "2026-11-30T19:47:57Z",
+          "user": "Youknowmyname657"
+        },
+        {
+          "file": "File:Russell Tovey in May 2025 (cropped).jpg",
+          "rev": 1385787717,
+          "ts": "2026-11-15T05:37:27Z",
+          "user": "GreenC bot"
+        },
+        {
+          "file": "File:Russell Tovey (cropped).jpg",
+          "rev": 1301773835,
+          "ts": "2025-07-21T16:04:51Z",
+          "user": "Uriahheep228"
+        }
+      ]
+    },
+    {
+      "lang": "tr",
+      "article": "Rüzgar Fenemen",
+      "label": "Ruzgar Fenemen",
+      "qid": "Q135351842",
+      "topRev": 38702969,
+      "more": false,
+      "lead": "File:Rüzgar Fenemen 20261113.JPG",
+      "timeline": [
+        {
+          "file": "File:Rüzgar Fenemen 20261113.JPG",
+          "rev": null,
+          "ts": null,
+          "user": null
+        }
+      ]
+    },
+    {
+      "lang": "fr",
+      "article": "Sam Alajiki",
+      "label": "Sam Alajiki",
+      "qid": "Q135356121",
+      "topRev": 241551800,
+      "more": false,
+      "lead": "File:Sam Alajiki 64 SIG Strasbourg BCL 20261020 (3).JPG",
+      "timeline": [
+        {
+          "file": "File:Sam Alajiki 64 SIG Strasbourg BCL 20261020 (3).JPG",
+          "rev": 241551800,
+          "ts": "2026-11-21T20:45:08Z",
+          "user": "JiCoJiCoJiCo"
+        }
+      ]
+    },
+    {
+      "lang": "it",
+      "article": "Saverio Santangelo",
+      "label": "Saverio Santangelo",
+      "qid": "Q141612903",
+      "topRev": 152992667,
+      "more": false,
+      "lead": "File:Saverio Santangelo at 83rd Venice International Film Festival-5.jpg",
+      "timeline": [
+        {
+          "file": "File:Saverio Santangelo at 83rd Venice International Film Festival-5.jpg",
+          "rev": null,
+          "ts": null,
+          "user": null
+        }
+      ]
+    },
+    {
+      "lang": "da",
+      "article": "Mikael Rieks",
+      "label": "Mikael Rieks",
+      "qid": "Q12327119",
+      "topRev": 12137257,
+      "more": false,
+      "lead": "File:Seminci 2026 - Mikael Rieks - 1 (cropped).jpg",
+      "timeline": [
+        {
+          "file": "File:Seminci 2026 - Mikael Rieks - 1 (cropped).jpg",
+          "rev": null,
+          "ts": null,
+          "user": null
+        }
+      ]
+    },
+    {
+      "lang": "en",
+      "article": "Pepa Blanes",
+      "label": "Pepa Blanes",
+      "qid": "Q63677456",
+      "topRev": 1388734129,
+      "more": false,
+      "lead": "File:Seminci 2026 - Pepa Blanes - 1.jpg",
+      "timeline": [
+        {
+          "file": "File:Seminci 2026 - Pepa Blanes - 1.jpg",
+          "rev": 1388734129,
+          "ts": "2026-11-29T20:50:01Z",
+          "user": "LeoGe25"
+        }
+      ]
+    },
+    {
+      "lang": "ca",
+      "article": "Sandra Sánchez",
+      "label": "Sandra Sánchez",
+      "qid": "Q98540736",
+      "topRev": 38890860,
+      "more": false,
+      "lead": "File:Seminci 2026 - Sandra Sánchez - 1 (cropped).jpg",
+      "timeline": [
+        {
+          "file": "File:Seminci 2026 - Sandra Sánchez - 1 (cropped).jpg",
+          "rev": null,
+          "ts": null,
+          "user": null
+        }
+      ]
+    },
+    {
+      "lang": "en",
+      "article": "Raumesh Akbari",
+      "label": "Raumesh Akbari",
+      "qid": "Q17091193",
+      "topRev": 1387103495,
+      "more": false,
+      "lead": "File:Senator Raumesh Akbari 070526.jpg",
+      "timeline": [
+        {
+          "file": "File:Senator Raumesh Akbari 070526.jpg",
+          "rev": 1387103495,
+          "ts": "2026-11-22T15:15:31Z",
+          "user": "GünniX"
+        },
+        {
+          "file": "File:Raumesh Akbari 2021 (cropped).jpg",
+          "rev": 1371784909,
+          "ts": "2026-08-28T12:28:45Z",
+          "user": "SecretName101"
+        },
+        {
+          "file": "File:Raumesh Akbari (13785700793).jpg",
+          "rev": 1244277455,
+          "ts": "2024-09-06T03:02:23Z",
+          "user": "JJMC89 bot III"
+        }
+      ]
+    },
+    {
+      "lang": "en",
+      "article": "Siang Lu",
+      "label": "Siang Lu",
+      "qid": "Q135938751",
+      "topRev": 1386912437,
+      "more": false,
+      "lead": "File:Siang Lu at Queenscliffe Literary Festival 2025.jpg",
+      "timeline": [
+        {
+          "file": "File:Siang Lu at Queenscliffe Literary Festival 2025.jpg",
+          "rev": 1386912437,
+          "ts": "2026-11-21T10:55:05Z",
+          "user": "LivelyRatification"
+        }
+      ]
+    },
+    {
+      "lang": "en",
+      "article": "Tomas Masiulis",
+      "label": "Tomas Masiulis",
+      "qid": "Q2568668",
+      "topRev": 1387759577,
+      "more": false,
+      "lead": "File:Tomas Masiulis BC Žalgiris EuroLeague 20261013 (1).JPG",
+      "timeline": [
+        {
+          "file": "File:Tomas Masiulis BC Žalgiris EuroLeague 20261013 (1).JPG",
+          "rev": 1387759577,
+          "ts": "2026-11-25T09:07:53Z",
+          "user": "Zafer"
+        },
+        {
+          "file": "File:2022-03-22 ALBA Berlin gegen FC Barcelona Bàsquet (EuroLeague 2021-22) by Sandro Halank–042.jpg",
+          "rev": 1385742816,
+          "ts": "2026-11-15T01:04:58Z",
+          "user": "ZackBot"
+        },
+        {
+          "file": "File:Replace this image male.svg",
+          "rev": 487317525,
+          "ts": "2012-04-14T10:31:20Z",
+          "user": "HRoestBot"
+        }
+      ]
+    },
+    {
+      "lang": "en",
+      "article": "Travis Scott",
+      "label": "Travis Scott",
+      "qid": "Q13605596",
+      "topRev": 1388094242,
+      "more": false,
+      "lead": "File:TravisScott-byPhilipRomano (cropped).jpg",
+      "timeline": [
+        {
+          "file": "File:TravisScott-byPhilipRomano (cropped).jpg",
+          "rev": 1388094242,
+          "ts": "2026-11-26T15:30:48Z",
+          "user": "1isall"
+        },
+        {
+          "file": "File:2025-0120 Cole Gahagan Michael Rubin Travis Scott (cropped).jpg",
+          "rev": 1364457801,
+          "ts": "2026-07-16T17:39:10Z",
+          "user": "Kqol"
+        },
+        {
+          "file": "File:2025-0120 Cole Gahagan [[File:Travis Scott - Openair Frauenfeld 2019 08.jpg",
+          "rev": 1325754957,
+          "ts": "2025-12-05T00:06:35Z",
+          "user": "Ahmed2938039292"
+        }
+      ]
+    },
+    {
+      "lang": "fr",
+      "article": "Tymu Chenery",
+      "label": "Tymu Chenery",
+      "qid": "Q106818448",
+      "topRev": 241554895,
+      "more": false,
+      "lead": "File:Tymu Chenery 1 SIG Strasbourg BCL 20261020 (2).JPG",
+      "timeline": [
+        {
+          "file": "File:Tymu Chenery 1 SIG Strasbourg BCL 20261020 (2).JPG",
+          "rev": 241554895,
+          "ts": "2026-11-21T22:36:16Z",
+          "user": "JiCoJiCoJiCo"
+        }
+      ]
+    },
+    {
+      "lang": "en",
+      "article": "Ulrich Köhler (director)",
+      "label": "Ulrich Köhler",
+      "qid": "Q108420",
+      "topRev": 1387314182,
+      "more": false,
+      "lead": "File:Ulrich Köhler on the Green Carpet at the 2025 Zurich Film Festival.jpg",
+      "timeline": [
+        {
+          "file": "File:Ulrich Köhler on the Green Carpet at the 2025 Zurich Film Festival.jpg",
+          "rev": 1387314182,
+          "ts": "2026-11-23T10:47:52Z",
+          "user": "AbigailBuccaneer"
+        }
+      ]
+    },
+    {
+      "lang": "de",
+      "article": "Vincho Nchogu",
+      "label": "Vincho Nchogu",
+      "qid": "Q137356505",
+      "topRev": 272380377,
+      "more": false,
+      "lead": "File:Vincho Nchogu at 82nd Venice International Film Festival-1 (cropped).jpg",
+      "timeline": [
+        {
+          "file": "File:Vincho Nchogu at 82nd Venice International Film Festival-1 (cropped).jpg",
+          "rev": null,
+          "ts": null,
+          "user": null
+        }
+      ]
+    },
+    {
+      "lang": "tr",
+      "article": "Yahya Başaran",
+      "label": "Yahya Basaran",
+      "qid": "Q140465482",
+      "topRev": 38740475,
+      "more": false,
+      "lead": "File:Yahya Başaran 14 Australia 20260627 (4) (cropped).jpg",
+      "timeline": [
+        {
+          "file": "File:Yahya Başaran 14 Australia 20260627 (4) (cropped).jpg",
+          "rev": null,
+          "ts": null,
+          "user": null
+        }
+      ]
+    },
+    {
+      "lang": "en",
+      "article": "Zooey Deschanel",
+      "label": "Zooey Deschanel",
+      "qid": "Q191719",
+      "topRev": 1388311845,
+      "more": false,
+      "lead": "File:Zooey Deschanel - Song Sung Blue.jpg",
+      "timeline": [
+        {
+          "file": "File:Zooey Deschanel - Song Sung Blue.jpg",
+          "rev": 1388311845,
+          "ts": "2026-11-27T14:54:12Z",
+          "user": "GreenC bot"
+        },
+        {
+          "file": "File:Zooey Deschanel 2012.jpg",
+          "rev": 1386366931,
+          "ts": "2026-11-18T04:12:35Z",
+          "user": "Flame, not lame"
+        },
+        {
+          "file": "File:Zooey Deschanel - Song Sung Blue.jpg",
+          "rev": 1365381352,
+          "ts": "2026-07-22T01:34:08Z",
+          "user": "GreenC bot"
+        }
+      ]
     }
   ],
   "depth": 4,
   "bg": {
-    "lastFull": "2026-11-16T11:57:40.516Z",
-    "lastRun": "2026-11-30T13:46:41.809Z",
-    "lastMode": "new"
+    "lastFull": "2026-12-01T19:59:15.532Z",
+    "lastRun": "2026-12-01T19:59:15.532Z",
+    "lastMode": "full"
   }
 }
