@@ -2,7 +2,7 @@
   "schema": 1,
   "algoVersion": 3,
   "identity": "category|Category:Photographs by Mateusz Malta",
-  "asOf": "2026-12-01T19:06:00.103Z",
+  "asOf": "2026-12-07T13:18:31.792Z",
   "input": {
     "type": "category",
     "title": "Category:Photographs by Mateusz Malta"
@@ -1809,7 +1809,7 @@
   "depth": 1,
   "bg": {
     "lastFull": "2026-12-01T19:06:00.102Z",
-    "lastRun": "2026-12-01T19:06:00.102Z",
-    "lastMode": "full"
+    "lastRun": "2026-12-07T13:18:31.792Z",
+    "lastMode": "new"
   }
 }
