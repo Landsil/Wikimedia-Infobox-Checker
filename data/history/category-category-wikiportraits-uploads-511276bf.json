@@ -2,19 +2,19 @@
   "schema": 1,
   "algoVersion": 3,
   "identity": "category|Category:WikiPortraits uploads",
-  "asOf": "2026-12-21T10:42:12.052Z",
+  "asOf": "2026-12-28T11:37:34.802Z",
   "input": {
     "type": "category",
     "title": "Category:WikiPortraits uploads"
   },
   "type": "category",
   "count": 3,
-  "addedThrough": "2026-12-21T10:25:27Z",
+  "addedThrough": "2026-12-28T06:28:48Z",
   "exclude": [
     "Category:WikiPortraits photos of animals"
   ],
   "uncapped": true,
-  "scanned": 146710,
+  "scanned": 148826,
   "pending": [],
   "done": [
     "fr:Laurène Marx",
@@ -10346,7 +10346,107 @@
     "en:Marcia Gay Harden",
     "en:Marla Mindelle",
     "en:Matthew Goode",
-    "en:Stephanie Kurtzuba"
+    "en:Stephanie Kurtzuba",
+    "en:Andrew Fleming",
+    "en:Angie Katsanevas",
+    "en:Ashley Park (actress)",
+    "en:Bruno Gouery",
+    "en:Heidi Klum",
+    "en:Hudson Westbrook",
+    "en:Kathy Hochul",
+    "en:Lamorne Morris",
+    "en:Lily Collins",
+    "en:Lucas Bravo",
+    "en:Martha Stewart",
+    "en:Minnie Driver",
+    "en:Rob Riggle",
+    "en:Sebastien Pillay",
+    "en:Cécile Paris",
+    "en:Eduard Hovy",
+    "en:Bjørn Jamtveit",
+    "es:Estefanía Piñeres",
+    "en:Davante Adams",
+    "tr:Zekeriya Yiğit Tekin",
+    "ja:伊礼姫奈",
+    "en:Abdoulaye N'Doye",
+    "es:Alberto Sánchez Sixto",
+    "es:Alessandro Magro",
+    "arz:انتوين تشيڤرير",
+    "fr:Bruno Cingala-Mata",
+    "de:Daniele Baiesi",
+    "en:Darius Thompson",
+    "en:Davide Bonora",
+    "it:Devon Daniels",
+    "en:Devon Hall",
+    "en:Diego Flaccadori",
+    "en:Emilio Kovačić",
+    "en:Garrison Mathews",
+    "en:Giampaolo Ricci",
+    "en:György Golomán",
+    "en:Heiko Rannula",
+    "es:Jakub Zamojski",
+    "en:Jason Burnell",
+    "en:Kevarrius Hayes",
+    "en:Kristers Zoriks",
+    "en:Luca Banchi",
+    "de:Marc-Owen Fodzo Dada",
+    "es:Mario Majkić",
+    "en:Marko Simonović (basketball, born 1999)",
+    "en:Mathieu Wojciechowski",
+    "de:Mathis Dossou-Yovo",
+    "es:Mehdi Difallah",
+    "en:Michał Kolenda",
+    "en:Moses Wright",
+    "en:Oliver Stević",
+    "en:Ousmane Diop (basketball)",
+    "en:Pedro Martínez (basketball)",
+    "es:Saulius Račys",
+    "de:Stefan Ivanović",
+    "en:Stefano Tonut",
+    "en:Vanja Marinković",
+    "en:Vincent Collet",
+    "en:Vladimir Micov",
+    "pl:Wojciech Tomaszewski (koszykarz)",
+    "pl:Zachary Freemantle",
+    "de:Georg Pöhle",
+    "de:Tobias Heinzelmann (Handballspieler)",
+    "de:Yonatan Dayan",
+    "en:Paweł Pawlikowski",
+    "en:Adam McArthur",
+    "en:Alyssa Wong",
+    "en:Ashley Miller (screenwriter)",
+    "en:Charlie Hunnam",
+    "en:Dan Parent",
+    "en:Dan Povenmire",
+    "en:David Labrava",
+    "en:Dee Bradley Baker",
+    "en:Emily Hampshire",
+    "en:Erik Knudsen",
+    "en:Fabien Frankel",
+    "en:Francis Manapul",
+    "en:Joseph Mazzello",
+    "en:Mark A. Altman",
+    "en:Nico Tortorella",
+    "en:Nolan North",
+    "en:Patrick Warburton",
+    "en:Ron Perlman",
+    "en:Stephen Amell",
+    "en:Tom DeFalco",
+    "en:Tommy Flanagan (actor)",
+    "en:Andrea Guasch",
+    "en:Clara Alvarado",
+    "ca:Isa Calderón",
+    "en:Iván Luengo",
+    "uk:Мафальда Карбонелл",
+    "es:Manuel Francisco Reina",
+    "es:Valeria Camporesi",
+    "en:Brice Sensabaugh",
+    "en:Darryn Peterson",
+    "en:Keyonte George",
+    "en:Kobe Sanders",
+    "en:Kris Dunn",
+    "en:Max Strus",
+    "en:Sviatoslav Mykhailiuk"
   ],
   "people": [
     {
@@ -10373,10 +10473,11 @@
       "qid": "Q17122133",
       "topRev": 76357752,
       "more": false,
-      "lead": "File:Ahmad Mansour at the Frankfurt Book Fair 2026-7852.jpg",
+      "lead": "File:Ahmad Mansour at Frankfurt Book Fair 2018 (1).jpg",
+      "outside": true,
       "timeline": [
         {
-          "file": "File:Ahmad Mansour at the Frankfurt Book Fair 2026-7852.jpg",
+          "file": "File:Ahmad Mansour at Frankfurt Book Fair 2018 (1).jpg",
           "rev": null,
           "ts": null,
           "user": null
@@ -14917,10 +15018,17 @@
       "article": "Tom Riley (actor)",
       "label": "Tom Riley",
       "qid": "Q6148197",
-      "topRev": 1375506561,
+      "topRev": 1392879883,
       "more": false,
-      "lead": "File:TomRiley-byPhilipRomano.jpg",
+      "lead": "File:TomRiley-by-MichaelBuckner.png",
+      "outside": true,
       "timeline": [
+        {
+          "file": "File:TomRiley-by-MichaelBuckner.png",
+          "rev": 1392879883,
+          "ts": "2026-12-22T19:42:28Z",
+          "user": "~2026-66298-41"
+        },
         {
           "file": "File:TomRiley-byPhilipRomano.jpg",
           "rev": 1375506561,
@@ -14932,12 +15040,6 @@
           "rev": 1321727761,
           "ts": "2025-11-12T08:02:48Z",
           "user": "~2025-32950-59"
-        },
-        {
-          "file": "File:I want Candy London Movie Premiere (48).jpg",
-          "rev": 1059301161,
-          "ts": "2021-12-08T17:34:58Z",
-          "user": "CreecregofLife"
         }
       ]
     },
@@ -29738,15 +29840,21 @@
       "article": "Brook Lopez",
       "label": "Brook Lopez",
       "qid": "Q460131",
-      "topRev": 1379556549,
-      "more": true,
-      "lead": "File:Brook Lopez 20260826 (4) (cropped).JPG",
+      "topRev": 1393526768,
+      "more": false,
+      "lead": "File:BROOK LOPEZ rises for a jumper over MO BAMBA, November 17, 2026 (cropped).jpg",
       "timeline": [
         {
+          "file": "File:BROOK LOPEZ rises for a jumper over MO BAMBA, November 17, 2026 (cropped).jpg",
+          "rev": 1393526768,
+          "ts": "2026-12-27T11:44:27Z",
+          "user": "Warrenosborne26"
+        },
+        {
           "file": "File:Brook Lopez 20260826 (4) (cropped).JPG",
-          "rev": 1379556549,
-          "ts": "2026-10-10T18:10:36Z",
-          "user": "SchlurcherBot"
+          "rev": 1392847325,
+          "ts": "2026-12-22T14:43:58Z",
+          "user": "TableFor1"
         },
         {
           "file": "File:Brook Lopez (White House visit).jpg",
@@ -33414,15 +33522,21 @@
       "article": "Theo Rossi",
       "label": "Theo Rossi",
       "qid": "Q44362",
-      "topRev": 1379047668,
-      "more": true,
-      "lead": "File:Theo Rossi at 79th Locarno Film Festival - Red Carpet - Day 9-14 (cropped).jpg",
+      "topRev": 1392996082,
+      "more": false,
+      "lead": "File:Theo Rossi GalaxyCon Columbus 12-6-2026 0081.JPG",
       "timeline": [
         {
+          "file": "File:Theo Rossi GalaxyCon Columbus 12-6-2026 0081.JPG",
+          "rev": 1392996082,
+          "ts": "2026-12-23T15:20:11Z",
+          "user": "Npgeek73"
+        },
+        {
           "file": "File:Theo Rossi at 79th Locarno Film Festival - Red Carpet - Day 9-14 (cropped).jpg",
-          "rev": 1379047668,
-          "ts": "2026-10-07T16:19:38Z",
-          "user": "KidsAndTheirGadgets"
+          "rev": 1387387897,
+          "ts": "2026-11-23T19:11:47Z",
+          "user": "~2026-47656-29"
         },
         {
           "file": "File:Theo Rossi by Gage Skidmore.jpg",
@@ -33930,15 +34044,22 @@
       "article": "Patrick Gibson (actor)",
       "label": "Patrick Gibson",
       "qid": "Q28003087",
-      "topRev": 1368733600,
+      "topRev": 1393590765,
       "more": false,
-      "lead": "File:Patrick Gibson at MCM Brum 2026 01.jpg",
+      "lead": "File:Patrick Gibson at MCM Brum 2026 01 (3 by 4).jpg",
+      "outside": true,
       "timeline": [
         {
-          "file": "File:Patrick Gibson at MCM Brum 2026 01.jpg",
-          "rev": 1368733600,
-          "ts": "2026-08-10T20:01:33Z",
-          "user": "JaceMerlyn"
+          "file": "File:Patrick Gibson at MCM Brum 2026 01 (3 by 4).jpg",
+          "rev": 1393590765,
+          "ts": "2026-12-27T21:18:30Z",
+          "user": "ClarkBurbank"
+        },
+        {
+          "file": "File:Patrick Gibson at MCM Brum 2026 01 (cropped 2).jpg",
+          "rev": 1393347674,
+          "ts": "2026-12-26T05:49:54Z",
+          "user": "Bingus04"
         },
         {
           "file": "File:Patrick Gibson by Gage Skidmore.jpg",
@@ -34426,15 +34547,22 @@
       "article": "Irene Diaz",
       "label": "Irene Diaz",
       "qid": "Q19969424",
-      "topRev": 1373551516,
+      "topRev": 1393150286,
       "more": false,
-      "lead": "File:Irene Diaz San Jose Jazz Summer Fest 2026 01.jpg",
+      "lead": "File:Irene Diaz in Downtown Los Angeles.jpg",
+      "outside": true,
       "timeline": [
         {
+          "file": "File:Irene Diaz in Downtown Los Angeles.jpg",
+          "rev": 1393150286,
+          "ts": "2026-12-24T16:29:05Z",
+          "user": "Rodw"
+        },
+        {
           "file": "File:Irene Diaz San Jose Jazz Summer Fest 2026 01.jpg",
-          "rev": 1373551516,
-          "ts": "2026-09-06T16:19:22Z",
-          "user": "CutlassBot"
+          "rev": 1383369117,
+          "ts": "2026-11-02T09:23:45Z",
+          "user": "Suðurhafsljósæta"
         }
       ]
     },
@@ -38005,9 +38133,9 @@
       "article": "Rainn Wilson",
       "label": "Rainn Wilson",
       "qid": "Q349548",
-      "topRev": 1392577524,
+      "topRev": 1393640781,
       "more": false,
-      "lead": "File:Rainn Wilson by Liz Viggiano.jpg",
+      "lead": null,
       "outside": true,
       "timeline": [
         {
@@ -39573,27 +39701,27 @@
       "article": "Ralph Macchio",
       "label": "Ralph Macchio",
       "qid": "Q73346",
-      "topRev": 1380186674,
+      "topRev": 1393005947,
       "more": false,
-      "lead": "File:RalphMacchio-byPhilipRomano.jpg",
+      "lead": "File:Ralph Macchio GalaxyCon Columbus 12-4-2026 0021.jpg",
       "timeline": [
         {
+          "file": "File:Ralph Macchio GalaxyCon Columbus 12-4-2026 0021.jpg",
+          "rev": 1393005947,
+          "ts": "2026-12-23T16:57:23Z",
+          "user": "Npgeek73"
+        },
+        {
           "file": "File:RalphMacchio-byPhilipRomano.jpg",
-          "rev": 1380186674,
-          "ts": "2026-10-14T08:08:26Z",
-          "user": "Xcliff06"
+          "rev": 1392546741,
+          "ts": "2026-12-20T17:29:52Z",
+          "user": "Obi-WanKenobi-2005"
         },
         {
           "file": "File:Ralph Macchio GalaxyCon Raleigh July, 24, 2026 992.jpg",
           "rev": 1377434536,
           "ts": "2026-09-29T10:34:52Z",
           "user": "The Film Creator"
-        },
-        {
-          "file": "File:Ralph Macchio Photo Op GalaxyCon Richmond 2019 (3x4 cropped).jpg",
-          "rev": 1368521747,
-          "ts": "2026-08-09T15:18:03Z",
-          "user": "Ldavinx"
         }
       ]
     },
@@ -42416,11 +42544,16 @@
       "article": "Sofia Camara",
       "label": "Sofia Camara",
       "qid": "Q135766417",
-      "topRev": 1392279698,
+      "topRev": 1392768491,
       "more": false,
-      "lead": "File:Sofia Camara Berlin 19072026.jpg",
-      "outside": true,
+      "lead": "File:Sofia Camara at 2026 Montreux Jazz Festival (cropped).jpg",
       "timeline": [
+        {
+          "file": "File:Sofia Camara at 2026 Montreux Jazz Festival (cropped).jpg",
+          "rev": 1392768491,
+          "ts": "2026-12-22T01:27:36Z",
+          "user": "EGilham"
+        },
         {
           "file": "File:Sofia Camara Berlin 19072026.jpg",
           "rev": 1392279698,
@@ -42432,12 +42565,6 @@
           "rev": 1384744437,
           "ts": "2026-11-09T22:37:38Z",
           "user": "WikiCleanerBot"
-        },
-        {
-          "file": "File:Sofia Camara Berlin.jpg",
-          "rev": 1380624266,
-          "ts": "2026-10-16T22:20:57Z",
-          "user": "Eihel"
         }
       ]
     },
@@ -53666,7 +53793,7 @@
       "qid": "Q1587689",
       "topRev": 1380023495,
       "more": false,
-      "lead": "File:Mathew Ryan Australia v USA 19 June 2026-119.jpg",
+      "lead": "File:Mathew Ryan Australia v USA 19 June 2026-119 (cropped).jpg",
       "timeline": [
         {
           "file": "File:Mathew Ryan Australia v USA 19 June 2026-119.jpg",
@@ -57150,15 +57277,22 @@
       "article": "Emmanuel Agbadou",
       "label": "Emmanuel Agbadou",
       "qid": "Q69523791",
-      "topRev": 1379852733,
-      "more": true,
-      "lead": "File:Emmanuel Agbadou Cote D'Ivoire v Ecuador 14 June 2026-52.jpg",
+      "topRev": 1393444165,
+      "more": false,
+      "lead": "File:Emmanuel Agbadou.jpg",
+      "outside": true,
       "timeline": [
         {
+          "file": "File:Emmanuel Agbadou.jpg",
+          "rev": 1393444165,
+          "ts": "2026-12-26T22:46:22Z",
+          "user": "RafaPL"
+        },
+        {
           "file": "File:Emmanuel Agbadou Cote D'Ivoire v Ecuador 14 June 2026-52.jpg",
-          "rev": 1379852733,
-          "ts": "2026-10-12T07:22:01Z",
-          "user": "Nukro666"
+          "rev": 1390954524,
+          "ts": "2026-12-11T17:00:13Z",
+          "user": "RafaPL"
         },
         {
           "file": "File:Emmanuel Agbadou.jpg",
@@ -62800,7 +62934,7 @@
       "qid": "Q235772",
       "topRev": 1375333206,
       "more": false,
-      "lead": "File:Keisha Buchanan at SXSW London 2026.jpg",
+      "lead": "File:Keisha Buchanan at SXSW London 2026 (cropped).jpg",
       "timeline": [
         {
           "file": "File:Keisha Buchanan at SXSW London 2026.jpg",
@@ -63652,27 +63786,27 @@
       "article": "Armin Shimerman",
       "label": "Armin Shimerman",
       "qid": "Q353101",
-      "topRev": 1377139301,
+      "topRev": 1392924539,
       "more": false,
-      "lead": "File:Armin Shimerman GalaxyCon Nashville 052026-12.jpg",
+      "lead": "File:Armin Shimerman GalaxyCon Columbus 12-4-2026 0025.JPG",
       "timeline": [
         {
+          "file": "File:Armin Shimerman GalaxyCon Columbus 12-4-2026 0025.JPG",
+          "rev": 1392924539,
+          "ts": "2026-12-23T01:35:02Z",
+          "user": "Npgeek73"
+        },
+        {
           "file": "File:Armin Shimerman GalaxyCon Nashville 052026-12.jpg",
-          "rev": 1377139301,
-          "ts": "2026-09-28T01:52:53Z",
-          "user": "Quaerens-veritatem"
+          "rev": 1390365718,
+          "ts": "2026-12-09T02:28:54Z",
+          "user": "DoItFastDoItUrgent"
         },
         {
           "file": "File:Armin Shimerman Photo Op GalaxyCon Richmond 2020.jpg",
           "rev": 1357541835,
           "ts": "2026-06-03T06:50:27Z",
           "user": "Quaerens-veritatem"
-        },
-        {
-          "file": "File:Armin Shimerman Photo Op GalaxyCon Austin 2023.jpg",
-          "rev": 1290623219,
-          "ts": "2025-05-15T23:39:53Z",
-          "user": "68.116.97.155"
         }
       ]
     },
@@ -64667,14 +64801,20 @@
       "article": "Andrey Zvyagintsev",
       "label": "Andrey Zvyagintsev",
       "qid": "Q122425",
-      "topRev": 1385763310,
+      "topRev": 1393464620,
       "more": false,
-      "lead": "File:Andrey Zvyagintsev at the 2026 Cannes Film Festival winners press conference (cropped) 2.jpg",
+      "lead": "File:Andrey Zvyagintsev at the 2026 Cannes Film Festival (cropped) (cropped).jpg",
       "timeline": [
         {
+          "file": "File:Andrey Zvyagintsev at the 2026 Cannes Film Festival (cropped) (cropped).jpg",
+          "rev": 1393464620,
+          "ts": "2026-12-27T01:47:37Z",
+          "user": "Peixo2"
+        },
+        {
           "file": "File:Andrey Zvyagintsev at the 2026 Cannes Film Festival winners press conference (cropped) 2.jpg",
-          "rev": 1385763310,
-          "ts": "2026-11-15T02:57:13Z",
+          "rev": 1393462487,
+          "ts": "2026-12-27T01:28:52Z",
           "user": "Peixo2"
         },
         {
@@ -64682,12 +64822,6 @@
           "rev": 1383719155,
           "ts": "2026-11-04T10:46:03Z",
           "user": "En-cor-Zenodoti"
-        },
-        {
-          "file": "File:Andreï Zviaguintsev- 2016 (cropped).jpg",
-          "rev": 1355824963,
-          "ts": "2026-05-24T03:32:26Z",
-          "user": "~2026-30986-91"
         }
       ]
     },
@@ -67793,27 +67927,27 @@
       "article": "Paul Bettany",
       "label": "Paul Bettany",
       "qid": "Q242707",
-      "topRev": 1379626840,
+      "topRev": 1393006413,
       "more": false,
-      "lead": "File:PaulBettany-byPhilipRomano.jpg",
+      "lead": "File:Paul Bettany GalaxyCon Columbus 12-5-2026 0141.JPG",
       "timeline": [
         {
+          "file": "File:Paul Bettany GalaxyCon Columbus 12-5-2026 0141.JPG",
+          "rev": 1393006413,
+          "ts": "2026-12-23T17:01:12Z",
+          "user": "Npgeek73"
+        },
+        {
           "file": "File:PaulBettany-byPhilipRomano.jpg",
-          "rev": 1379626840,
-          "ts": "2026-10-11T01:27:28Z",
-          "user": "GreenC bot"
+          "rev": 1392505184,
+          "ts": "2026-12-20T09:27:28Z",
+          "user": "Pacharah"
         },
         {
           "file": "File:Paul Bettany - Los Angeles Comic Con 2025.jpg",
           "rev": 1355237708,
           "ts": "2026-05-20T18:31:09Z",
           "user": "HJ Mitchell"
-        },
-        {
-          "file": "File:Paul Bettany (52958772905) (cropped).jpg",
-          "rev": 1307040125,
-          "ts": "2025-08-21T05:10:19Z",
-          "user": "148.255.251.93"
         }
       ]
     },
@@ -71136,27 +71270,27 @@
       "article": "Matt Smith",
       "label": "Matt Smith",
       "qid": "Q312385",
-      "topRev": 1379000482,
+      "topRev": 1393006756,
       "more": false,
-      "lead": "File:Matt Smith at BAFTAs 2026 04.jpg",
+      "lead": "File:Matt Smith GalaxyCon Columbus 12-5-2026 0078.JPG",
       "timeline": [
         {
+          "file": "File:Matt Smith GalaxyCon Columbus 12-5-2026 0078.JPG",
+          "rev": 1393006756,
+          "ts": "2026-12-23T17:04:39Z",
+          "user": "Npgeek73"
+        },
+        {
           "file": "File:Matt Smith at BAFTAs 2026 04.jpg",
-          "rev": 1379000482,
-          "ts": "2026-10-07T08:37:02Z",
-          "user": "Strattonsmith"
+          "rev": 1389315225,
+          "ts": "2026-12-03T01:17:19Z",
+          "user": "Nikkimaria"
         },
         {
           "file": "File:Matt Smith at Los Angeles Comic Con 2023-02.jpg",
           "rev": 1370061614,
           "ts": "2026-08-18T22:37:17Z",
           "user": "PaulLim11"
-        },
-        {
-          "file": "File:Matt Smith (7606541206).jpg",
-          "rev": 1369863493,
-          "ts": "2026-08-17T17:27:21Z",
-          "user": "~2026-45028-70"
         }
       ]
     },
@@ -88712,27 +88846,27 @@
       "article": "Kaiji Tang",
       "label": "Kaiji Tang",
       "qid": "Q15120664",
-      "topRev": 1379440405,
+      "topRev": 1393300351,
       "more": false,
-      "lead": "File:Kaiji Tang at Animate! Raleigh 2026 (55152371320).jpg",
+      "lead": "File:Kaiji Tang GalaxyCon Columbus 12-6-2026 0018.JPG",
       "timeline": [
         {
+          "file": "File:Kaiji Tang GalaxyCon Columbus 12-6-2026 0018.JPG",
+          "rev": 1393300351,
+          "ts": "2026-12-25T20:33:02Z",
+          "user": "~2026-61195-81"
+        },
+        {
           "file": "File:Kaiji Tang at Animate! Raleigh 2026 (55152371320).jpg",
-          "rev": 1379440405,
-          "ts": "2026-10-10T00:46:21Z",
-          "user": "Crestfalling"
+          "rev": 1387919573,
+          "ts": "2026-11-26T00:52:56Z",
+          "user": "Fiction Fanatic III"
         },
         {
           "file": "File:Kaiji Tang (54740306846).jpg",
           "rev": 1342664793,
           "ts": "2026-03-10T03:32:13Z",
           "user": "Homechallenge55"
-        },
-        {
-          "file": "File:Kaiji Tang (54777542940).jpg",
-          "rev": 1312627929,
-          "ts": "2025-09-21T19:10:35Z",
-          "user": "TaurusEmerald"
         }
       ]
     },
@@ -88741,27 +88875,27 @@
       "article": "Lex Lang",
       "label": "Lex Lang",
       "qid": "Q4356087",
-      "topRev": 1379440859,
+      "topRev": 1393006943,
       "more": false,
-      "lead": "File:Lex Lang at Animate! Raleigh 2026 (55152371700).jpg",
+      "lead": "File:Lex Lang GalaxyCon Columbus 12-6-2026 0022.JPG",
       "timeline": [
         {
+          "file": "File:Lex Lang GalaxyCon Columbus 12-6-2026 0022.JPG",
+          "rev": 1393006943,
+          "ts": "2026-12-23T17:06:49Z",
+          "user": "Npgeek73"
+        },
+        {
           "file": "File:Lex Lang at Animate! Raleigh 2026 (55152371700).jpg",
-          "rev": 1379440859,
-          "ts": "2026-10-10T00:49:53Z",
-          "user": "Crestfalling"
+          "rev": 1386981895,
+          "ts": "2026-11-21T20:54:28Z",
+          "user": "Fiction Fanatic III"
         },
         {
           "file": "File:Lex Lang by Gage Skidmore 2.jpg",
           "rev": 1324490066,
           "ts": "2025-11-27T21:53:49Z",
           "user": "Ionmars10"
-        },
-        {
-          "file": "File:Lex Lang by Gage Skidmore.jpg",
-          "rev": 1288352518,
-          "ts": "2025-05-02T02:14:09Z",
-          "user": "Seinfeld429"
         }
       ]
     },
@@ -91052,28 +91186,27 @@
       "article": "Terry Matalas",
       "label": "Terry Matalas",
       "qid": "Q64853354",
-      "topRev": 1383186520,
+      "topRev": 1392996256,
       "more": false,
-      "lead": "File:Terry Matalas Photo Op GalaxyCon Austin 2023.jpg",
-      "outside": true,
+      "lead": "File:Terry Matalas GalaxyCon Columbus 12-5-2026 0209.jpg",
       "timeline": [
         {
+          "file": "File:Terry Matalas GalaxyCon Columbus 12-5-2026 0209.jpg",
+          "rev": 1392996256,
+          "ts": "2026-12-23T15:22:11Z",
+          "user": "Npgeek73"
+        },
+        {
           "file": "File:Terry Matalas Photo Op GalaxyCon Austin 2023.jpg",
-          "rev": 1383186520,
-          "ts": "2026-11-01T12:10:00Z",
-          "user": "Nightscream"
+          "rev": 1384525484,
+          "ts": "2026-11-08T17:55:58Z",
+          "user": "~2026-59450-43"
         },
         {
           "file": "File:Terry Matalas at 53rd Saturn Awards 2026-01.jpg",
           "rev": 1383164674,
           "ts": "2026-11-01T08:43:58Z",
           "user": "~2026-58018-26"
-        },
-        {
-          "file": "File:Terry Matalas Photo Op GalaxyCon Austin 2023.jpg",
-          "rev": 1380775548,
-          "ts": "2026-10-17T20:21:49Z",
-          "user": "Retrotechexpert"
         }
       ]
     },
@@ -95000,15 +95133,22 @@
       "article": "Milla Jovovich",
       "label": "Milla Jovovich",
       "qid": "Q170576",
-      "topRev": 1379587288,
-      "more": true,
-      "lead": "File:Milla Jovovich - Protector.jpg",
+      "topRev": 1393368524,
+      "more": false,
+      "lead": "File:Milla Jovovich Cannes 2019.jpg",
+      "outside": true,
       "timeline": [
         {
+          "file": "File:Milla Jovovich Cannes 2019.jpg",
+          "rev": 1393368524,
+          "ts": "2026-12-26T09:54:34Z",
+          "user": "Lililolol"
+        },
+        {
           "file": "File:Milla Jovovich - Protector.jpg",
-          "rev": 1379587288,
-          "ts": "2026-10-10T21:27:09Z",
-          "user": "AnimeEdits2025"
+          "rev": 1392897072,
+          "ts": "2026-12-22T21:31:33Z",
+          "user": "JPHC2003"
         },
         {
           "file": "File:Milla Jovovich Cannes 2019.jpg",
@@ -97506,28 +97646,27 @@
       "article": "Alexia Putellas",
       "label": "Alexia Putellas",
       "qid": "Q4721366",
-      "topRev": 1390447937,
+      "topRev": 1392974810,
       "more": false,
-      "lead": "File:Alexia Putellas trofeo UWCL 2026.jpg",
-      "outside": true,
+      "lead": "File:Premios Goya 2026 - Alexia Putellas (cropped).jpg",
       "timeline": [
         {
+          "file": "File:Premios Goya 2026 - Alexia Putellas (cropped).jpg",
+          "rev": 1392974810,
+          "ts": "2026-12-23T10:57:31Z",
+          "user": "Kingsiftemp"
+        },
+        {
           "file": "File:Alexia Putellas trofeo UWCL 2026.jpg",
-          "rev": 1390447937,
-          "ts": "2026-12-09T11:11:36Z",
-          "user": "~2026-61581-12"
+          "rev": 1392966603,
+          "ts": "2026-12-23T09:05:21Z",
+          "user": "JJMC89 bot III"
         },
         {
           "file": "File:Premios Goya 2026 - Alexia Putellas (cropped).jpg",
           "rev": 1389370567,
           "ts": "2026-12-03T08:25:20Z",
           "user": "Mpaypal"
-        },
-        {
-          "file": "File:UWCL 2025-26 Final C16.jpg",
-          "rev": 1374055793,
-          "ts": "2026-09-09T15:06:29Z",
-          "user": "InternetArchiveBot"
         }
       ]
     },
@@ -101979,10 +102118,17 @@
       "article": "Stienette Bosklopper",
       "label": "Stienette Bosklopper",
       "qid": "Q58767003",
-      "topRev": 1338344602,
+      "topRev": 1392970082,
       "more": false,
-      "lead": "File:Stienette Bosklopper (2026).png",
+      "lead": "File:Stienette Bosklopper 2026 2.jpg",
+      "outside": true,
       "timeline": [
+        {
+          "file": "File:Stienette Bosklopper 2026 2.jpg",
+          "rev": 1392970082,
+          "ts": "2026-12-23T09:51:06Z",
+          "user": "Kholland020"
+        },
         {
           "file": "File:Stienette Bosklopper (2026).png",
           "rev": 1338344602,
@@ -103111,27 +103257,27 @@
       "article": "Patrick Wilson",
       "label": "Patrick Wilson",
       "qid": "Q351290",
-      "topRev": 1390375874,
+      "topRev": 1392754165,
       "more": false,
-      "lead": "File:PatrickWilson-byPhilipRomano.jpg",
+      "lead": "File:Patrick Wilson at Sundance Film Festival 2026-3 (cropped).jpg",
       "timeline": [
         {
+          "file": "File:Patrick Wilson at Sundance Film Festival 2026-3 (cropped).jpg",
+          "rev": 1392754165,
+          "ts": "2026-12-21T23:25:12Z",
+          "user": "Mxhyn16"
+        },
+        {
           "file": "File:PatrickWilson-byPhilipRomano.jpg",
-          "rev": 1390375874,
-          "ts": "2026-12-09T03:54:25Z",
-          "user": "~2026-64144-21"
+          "rev": 1392283903,
+          "ts": "2026-12-18T21:25:32Z",
+          "user": "Rusted AutoParts"
         },
         {
           "file": "File:Patrick Wilson at Sundance Film Festival 2026-3 (cropped).jpg",
           "rev": 1390334453,
           "ts": "2026-12-08T22:19:55Z",
           "user": "NathanielTheBold"
-        },
-        {
-          "file": "File:PatrickWilson-byPhilipRomano.jpg",
-          "rev": 1361185046,
-          "ts": "2026-06-26T06:12:35Z",
-          "user": "~2026-36839-68"
         }
       ]
     },
@@ -108175,28 +108321,28 @@
       "article": "Jon Stewart",
       "label": "Jon Stewart",
       "qid": "Q211987",
-      "topRev": 1387316334,
+      "topRev": 1393177161,
       "more": false,
-      "lead": "File:Jon-stewart-9-11-nyc-mayor-office (cropped to face).jpg",
+      "lead": "File:190326-D-SW162-2042 (47479668591) (cropped).jpg",
       "outside": true,
       "timeline": [
         {
-          "file": "File:Jon-stewart-9-11-nyc-mayor-office.jpg",
-          "rev": 1387316334,
-          "ts": "2026-11-23T11:04:14Z",
-          "user": "GreenC bot"
+          "file": "File:190326-D-SW162-2042 (47479668591) (cropped).jpg",
+          "rev": 1393177161,
+          "ts": "2026-12-24T20:53:09Z",
+          "user": "Emiya1980"
+        },
+        {
+          "file": "File:Jon-stewart-9-11-nyc-mayor-office (cropped to face).jpg",
+          "rev": 1392007835,
+          "ts": "2026-12-17T06:14:20Z",
+          "user": "NesserWiki"
         },
         {
           "file": "File:JonStewart-byPhilipRomano.jpg",
-          "rev": 1386298095,
-          "ts": "2026-11-17T20:15:31Z",
-          "user": "~2026-60694-38"
-        },
-        {
-          "file": "File:Jon-stewart-9-11-nyc-mayor-office.jpg",
-          "rev": 1386280874,
-          "ts": "2026-11-17T18:12:05Z",
-          "user": "Denniss"
+          "rev": 1388749697,
+          "ts": "2026-11-29T22:40:05Z",
+          "user": "~2026-62763-70"
         }
       ]
     },
@@ -108942,15 +109088,22 @@
       "article": "María Corina Machado",
       "label": "María Corina Machado",
       "qid": "Q439564",
-      "topRev": 1379335470,
+      "topRev": 1393519012,
       "more": true,
-      "lead": "File:Nobel Peace Prize 2025 - María Corina Machado press conference (3x4 cropped).jpg",
+      "lead": "File:María Corina Machado 2026.jpg",
+      "outside": true,
       "timeline": [
         {
+          "file": "File:María Corina Machado 2026.jpg",
+          "rev": 1393519012,
+          "ts": "2026-12-27T10:00:34Z",
+          "user": "Totciobantartier"
+        },
+        {
           "file": "File:Nobel Peace Prize 2025 - María Corina Machado press conference (3x4 cropped).jpg",
-          "rev": 1379335470,
-          "ts": "2026-10-09T09:19:15Z",
-          "user": "~2026-54593-32"
+          "rev": 1391585320,
+          "ts": "2026-12-15T03:30:12Z",
+          "user": "Enmanuelgac"
         }
       ]
     },
@@ -119032,27 +119185,27 @@
       "article": "Rory Culkin",
       "label": "Rory Culkin",
       "qid": "Q431038",
-      "topRev": 1378467631,
+      "topRev": 1393561975,
       "more": false,
-      "lead": "File:RoryCulkin 2025 Colleen Sturtevant-1.jpg",
+      "lead": "File:Rory Culkin GalaxyCon Columbus 12-5-2026 0049.JPG",
       "timeline": [
         {
+          "file": "File:Rory Culkin GalaxyCon Columbus 12-5-2026 0049.JPG",
+          "rev": 1393561975,
+          "ts": "2026-12-27T17:51:30Z",
+          "user": "~2026-56890-38"
+        },
+        {
           "file": "File:RoryCulkin 2025 Colleen Sturtevant-1.jpg",
-          "rev": 1378467631,
-          "ts": "2026-10-04T17:13:27Z",
-          "user": "PrimeBOT"
+          "rev": 1392918214,
+          "ts": "2026-12-23T00:34:41Z",
+          "user": "CANthony0125"
         },
         {
           "file": "File:Rory Culkin 2025 Colleen Sturtevant.jpg",
           "rev": 1317629692,
           "ts": "2025-10-19T03:49:35Z",
           "user": "Colleen Sturtevant"
-        },
-        {
-          "file": "File:Rory Culkin in 2018 (cropped).jpg",
-          "rev": 1317405465,
-          "ts": "2025-10-17T23:18:45Z",
-          "user": "2A02:3100:5C8E:700:F8DF:1E04:CAC8:D164"
         }
       ]
     },
@@ -122656,27 +122809,27 @@
       "article": "Bryce Dallas Howard",
       "label": "Bryce Dallas Howard",
       "qid": "Q229775",
-      "topRev": 1378843484,
+      "topRev": 1393572152,
       "more": false,
-      "lead": "File:Bryce Dallas Howard - Los Angeles Comic Con 2025.jpg",
+      "lead": "File:Bryce Dallas Howard GalaxyCon Columbus 12-5-2026 0002.JPG",
       "timeline": [
         {
+          "file": "File:Bryce Dallas Howard GalaxyCon Columbus 12-5-2026 0002.JPG",
+          "rev": 1393572152,
+          "ts": "2026-12-27T19:05:38Z",
+          "user": "Trailblazer101"
+        },
+        {
           "file": "File:Bryce Dallas Howard - Los Angeles Comic Con 2025.jpg",
-          "rev": 1378843484,
-          "ts": "2026-10-06T12:51:09Z",
-          "user": "Gronk Oz"
+          "rev": 1390360905,
+          "ts": "2026-12-09T01:51:21Z",
+          "user": "Smasongarrison"
         },
         {
           "file": "File:Bryce Dallas Howard NYFF 2010 \"Hereafter\" Press Conference(4) (cropped).jpg",
           "rev": 1372235088,
           "ts": "2026-08-30T23:42:53Z",
           "user": "Azealiabanksluvr"
-        },
-        {
-          "file": "File:Bryce Dallas Howard - Los Angeles Comic Con 2025.jpg",
-          "rev": 1371954296,
-          "ts": "2026-08-29T15:31:46Z",
-          "user": "Tessaract2"
         }
       ]
     },
@@ -123253,10 +123406,16 @@
       "article": "Emma Roberts",
       "label": "Emma Roberts",
       "qid": "Q228598",
-      "topRev": 1392567689,
+      "topRev": 1393002741,
       "more": false,
-      "lead": "File:Emma Roberts After The Hunt-06 (cropped).jpg",
+      "lead": "File:Emma Roberts GalaxyCon Columbus 12-5-2026 0005.JPG",
       "timeline": [
+        {
+          "file": "File:Emma Roberts GalaxyCon Columbus 12-5-2026 0005.JPG",
+          "rev": 1393002741,
+          "ts": "2026-12-23T16:29:03Z",
+          "user": "Npgeek73"
+        },
         {
           "file": "File:Emma Roberts After The Hunt-06 (cropped).jpg",
           "rev": 1392567689,
@@ -123268,12 +123427,6 @@
           "rev": 1391104561,
           "ts": "2026-12-12T10:29:41Z",
           "user": "Jjjjanek"
-        },
-        {
-          "file": "File:Emma Roberts After The Hunt-06 (cropped).jpg",
-          "rev": 1390288367,
-          "ts": "2026-12-08T16:47:29Z",
-          "user": "Iggy the Swan"
         }
       ]
     },
@@ -136516,7 +136669,7 @@
       "qid": "Q23891",
       "topRev": 1380470533,
       "more": false,
-      "lead": "File:Andrew Garfield at the 2026 New York Film Festival-18.jpg",
+      "lead": "File:Andrew Garfield at the 2026 New York Film Festival-18 (cropped).jpg",
       "timeline": [
         {
           "file": "File:Andrew Garfield at the 2026 New York Film Festival-18.jpg",
@@ -141196,27 +141349,28 @@
       "article": "Lil Yachty",
       "label": "Lil Yachty",
       "qid": "Q23772141",
-      "topRev": 1379449190,
+      "topRev": 1393460898,
       "more": false,
-      "lead": "File:Lil Yachty 2025.jpg",
+      "lead": "File:Lil Yachty in 2026.jpg",
+      "outside": true,
       "timeline": [
         {
+          "file": "File:Lil Yachty in 2026.jpg",
+          "rev": 1393460898,
+          "ts": "2026-12-27T01:15:39Z",
+          "user": "DotXK"
+        },
+        {
           "file": "File:Lil Yachty 2025.jpg",
-          "rev": 1379449190,
-          "ts": "2026-10-10T01:55:59Z",
-          "user": "Joetri10"
+          "rev": 1389190579,
+          "ts": "2026-12-02T07:24:12Z",
+          "user": "Afrowriter"
         },
         {
           "file": "File:Lil Yachty 2024.png",
           "rev": 1299540055,
           "ts": "2025-07-09T01:36:49Z",
           "user": "Jevansen"
-        },
-        {
-          "file": "File:Lil Yachty 2021.jpg",
-          "rev": 1296089150,
-          "ts": "2025-06-17T19:02:33Z",
-          "user": "Andrew215211"
         }
       ]
     },
@@ -144130,12 +144284,12 @@
       "article": "Елизабет Бойл",
       "label": "Elizabeth Boyle",
       "qid": "Q17409243",
-      "topRev": 12919703,
+      "topRev": 13089828,
       "more": false,
-      "lead": "File:Elizabeth Boyle at HNSNA Conference 2025 (cropped).jpg",
+      "lead": "File:Elizabeth Boyle at Reader Nation 2026.jpg",
       "timeline": [
         {
-          "file": "File:Elizabeth Boyle at HNSNA Conference 2025 (cropped).jpg",
+          "file": "File:Elizabeth Boyle at Reader Nation 2026.jpg",
           "rev": null,
           "ts": null,
           "user": null
@@ -149356,27 +149510,27 @@
       "article": "Mackenzie Ziegler",
       "label": "Mackenzie Ziegler",
       "qid": "Q18211858",
-      "topRev": 1377357212,
+      "topRev": 1392938426,
       "more": false,
-      "lead": "File:Mackenzie Ziegler She Dances-26 (cropped).jpg",
+      "lead": "File:MackenzieZiegler-byPhilipRomano.jpg",
       "timeline": [
         {
-          "file": "File:Mackenzie Ziegler She Dances-26 (cropped).jpg",
-          "rev": 1377357212,
-          "ts": "2026-09-29T02:05:45Z",
+          "file": "File:MackenzieZiegler-byPhilipRomano.jpg",
+          "rev": 1392938426,
+          "ts": "2026-12-23T03:20:47Z",
           "user": "Ssilvers"
+        },
+        {
+          "file": "File:Mackenzie Ziegler She Dances-26 (cropped).jpg",
+          "rev": 1390567999,
+          "ts": "2026-12-10T01:08:17Z",
+          "user": "ArachnidInner"
         },
         {
           "file": "File:https://commons.wikimedia.org/wiki/File:Kenzie zigler tiktok picture.jpg",
           "rev": 1364677792,
           "ts": "2026-07-17T22:36:25Z",
           "user": "~2026-40274-98"
-        },
-        {
-          "file": "File:Mackenzie Ziegler She Dances-26 (cropped).jpg",
-          "rev": 1363385970,
-          "ts": "2026-07-09T22:01:00Z",
-          "user": "MakaylaHippo1998"
         }
       ]
     },
@@ -181665,27 +181819,27 @@
       "article": "Romana Maggiora Vergano",
       "label": "Romana Maggiora Vergano",
       "qid": "Q123267387",
-      "topRev": 1373968427,
+      "topRev": 1392968928,
       "more": false,
-      "lead": "File:Romana Maggiora Vergano-6313.jpg",
+      "lead": "File:Romana Maggiora Vergano at 81st Venice International Film Festival (cropped2).jpg",
       "timeline": [
         {
+          "file": "File:Romana Maggiora Vergano at 81st Venice International Film Festival (cropped2).jpg",
+          "rev": 1392968928,
+          "ts": "2026-12-23T09:37:57Z",
+          "user": "~2026-66564-55"
+        },
+        {
           "file": "File:Romana Maggiora Vergano-6313.jpg",
-          "rev": 1373968427,
-          "ts": "2026-09-09T01:27:52Z",
-          "user": "Martineden83"
+          "rev": 1380508804,
+          "ts": "2026-10-16T04:22:24Z",
+          "user": "Alienautic"
         },
         {
           "file": "File:Romana Maggiora Vergano at 81st Venice International Film Festival (cropped2).jpg",
           "rev": 1373708486,
           "ts": "2026-09-07T13:41:03Z",
           "user": "~2026-48355-98"
-        },
-        {
-          "file": "File:Romana Maggiora Vergano 2024 Déluge.png",
-          "rev": 1263069880,
-          "ts": "2024-12-14T14:47:56Z",
-          "user": "82.59.140.125"
         }
       ]
     },
@@ -185630,7 +185784,7 @@
       "qid": "Q92950041",
       "topRev": 1378295143,
       "more": false,
-      "lead": "File:Tyler Shultz at the International Journalism Festival 2024 in Perugia, Italy, photo 4.jpg",
+      "lead": "File:Tyler Shultz at the International Journalism Festival 2024 in Perugia, Italy, photo 4 (cropped).jpg",
       "timeline": [
         {
           "file": "File:Tyler Shultz at the International Journalism Festival 2024 in Perugia, Italy, photo 4.jpg",
@@ -186767,21 +186921,27 @@
       "article": "Andrea Jaurrieta",
       "label": "Andrea Jaurrieta",
       "qid": "Q95688728",
-      "topRev": 1325694888,
+      "topRev": 1392778198,
       "more": false,
-      "lead": "File:Festival de Málaga 2024 - Andrea Jaurrieta.jpg",
+      "lead": "File:Málaga Film Festival 2026 - Andrea Jaurrieta - 2 (cropped).jpg",
       "timeline": [
+        {
+          "file": "File:Málaga Film Festival 2026 - Andrea Jaurrieta - 2 (cropped).jpg",
+          "rev": 1392778198,
+          "ts": "2026-12-22T02:39:26Z",
+          "user": "CommonsDelinker"
+        },
+        {
+          "file": "File:Málaga Film Festival 2026 - Equipo Milenial mal - 2 (cropped).jpg",
+          "rev": 1392740339,
+          "ts": "2026-12-21T21:17:02Z",
+          "user": "Pedro J Pacheco"
+        },
         {
           "file": "File:Festival de Málaga 2024 - Andrea Jaurrieta.jpg",
           "rev": 1325694888,
           "ts": "2025-12-04T16:48:14Z",
           "user": "Semampunya"
-        },
-        {
-          "file": "File:Premios Goya 2019 - Andrea Jaurrieta.jpg",
-          "rev": 1224450662,
-          "ts": "2024-05-18T13:59:30Z",
-          "user": "Family27390"
         }
       ]
     },
@@ -194497,27 +194657,27 @@
       "article": "Hugo Besson",
       "label": "Hugo Besson",
       "qid": "Q106714256",
-      "topRev": 1374022217,
+      "topRev": 1393384562,
       "more": false,
-      "lead": "File:Hugo Besson 25 Tofaş SK TBSL 20251031 (3) (cropped).jpg",
+      "lead": "File:Hugo Besson 25 ASVEL Basket Euroleague 20261117 (2) (cropped).JPG",
       "timeline": [
         {
+          "file": "File:Hugo Besson 25 ASVEL Basket Euroleague 20261117 (2) (cropped).JPG",
+          "rev": 1393384562,
+          "ts": "2026-12-26T13:15:46Z",
+          "user": "SuperFastSpellChecker"
+        },
+        {
           "file": "File:Hugo Besson 25 Tofaş SK TBSL 20251031 (3) (cropped).jpg",
-          "rev": 1374022217,
-          "ts": "2026-09-09T09:55:09Z",
-          "user": "Zdremon"
+          "rev": 1392605122,
+          "ts": "2026-12-21T01:11:20Z",
+          "user": "Rikster2"
         },
         {
           "file": "File:Hugo Besson 6 (cropped).jpg",
           "rev": 1318665771,
           "ts": "2025-10-25T07:47:48Z",
           "user": "WikiOriginal-9"
-        },
-        {
-          "file": "File:SLAMxWilson-Besson58mkePreDraft.jpg",
-          "rev": 1095419238,
-          "ts": "2022-06-28T07:41:29Z",
-          "user": "DaHuzyBru"
         }
       ]
     },
@@ -195617,27 +195777,27 @@
       "article": "Alec Peters",
       "label": "Alec Peters",
       "qid": "Q27443338",
-      "topRev": 1376534847,
+      "topRev": 1393167764,
       "more": false,
-      "lead": "File:Alec Peters 25 Olympiacos BC Euroleague 20260106 (1) (cropped).jpg",
+      "lead": "File:Alec Peters 25 Olimpia Milano EuroLeague 20261218 (6) (cropped).JPG",
       "timeline": [
         {
+          "file": "File:Alec Peters 25 Olimpia Milano EuroLeague 20261218 (6) (cropped).JPG",
+          "rev": 1393167764,
+          "ts": "2026-12-24T19:20:27Z",
+          "user": "Zafer"
+        },
+        {
+          "file": "File:Alec Peters 25 Olimpia Milano EuroLeague 20261218 (2).JPG",
+          "rev": 1393146883,
+          "ts": "2026-12-24T15:52:55Z",
+          "user": "ArnauC37"
+        },
+        {
           "file": "File:Alec Peters 25 Olympiacos BC Euroleague 20260106 (1) (cropped).jpg",
-          "rev": 1376534847,
-          "ts": "2026-09-24T19:18:13Z",
-          "user": "Orhan12310"
-        },
-        {
-          "file": "File:Alec Peters 25 Olympiacos BC Euroleague 20260106 (2).jpg",
-          "rev": 1362837700,
-          "ts": "2026-07-06T14:31:07Z",
-          "user": "Zdremon"
-        },
-        {
-          "file": "File:Alec Peters 25 Olympiacos BC 20231102 (1) (cropped).jpg",
-          "rev": 1360812007,
-          "ts": "2026-06-23T19:27:25Z",
-          "user": "Nick Karabou"
+          "rev": 1391898743,
+          "ts": "2026-12-16T15:45:19Z",
+          "user": "Bearcat"
         }
       ]
     },
@@ -196323,27 +196483,27 @@
       "article": "Can Korkmaz",
       "label": "Can Korkmaz",
       "qid": "Q5029073",
-      "topRev": 1382207942,
+      "topRev": 1393312896,
       "more": false,
-      "lead": "File:Can Korkmaz 8 Galatasaray MB TBSL 20261012 (7).JPG",
+      "lead": "File:Can Korkmaz 8 Galatasaray MB TBSL 20260926 (2) (cropped).JPG",
       "timeline": [
         {
+          "file": "File:Can Korkmaz 8 Galatasaray MB TBSL 20260926 (2) (cropped).JPG",
+          "rev": 1393312896,
+          "ts": "2026-12-25T22:54:36Z",
+          "user": "Zafer"
+        },
+        {
           "file": "File:Can Korkmaz 8 Galatasaray MB TBSL 20261012 (7).JPG",
-          "rev": 1382207942,
-          "ts": "2026-10-27T08:31:02Z",
-          "user": "Ozanozan"
+          "rev": 1385746038,
+          "ts": "2026-11-15T01:26:11Z",
+          "user": "ZackBot"
         },
         {
           "file": "File:Can Korkmaz 8 Galatasaray MB BCL 20251118 (8).jpg",
           "rev": 1368201986,
           "ts": "2026-08-07T17:09:35Z",
           "user": "SchlurcherBot"
-        },
-        {
-          "file": "File:Can Korkmaz 8 Galatasaray MB BCL 20251021 (2).jpg",
-          "rev": 1334000347,
-          "ts": "2026-01-21T00:08:05Z",
-          "user": "CalDoesIt"
         }
       ]
     },
@@ -196415,27 +196575,27 @@
       "article": "Chris Silva",
       "label": "Chris Silva",
       "qid": "Q20880774",
-      "topRev": 1379730129,
+      "topRev": 1392738608,
       "more": false,
-      "lead": "File:Chris Silva 30 Fenerbahçe Basketbol Euroleague 20260925 (3) (cropped).JPG",
+      "lead": "File:Chris Silva 30 KK Partizan Euroleague 20261215 (5) (cropped).JPG",
       "timeline": [
         {
+          "file": "File:Chris Silva 30 KK Partizan Euroleague 20261215 (5) (cropped).JPG",
+          "rev": 1392738608,
+          "ts": "2026-12-21T21:03:49Z",
+          "user": "Rikster2"
+        },
+        {
           "file": "File:Chris Silva 30 Fenerbahçe Basketbol Euroleague 20260925 (3) (cropped).JPG",
-          "rev": 1379730129,
-          "ts": "2026-10-11T16:34:38Z",
-          "user": "Enigmationn"
+          "rev": 1392299967,
+          "ts": "2026-12-18T23:37:24Z",
+          "user": "JJMC89 bot III"
         },
         {
           "file": "File:Chris Silva 20260129 (2).jpg",
           "rev": 1377279345,
           "ts": "2026-09-28T17:46:54Z",
           "user": "Orhan12310"
-        },
-        {
-          "file": "File:Chris Silva PIT.jpg",
-          "rev": 1346230799,
-          "ts": "2026-03-30T17:46:34Z",
-          "user": "Zdremon"
         }
       ]
     },
@@ -196821,27 +196981,27 @@
       "article": "Derek Willis",
       "label": "Derek Willis",
       "qid": "Q30223622",
-      "topRev": 1377321187,
+      "topRev": 1392738345,
       "more": false,
-      "lead": "File:Derek Willis 35 Paris Basketball Euroleague 20251001 (1).jpg",
+      "lead": "File:Derek Willis 35 KK Partizan Euroleague 20261215 (3) (cropped).JPG",
       "timeline": [
         {
+          "file": "File:Derek Willis 35 KK Partizan Euroleague 20261215 (3) (cropped).JPG",
+          "rev": 1392738345,
+          "ts": "2026-12-21T21:01:52Z",
+          "user": "Zafer"
+        },
+        {
           "file": "File:Derek Willis 35 Paris Basketball Euroleague 20251001 (1).jpg",
-          "rev": 1377321187,
-          "ts": "2026-09-28T22:22:03Z",
-          "user": "Zdremon"
+          "rev": 1390189313,
+          "ts": "2026-12-08T00:48:03Z",
+          "user": "GreenC bot"
         },
         {
           "file": "File:Derek Willis 35 Anadolu Efes TBSL 20241229 (2) (cropped).jpg",
           "rev": 1321398330,
           "ts": "2025-11-10T08:06:15Z",
           "user": "Wrenaissances"
-        },
-        {
-          "file": "File:Derek Willis 35 Anadolu Efes 20241117 (2).jpg",
-          "rev": 1258985281,
-          "ts": "2024-11-22T19:03:53Z",
-          "user": "Zafer"
         }
       ]
     },
@@ -198121,27 +198281,27 @@
       "article": "Leandro Bolmaro",
       "label": "Leandro Bolmaro",
       "qid": "Q56025896",
-      "topRev": 1377875112,
+      "topRev": 1393173777,
       "more": false,
-      "lead": "File:Leandro Bolmaro 10 Olimpia Milan Euroleague 20260320 (1) (cropped).jpg",
+      "lead": "File:Leandro Bolmaro 10 Olimpia Milano EuroLeague 20261218 (7).JPG",
       "timeline": [
         {
+          "file": "File:Leandro Bolmaro 10 Olimpia Milano EuroLeague 20261218 (7).JPG",
+          "rev": 1393173777,
+          "ts": "2026-12-24T20:20:31Z",
+          "user": "Zafer"
+        },
+        {
           "file": "File:Leandro Bolmaro 10 Olimpia Milan Euroleague 20260320 (1) (cropped).jpg",
-          "rev": 1377875112,
-          "ts": "2026-10-01T17:56:27Z",
-          "user": "Stonecold415"
+          "rev": 1392689082,
+          "ts": "2026-12-21T14:31:13Z",
+          "user": "Rikster2"
         },
         {
           "file": "File:Leandro Bolmaro, Wizards vs Timberwolves on December 1, 2021 (Cropped).jpg",
           "rev": 1318665303,
           "ts": "2025-10-25T07:44:21Z",
           "user": "WikiOriginal-9"
-        },
-        {
-          "file": "File:Leandro Bolmaro, Wizards vs Timberwolves on 1 December 2021 (Cropped).jpg",
-          "rev": 1136162608,
-          "ts": "2023-01-29T01:23:35Z",
-          "user": "Pinkpollyanna"
         }
       ]
     },
@@ -199016,27 +199176,27 @@
       "article": "Nicola Akele",
       "label": "Nicola Akele",
       "qid": "Q15687187",
-      "topRev": 1375906520,
+      "topRev": 1393148200,
       "more": false,
-      "lead": "File:Nicola Akele 45 Virtus Pallacanestro Bologna Euroleague 20251125 (4) (cropped).jpg",
+      "lead": "File:Nicola Akele 20261218 (4) (cropped).JPG",
       "timeline": [
         {
+          "file": "File:Nicola Akele 20261218 (4) (cropped).JPG",
+          "rev": 1393148200,
+          "ts": "2026-12-24T16:06:47Z",
+          "user": "ArnauC37"
+        },
+        {
           "file": "File:Nicola Akele 45 Virtus Pallacanestro Bologna Euroleague 20251125 (4) (cropped).jpg",
-          "rev": 1375906520,
-          "ts": "2026-09-20T20:08:01Z",
-          "user": "Zdremon"
+          "rev": 1385806021,
+          "ts": "2026-11-15T08:13:41Z",
+          "user": "ZackBot"
         },
         {
           "file": "File:Nicola Akele 45 Italy 20250220 (2).jpg",
           "rev": 1326291214,
           "ts": "2025-12-08T04:12:30Z",
           "user": "InternetArchiveBot"
-        },
-        {
-          "file": "File:Nicola Akele (cropped).jpg",
-          "rev": 1276723916,
-          "ts": "2025-02-20T11:28:19Z",
-          "user": "Fabvill"
         }
       ]
     },
@@ -199328,15 +199488,21 @@
       "article": "R. J. Cole",
       "label": "R.J. Cole",
       "qid": "Q63112498",
-      "topRev": 1375905389,
+      "topRev": 1393148428,
       "more": false,
-      "lead": "File:R. J. Cole 1 Reyer Venezia EuroCup 20251008 (9).jpg",
+      "lead": "File:R. J. Cole 2 Olimpia Milano EuroLeague 20261218 (4) (cropped).JPG",
       "timeline": [
         {
+          "file": "File:R. J. Cole 2 Olimpia Milano EuroLeague 20261218 (4) (cropped).JPG",
+          "rev": 1393148428,
+          "ts": "2026-12-24T16:09:12Z",
+          "user": "ArnauC37"
+        },
+        {
           "file": "File:R. J. Cole 1 Reyer Venezia EuroCup 20251008 (9).jpg",
-          "rev": 1375905389,
-          "ts": "2026-09-20T20:00:33Z",
-          "user": "Zdremon"
+          "rev": 1385800804,
+          "ts": "2026-11-15T07:29:27Z",
+          "user": "ZackBot"
         }
       ]
     },
@@ -200107,27 +200273,27 @@
       "article": "Tonye Jekiri",
       "label": "Tonye Jekiri",
       "qid": "Q55216161",
-      "topRev": 1377321504,
+      "topRev": 1393165695,
       "more": false,
-      "lead": "File:Tonye Jekiri 23 KK Partizan Euroleague 20260225 (3).jpg",
+      "lead": "File:Tonye Jekiri 23 KK Partizan Euroleague 20261215 (5) (cropped).JPG",
       "timeline": [
         {
+          "file": "File:Tonye Jekiri 23 KK Partizan Euroleague 20261215 (5) (cropped).JPG",
+          "rev": 1393165695,
+          "ts": "2026-12-24T18:58:29Z",
+          "user": "Zafer"
+        },
+        {
           "file": "File:Tonye Jekiri 23 KK Partizan Euroleague 20260225 (3).jpg",
-          "rev": 1377321504,
-          "ts": "2026-09-28T22:24:45Z",
-          "user": "Zdremon"
+          "rev": 1388181544,
+          "ts": "2026-11-26T23:09:22Z",
+          "user": "Brandon Downes"
         },
         {
           "file": "File:Tonye Jekiri 22 Fenerbahçe Basketball 20220925 (8) (cropped).jpg",
           "rev": 1345216530,
           "ts": "2026-03-24T23:43:01Z",
           "user": "MrSplashman77"
-        },
-        {
-          "file": "File:Tonye Jekiri.jpg",
-          "rev": 1106482833,
-          "ts": "2022-08-24T20:58:23Z",
-          "user": "Erincoktem"
         }
       ]
     },
@@ -205568,12 +205734,12 @@
       "article": "Geert Jacobs",
       "label": "Geert Jacobs",
       "qid": "Q135983553",
-      "topRev": 169212691,
+      "topRev": 176900783,
       "more": false,
-      "lead": "File:Geert Jacobs 20250618 (4).jpg",
+      "lead": "File:Geert Jacobs 20261020 (2) (cropped).JPG",
       "timeline": [
         {
-          "file": "File:Geert Jacobs 20250618 (4).jpg",
+          "file": "File:Geert Jacobs 20261020 (2) (cropped).JPG",
           "rev": null,
           "ts": null,
           "user": null
@@ -205826,14 +205992,20 @@
       "article": "Julio Anaya",
       "label": "Julio Anaya",
       "qid": "Q135084175",
-      "topRev": 1375494976,
+      "topRev": 1393511562,
       "more": false,
-      "lead": "File:Julio Anaya 20250618 (1) (cropped).jpg",
+      "lead": "File:Julio Anaya 20261118 (1) (cropped).JPG",
       "timeline": [
         {
+          "file": "File:Julio Anaya 20261118 (1) (cropped).JPG",
+          "rev": 1393511562,
+          "ts": "2026-12-27T08:48:51Z",
+          "user": "Zafer"
+        },
+        {
           "file": "File:Julio Anaya 20250618 (1) (cropped).jpg",
-          "rev": 1375494976,
-          "ts": "2026-09-18T03:19:04Z",
+          "rev": 1393085427,
+          "ts": "2026-12-24T04:48:28Z",
           "user": "Balance3641"
         }
       ]
@@ -207275,15 +207447,21 @@
       "article": "Dounia Issa",
       "label": "Dounia Issa",
       "qid": "Q3038135",
-      "topRev": 1362834961,
+      "topRev": 1393152078,
       "more": false,
-      "lead": "File:Dounia Issa France 20260627 (1) (cropped).jpg",
+      "lead": "File:Dounia Issa ASVEL Basket Euroleague 20261117 (cropped).JPG",
       "timeline": [
         {
-          "file": "File:Dounia Issa France 20260627 (1) (cropped).jpg",
-          "rev": 1362834961,
-          "ts": "2026-07-06T14:08:46Z",
+          "file": "File:Dounia Issa ASVEL Basket Euroleague 20261117 (cropped).JPG",
+          "rev": 1393152078,
+          "ts": "2026-12-24T16:45:58Z",
           "user": "Zafer"
+        },
+        {
+          "file": "File:Dounia Issa France 20260627 (1) (cropped).jpg",
+          "rev": 1385747238,
+          "ts": "2026-11-15T01:33:29Z",
+          "user": "ZackBot"
         }
       ]
     },
@@ -207492,27 +207670,27 @@
       "article": "Tony Parker",
       "label": "Tony Parker",
       "qid": "Q193108",
-      "topRev": 1379232851,
+      "topRev": 1393157236,
       "more": false,
-      "lead": "File:Tony Parker France 20260704 (2).jpg",
+      "lead": "File:Tony Parker ASVEL Basket Euroleague 20261117 (6) (cropped).JPG",
       "timeline": [
         {
+          "file": "File:Tony Parker ASVEL Basket Euroleague 20261117 (6) (cropped).JPG",
+          "rev": 1393157236,
+          "ts": "2026-12-24T17:34:43Z",
+          "user": "Zafer"
+        },
+        {
           "file": "File:Tony Parker France 20260704 (2).jpg",
-          "rev": 1379232851,
-          "ts": "2026-10-08T18:59:25Z",
-          "user": "GreenC bot"
+          "rev": 1387397381,
+          "ts": "2026-11-23T19:54:03Z",
+          "user": "Wbm1058"
         },
         {
           "file": "File:Flamme olympique Reims 1525799.jpg",
           "rev": 1361578247,
           "ts": "2026-06-28T21:10:56Z",
           "user": "Zdremon"
-        },
-        {
-          "file": "File:TonyParker82.jpg",
-          "rev": 1275723121,
-          "ts": "2025-02-14T18:07:08Z",
-          "user": "FMSky"
         }
       ]
     },
@@ -207648,12 +207826,12 @@
       "article": "Ariadna Chueca Moreno",
       "label": "Ariadna Chueca Moreno",
       "qid": "Q97189408",
-      "topRev": 174892950,
+      "topRev": 176918034,
       "more": false,
-      "lead": "File:Ariadna Chueca Moreno 20260312 (3) (cropped).jpg",
+      "lead": "File:Ariadna Chueca Moreno 20261118 (2) (cropped).JPG",
       "timeline": [
         {
-          "file": "File:Ariadna Chueca Moreno 20260312 (3) (cropped).jpg",
+          "file": "File:Ariadna Chueca Moreno 20261118 (2) (cropped).JPG",
           "rev": null,
           "ts": null,
           "user": null
@@ -210969,12 +211147,12 @@
       "article": "Demircan Demir",
       "label": "Demircan Demir",
       "qid": "Q135262068",
-      "topRev": 38058795,
+      "topRev": 38874047,
       "more": false,
-      "lead": "File:Demircan Demir 9 Fenerbahçe Basketbol TBSL 20260308 (6) (cropped).jpg",
+      "lead": "File:Demircan Demir 77 Fenerbahçe Basketbol TBSL 20261220 (1) (cropped).JPG",
       "timeline": [
         {
-          "file": "File:Demircan Demir 9 Fenerbahçe Basketbol TBSL 20260308 (6) (cropped).jpg",
+          "file": "File:Demircan Demir 77 Fenerbahçe Basketbol TBSL 20261220 (1) (cropped).JPG",
           "rev": null,
           "ts": null,
           "user": null
@@ -211311,15 +211489,21 @@
       "article": "Ariadna Chueca Moreno",
       "label": "Ariadna Chueca Moreno",
       "qid": "Q97189408",
-      "topRev": 1374802080,
+      "topRev": 1393508085,
       "more": false,
-      "lead": "File:Ariadna Chueca Moreno 20260312 (3) (cropped).jpg",
+      "lead": "File:Ariadna Chueca Moreno 20261118 (2) (cropped).JPG",
       "timeline": [
         {
+          "file": "File:Ariadna Chueca Moreno 20261118 (2) (cropped).JPG",
+          "rev": 1393508085,
+          "ts": "2026-12-27T08:13:44Z",
+          "user": "Zafer"
+        },
+        {
           "file": "File:Ariadna Chueca Moreno 20260312 (3) (cropped).jpg",
-          "rev": 1374802080,
-          "ts": "2026-09-14T04:17:01Z",
-          "user": "CoryGlee"
+          "rev": 1381595471,
+          "ts": "2026-10-23T15:36:47Z",
+          "user": "Sbaio"
         }
       ]
     },
@@ -212129,7 +212313,7 @@
       "qid": "Q208649",
       "topRev": 1379939707,
       "more": false,
-      "lead": "File:Paul Giamatti at the 2026 New York Film Festival-032.jpg",
+      "lead": "File:Paul Giamatti at the 2026 New York Film Festival-032 (cropped).jpg",
       "timeline": [
         {
           "file": "File:Paul Giamatti at the 2026 New York Film Festival-032.jpg",
@@ -218578,21 +218762,28 @@
       "article": "Julia Louis-Dreyfus",
       "label": "Julia Louis-Dreyfus",
       "qid": "Q232072",
-      "topRev": 1380983971,
-      "more": true,
-      "lead": "File:JuliaLouisDreyfus-byPhilipRomano.jpg",
+      "topRev": 1393336337,
+      "more": false,
+      "lead": "File:Julia Louis-Dreyfus 2019 (cropped).jpg",
+      "outside": true,
       "timeline": [
         {
+          "file": "File:Julia Louis-Dreyfus 2019 (cropped).jpg",
+          "rev": 1393336337,
+          "ts": "2026-12-26T03:39:03Z",
+          "user": "Emiya1980"
+        },
+        {
           "file": "File:JuliaLouisDreyfus-byPhilipRomano.jpg",
-          "rev": 1380983971,
-          "ts": "2026-10-19T07:03:39Z",
-          "user": "PhilipRomano"
+          "rev": 1392979236,
+          "ts": "2026-12-23T11:58:48Z",
+          "user": "DorganFormoso"
         },
         {
           "file": "File:Julia Louis-Dreyfus 2019 (cropped).jpg",
-          "rev": 1378597458,
-          "ts": "2026-10-05T03:55:16Z",
-          "user": "HeritageIndex"
+          "rev": 1388876388,
+          "ts": "2026-11-30T17:22:20Z",
+          "user": "~2026-62739-88"
         }
       ]
     },
@@ -222440,7 +222631,7 @@
       "qid": "Q41735481",
       "topRev": 1381028690,
       "more": false,
-      "lead": "File:Harriet Herbig-Matten bei den Internationalen Filmfestspielen Berlin 2026-1155.jpg",
+      "lead": "File:Harriet Herbig-Matten bei den Internationalen Filmfestspielen Berlin 2026-1155 (cropped).jpg",
       "timeline": [
         {
           "file": "File:Harriet Herbig-Matten bei den Internationalen Filmfestspielen Berlin 2026-1155.jpg",
@@ -225663,27 +225854,27 @@
       "article": "Aleksej Nikolić",
       "label": "Aleksej Nikolić",
       "qid": "Q17794024",
-      "topRev": 1382206243,
+      "topRev": 1393310725,
       "more": false,
-      "lead": "File:Aleksej Nikolić 5 Galatasaray MB TBSL 20261012 (3).JPG",
+      "lead": "File:Aleksej Nikolić 5 Galatasaray MB TBSL 20261012 (4).JPG",
       "timeline": [
         {
+          "file": "File:Aleksej Nikolić 5 Galatasaray MB TBSL 20261012 (4).JPG",
+          "rev": 1393310725,
+          "ts": "2026-12-25T22:25:47Z",
+          "user": "Zafer"
+        },
+        {
           "file": "File:Aleksej Nikolić 5 Galatasaray MB TBSL 20261012 (3).JPG",
-          "rev": 1382206243,
-          "ts": "2026-10-27T08:07:39Z",
-          "user": "Ozanozan"
+          "rev": 1385763945,
+          "ts": "2026-11-15T03:01:02Z",
+          "user": "ZackBot"
         },
         {
           "file": "File:Aleksej Nikolić 7 Brose Bamberg EuroLeague 20180209.jpg",
           "rev": 1379536997,
           "ts": "2026-10-10T15:33:37Z",
           "user": "MelodicStreets"
-        },
-        {
-          "file": "File:Aleksej Nikolić 7 Brose Bamberg EuroLeague 20180209 (2).jpg",
-          "rev": 829607010,
-          "ts": "2018-03-09T17:49:07Z",
-          "user": "H-Hurry"
         }
       ]
     },
@@ -225887,15 +226078,21 @@
       "article": "Berkan Durmaz",
       "label": "Berkan Durmaz",
       "qid": "Q30077638",
-      "topRev": 1382206563,
+      "topRev": 1393311558,
       "more": false,
-      "lead": "File:Berkan Durmaz 3 Galatasaray MB TBSL 20261012 (6).JPG",
+      "lead": "File:Berkan Durmaz 3 Galatasaray MB BCL 20261020 (4) (cropped).JPG",
       "timeline": [
         {
+          "file": "File:Berkan Durmaz 3 Galatasaray MB BCL 20261020 (4) (cropped).JPG",
+          "rev": 1393311558,
+          "ts": "2026-12-25T22:36:54Z",
+          "user": "Zafer"
+        },
+        {
           "file": "File:Berkan Durmaz 3 Galatasaray MB TBSL 20261012 (6).JPG",
-          "rev": 1382206563,
-          "ts": "2026-10-27T08:12:10Z",
-          "user": "Ozanozan"
+          "rev": 1385788337,
+          "ts": "2026-11-15T05:42:22Z",
+          "user": "ZackBot"
         },
         {
           "file": "File:Berkan Durmaz 3 Tofaş SK 20180502 (6).jpg",
@@ -226124,15 +226321,21 @@
       "article": "Cristian Fedrigo",
       "label": "Cristian Fedrigo",
       "qid": "Q141609858",
-      "topRev": 1381150344,
+      "topRev": 1393148728,
       "more": false,
-      "lead": "File:Cristian Fedrigo Virtus Pallacanestro Bologna Euroleague 20251125 (1) (cropped).jpg",
+      "lead": "File:Cristian Fedrigo Virtus Pallacanestro Bologna Euroleague 20261113 (1).JPG",
       "timeline": [
         {
+          "file": "File:Cristian Fedrigo Virtus Pallacanestro Bologna Euroleague 20261113 (1).JPG",
+          "rev": 1393148728,
+          "ts": "2026-12-24T16:12:08Z",
+          "user": "Zafer"
+        },
+        {
           "file": "File:Cristian Fedrigo Virtus Pallacanestro Bologna Euroleague 20251125 (1) (cropped).jpg",
-          "rev": 1381150344,
-          "ts": "2026-10-20T08:42:01Z",
-          "user": "Rodw"
+          "rev": 1385822424,
+          "ts": "2026-11-15T10:34:02Z",
+          "user": "ZackBot"
         }
       ]
     },
@@ -226337,27 +226540,27 @@
       "article": "Dyshawn Pierre",
       "label": "Dyshawn Pierre",
       "qid": "Q16235733",
-      "topRev": 1382208120,
+      "topRev": 1393357684,
       "more": false,
-      "lead": "File:Dyshawn Pierre 21 Galatasaray MB TBSL 20261012 (2).JPG",
+      "lead": "File:Dyshawn Pierre 21 Galatasaray MB TBSL 20261012 (3) (cropped).JPG",
       "timeline": [
         {
+          "file": "File:Dyshawn Pierre 21 Galatasaray MB TBSL 20261012 (3) (cropped).JPG",
+          "rev": 1393357684,
+          "ts": "2026-12-26T08:03:40Z",
+          "user": "Zafer"
+        },
+        {
           "file": "File:Dyshawn Pierre 21 Galatasaray MB TBSL 20261012 (2).JPG",
-          "rev": 1382208120,
-          "ts": "2026-10-27T08:33:36Z",
-          "user": "Ozanozan"
+          "rev": 1388972465,
+          "ts": "2026-12-01T04:19:45Z",
+          "user": "GreenC bot"
         },
         {
           "file": "File:Dyshawn Pierre @ BC UNICS (2025-12-28) - 0.jpg",
           "rev": 1378961802,
           "ts": "2026-10-07T03:10:03Z",
           "user": "Stonecold415"
-        },
-        {
-          "file": "File:Dyshawn Pierre 21 Fenerbahçe Basketbol EuroLeague 20241015 (4) (cropped).jpg",
-          "rev": 1329928249,
-          "ts": "2025-12-28T17:23:14Z",
-          "user": "Zdremon"
         }
       ]
     },
@@ -226385,7 +226588,7 @@
       "qid": "Q100927533",
       "topRev": 1381696078,
       "more": false,
-      "lead": "File:Erik Stevenson 10 BC Roma Eurocup 20260930 (3).JPG",
+      "lead": "File:Erik Stevenson 10 BC Roma Eurocup 20260930 (3) (cropped).JPG",
       "timeline": [
         {
           "file": "File:Erik Stevenson 10 BC Roma Eurocup 20260930 (3).JPG",
@@ -226804,7 +227007,7 @@
       "qid": "Q137891317",
       "topRev": 153047338,
       "more": false,
-      "lead": "File:Giovanni Emejuru 7 BC Roma Eurocup 20260930 (7).JPG",
+      "lead": "File:Giovanni Emejuru 7 BC Roma Eurocup 20260930 (7) (cropped).JPG",
       "timeline": [
         {
           "file": "File:Giovanni Emejuru 7 BC Roma Eurocup 20260930 (7).JPG",
@@ -226855,7 +227058,7 @@
       "qid": "Q105728225",
       "topRev": 240662860,
       "more": false,
-      "lead": "File:Gérald Ayayi 11 BC Roma Eurocup 20260930 (2).JPG",
+      "lead": "File:Gérald Ayayi 11 BC Roma Eurocup 20260930 (2) (cropped).JPG",
       "timeline": [
         {
           "file": "File:Gérald Ayayi 11 BC Roma Eurocup 20260930 (2).JPG",
@@ -228599,27 +228802,27 @@
       "article": "Lonnie Walker IV",
       "label": "Lonnie Walker IV",
       "qid": "Q28811957",
-      "topRev": 1384649176,
+      "topRev": 1393160972,
       "more": false,
-      "lead": "File:Lonnie Walker 20261028 (1) (cropped).JPG",
+      "lead": "File:Lonnie Walker 4 Beşiktaş MB Euroleague 20261204 (20) (cropped).JPG",
       "timeline": [
         {
-          "file": "File:Lonnie Walker 20261028 (1) (cropped).JPG",
-          "rev": 1384649176,
-          "ts": "2026-11-09T09:41:04Z",
+          "file": "File:Lonnie Walker 4 Beşiktaş MB Euroleague 20261204 (20) (cropped).JPG",
+          "rev": 1393160972,
+          "ts": "2026-12-24T18:09:25Z",
           "user": "Zafer"
+        },
+        {
+          "file": "File:Lonnie Walker 20261028 (1) (cropped).JPG",
+          "rev": 1386605482,
+          "ts": "2026-11-19T12:19:37Z",
+          "user": "Erincoktem"
         },
         {
           "file": "File:Lonnie Walker 1 BC Žalgiris EuroLeague 20250117 (2).jpg",
           "rev": 1381908132,
           "ts": "2026-10-25T15:25:19Z",
           "user": "Derek R Bullamore"
-        },
-        {
-          "file": "File:Lonnie Walker 1 BC Žalgiris EuroLeague 20250117 (4).jpg",
-          "rev": 1279778813,
-          "ts": "2025-03-10T14:48:11Z",
-          "user": "2600:4040:797F:4A00:39BF:D12A:6AC2:D599"
         }
       ]
     },
@@ -231478,7 +231681,6 @@
       "topRev": 1390833680,
       "more": false,
       "lead": "File:William Abadie Emily in Paris.jpg",
-      "outside": true,
       "timeline": [
         {
           "file": "File:William Abadie Emily in Paris.jpg",
@@ -239133,12 +239335,13 @@
       "article": "Léna Grandveau",
       "label": "Léna Grandveau",
       "qid": "Q105072421",
-      "topRev": 1381404547,
+      "topRev": 1392825198,
       "more": false,
-      "lead": "File:2026-11-26 Lena Grandveau by mroptimax.jpg",
+      "lead": "File:20241215 EHFWEuro FRAHUN 6597.jpg",
+      "outside": true,
       "timeline": [
         {
-          "file": "File:2026-11-26 Lena Grandveau by mroptimax.jpg",
+          "file": "File:20241215 EHFWEuro FRAHUN 6597.jpg",
           "rev": null,
           "ts": null,
           "user": null
@@ -240838,7 +241041,7 @@
       "qid": "Q123362208",
       "topRev": 1387845541,
       "more": false,
-      "lead": "File:27th Latin GRAMMY Awards - Red Carpet 0102 - Yami safdie.jpg",
+      "lead": "File:27th Latin GRAMMY Awards - Red Carpet 0102 - Yami safdie (cropped).jpg",
       "timeline": [
         {
           "file": "File:27th Latin GRAMMY Awards - Red Carpet 0102 - Yami safdie.jpg",
@@ -241072,27 +241275,28 @@
       "article": "Roselyn Sánchez",
       "label": "Roselyn Sánchez",
       "qid": "Q73352",
-      "topRev": 1388905632,
+      "topRev": 1393258492,
       "more": false,
-      "lead": "File:27th Latin GRAMMY Awards - Red Carpet 0236 - Roselyn Sánchez (cropped).jpg",
+      "lead": "File:Roselyn Sánchez 2000.jpg",
+      "outside": true,
       "timeline": [
         {
-          "file": "File:27th Latin GRAMMY Awards - Red Carpet 0236 - Roselyn Sánchez.jpg",
-          "rev": 1388905632,
-          "ts": "2026-11-30T20:44:30Z",
-          "user": "Jaortega111"
+          "file": "File:Roselyn Sánchez 2000.jpg",
+          "rev": 1393258492,
+          "ts": "2026-12-25T11:36:42Z",
+          "user": "Ziv"
         },
         {
-          "file": "File:27th Latin GRAMMY Awards - Red Carpet 0232 - Roselyn Sánchez.jpg",
-          "rev": 1385988680,
-          "ts": "2026-11-16T07:40:36Z",
-          "user": "Enmanuelgac"
+          "file": "File:Rosalyn Sanchez 2000.jpg",
+          "rev": 1393149001,
+          "ts": "2026-12-24T16:15:20Z",
+          "user": "Starlighsky"
         },
         {
-          "file": "File:Roselyn Sánchez in Tadashi Shoji - 8452951082 (cropped).jpg",
-          "rev": 1385376457,
-          "ts": "2026-11-13T01:13:42Z",
-          "user": "Enmanuelgac"
+          "file": "File:27th Latin GRAMMY Awards - Red Carpet 0236 - Roselyn Sánchez (cropped).jpg",
+          "rev": 1393148500,
+          "ts": "2026-12-24T16:10:03Z",
+          "user": "Starlighsky"
         }
       ]
     },
@@ -241610,7 +241814,8 @@
       "qid": "Q123558918",
       "topRev": 176454426,
       "more": false,
-      "lead": "File:27th Latin GRAMMY Awards - Red Carpet 0621 - Carlos Alberto Díaz.jpg",
+      "lead": null,
+      "outside": true,
       "timeline": [
         {
           "file": "File:27th Latin GRAMMY Awards - Red Carpet 0621 - Carlos Alberto Díaz.jpg",
@@ -242699,10 +242904,16 @@
       "article": "Maxence Lemoine",
       "label": "Maxence Lemoine",
       "qid": "Q132472224",
-      "topRev": 241554994,
+      "topRev": 242698837,
       "more": false,
-      "lead": "File:Maxence Lemoine 2 SIG Strasbourg BCL 20261020 (6).JPG",
+      "lead": "File:Maxence Lemoine 2 SIG Strasbourg BCL 20261020 (1) (cropped).JPG",
       "timeline": [
+        {
+          "file": "File:Maxence Lemoine 2 SIG Strasbourg BCL 20261020 (1) (cropped).JPG",
+          "rev": 242698837,
+          "ts": "2026-12-26T09:32:59Z",
+          "user": "Zafer"
+        },
         {
           "file": "File:Maxence Lemoine 2 SIG Strasbourg BCL 20261020 (6).JPG",
           "rev": 241554994,
@@ -242718,7 +242929,7 @@
       "qid": "Q108444459",
       "topRev": 241537264,
       "more": false,
-      "lead": "File:Neftali Difuidi 6 SIG Strasbourg BCL 20261020 (1).JPG",
+      "lead": "File:Neftali Difuidi 6 SIG Strasbourg BCL 20261020 (1) (cropped).JPG",
       "timeline": [
         {
           "file": "File:Neftali Difuidi 6 SIG Strasbourg BCL 20261020 (1).JPG",
@@ -242877,10 +243088,16 @@
       "article": "Sam Alajiki",
       "label": "Sam Alajiki",
       "qid": "Q135356121",
-      "topRev": 241551800,
+      "topRev": 242699938,
       "more": false,
-      "lead": "File:Sam Alajiki 64 SIG Strasbourg BCL 20261020 (3).JPG",
+      "lead": "File:Sam Alajiki 64 SIG Strasbourg BCL 20261020 (1) (cropped).JPG",
       "timeline": [
+        {
+          "file": "File:Sam Alajiki 64 SIG Strasbourg BCL 20261020 (1) (cropped).JPG",
+          "rev": 242699938,
+          "ts": "2026-12-26T10:26:14Z",
+          "user": "Zafer"
+        },
         {
           "file": "File:Sam Alajiki 64 SIG Strasbourg BCL 20261020 (3).JPG",
           "rev": 241551800,
@@ -243067,10 +243284,16 @@
       "article": "Tymu Chenery",
       "label": "Tymu Chenery",
       "qid": "Q106818448",
-      "topRev": 241554895,
+      "topRev": 242700630,
       "more": false,
-      "lead": "File:Tymu Chenery 1 SIG Strasbourg BCL 20261020 (2).JPG",
+      "lead": "File:Tymu Chenery 1 SIG Strasbourg BCL 20261020 (3) (cropped).JPG",
       "timeline": [
+        {
+          "file": "File:Tymu Chenery 1 SIG Strasbourg BCL 20261020 (3) (cropped).JPG",
+          "rev": 242700630,
+          "ts": "2026-12-26T10:47:36Z",
+          "user": "Zafer"
+        },
         {
           "file": "File:Tymu Chenery 1 SIG Strasbourg BCL 20261020 (2).JPG",
           "rev": 241554895,
@@ -248691,10 +248914,16 @@
       "article": "Dan Corder",
       "label": "Dan Corder",
       "qid": "Q114315204",
-      "topRev": 1392587913,
+      "topRev": 1392766871,
       "more": false,
-      "lead": "File:Dan Corder - Who The F--- Are We Gonna Vote For-06.jpg",
+      "lead": "File:Dan Corder - Who The F--- Are We Gonna Vote For-03.jpg",
       "timeline": [
+        {
+          "file": "File:Dan Corder - Who The F--- Are We Gonna Vote For-03.jpg",
+          "rev": 1392766871,
+          "ts": "2026-12-22T01:18:35Z",
+          "user": "EGilham"
+        },
         {
           "file": "File:Dan Corder - Who The F--- Are We Gonna Vote For-06.jpg",
           "rev": 1392587913,
@@ -250652,10 +250881,17 @@
       "article": "Sarah Fillier",
       "label": "Sarah Fillier",
       "qid": "Q58416654",
-      "topRev": 1392257384,
+      "topRev": 1392716979,
       "more": false,
-      "lead": "File:Sarah Fillier New York Sirens v Boston Fleet 6 Dec 2026-085 (cropped).jpg",
+      "lead": "File:Sarah Fillier New York Sirens 2026 (cropped).jpg",
+      "outside": true,
       "timeline": [
+        {
+          "file": "File:Sarah Fillier New York Sirens 2026 (cropped).jpg",
+          "rev": 1392716979,
+          "ts": "2026-12-21T18:10:32Z",
+          "user": "Nautilusblue8"
+        },
         {
           "file": "File:Sarah Fillier New York Sirens v Boston Fleet 6 Dec 2026-085 (cropped).jpg",
           "rev": 1392257384,
@@ -250980,12 +251216,2372 @@
           "user": "Materialscientist"
         }
       ]
+    },
+    {
+      "lang": "en",
+      "article": "Andrew Fleming",
+      "label": "Andrew Fleming",
+      "qid": "Q504706",
+      "topRev": 1390833458,
+      "more": true,
+      "lead": "File:Andrew Fleming Emily in Paris.jpg",
+      "timeline": [
+        {
+          "file": "File:Andrew Fleming Emily in Paris.jpg",
+          "rev": 1390833458,
+          "ts": "2026-12-11T04:14:13Z",
+          "user": "Colleen Sturtevant"
+        }
+      ]
+    },
+    {
+      "lang": "en",
+      "article": "Angie Katsanevas",
+      "label": "Angie Katsanevas",
+      "qid": "Q131939275",
+      "topRev": 1383730795,
+      "more": false,
+      "lead": "File:Angie Katsanevas Colleen Sturtevant Photography.jpg",
+      "timeline": [
+        {
+          "file": "File:Angie Katsanevas Colleen Sturtevant Photography.jpg",
+          "rev": 1383730795,
+          "ts": "2026-11-04T13:25:00Z",
+          "user": "Mellamelina"
+        }
+      ]
+    },
+    {
+      "lang": "en",
+      "article": "Ashley Park (actress)",
+      "label": "Ashley Park",
+      "qid": "Q28857171",
+      "topRev": 1393337500,
+      "more": false,
+      "lead": "File:Ashley Park Emily in Paris.jpg",
+      "timeline": [
+        {
+          "file": "File:Ashley Park Emily in Paris.jpg",
+          "rev": 1393337500,
+          "ts": "2026-12-26T03:53:45Z",
+          "user": "Keivan.f"
+        },
+        {
+          "file": "File:Ashley Park for Bvlgari 3.jpg",
+          "rev": 1387561912,
+          "ts": "2026-11-24T15:15:28Z",
+          "user": "Fantasticuy"
+        },
+        {
+          "file": "File:AshleyPark 2022.png",
+          "rev": 1164607240,
+          "ts": "2023-07-10T01:48:03Z",
+          "user": "2603:7000:3100:3FE1:6922:5B9F:1FFD:4264"
+        }
+      ]
+    },
+    {
+      "lang": "en",
+      "article": "Bruno Gouery",
+      "label": "Bruno Gouery",
+      "qid": "Q115630234",
+      "topRev": 1393552199,
+      "more": false,
+      "lead": "File:Bruno Gouery Emily in Paris.jpg",
+      "timeline": [
+        {
+          "file": "File:Bruno Gouery Emily in Paris.jpg",
+          "rev": 1393552199,
+          "ts": "2026-12-27T16:23:17Z",
+          "user": "PaulLim11"
+        },
+        {
+          "file": "File:Bruno Gouery.webp",
+          "rev": 1393337579,
+          "ts": "2026-12-26T03:54:47Z",
+          "user": "Keivan.f"
+        }
+      ]
+    },
+    {
+      "lang": "en",
+      "article": "Heidi Klum",
+      "label": "Heidi Klum",
+      "qid": "Q60036",
+      "topRev": 1392590965,
+      "more": true,
+      "lead": "File:Heidi Klum Colleen Sturtevant Photography-3.jpg",
+      "timeline": [
+        {
+          "file": "File:Heidi Klum Colleen Sturtevant Photography-3.jpg",
+          "rev": 1392590965,
+          "ts": "2026-12-20T23:59:05Z",
+          "user": "Venture18+"
+        },
+        {
+          "file": "File:Heidi Klum by Glenn Francis.jpg",
+          "rev": 1382233996,
+          "ts": "2026-10-27T13:19:49Z",
+          "user": "Starlighsky"
+        }
+      ]
+    },
+    {
+      "lang": "en",
+      "article": "Hudson Westbrook",
+      "label": "Hudson Westbrook",
+      "qid": "Q134125831",
+      "topRev": 1392853822,
+      "more": false,
+      "lead": "File:Hudson Westbrook Colleen Sturtevant Photography-4.jpg",
+      "timeline": [
+        {
+          "file": "File:Hudson Westbrook Colleen Sturtevant Photography-4.jpg",
+          "rev": 1392853822,
+          "ts": "2026-12-22T15:48:37Z",
+          "user": "Skyversay"
+        },
+        {
+          "file": "File:HudsonWestbrook2026.jpg",
+          "rev": 1383580053,
+          "ts": "2026-11-03T13:35:35Z",
+          "user": "Skyversay"
+        }
+      ]
+    },
+    {
+      "lang": "en",
+      "article": "Kathy Hochul",
+      "label": "Kathy Hochul",
+      "qid": "Q45956",
+      "topRev": 1392795095,
+      "more": false,
+      "lead": "File:Kathy Hochul 2026.jpg",
+      "timeline": [
+        {
+          "file": "File:Kathy Hochul 2026.jpg",
+          "rev": 1392795095,
+          "ts": "2026-12-22T05:09:26Z",
+          "user": "मल्ल"
+        },
+        {
+          "file": "File:World Cup Transportation and Safety (cropped).jpg",
+          "rev": 1389479785,
+          "ts": "2026-12-03T23:25:18Z",
+          "user": "PresidentTommyBoy"
+        },
+        {
+          "file": "File:Kathy Hochul March 2024.jpg",
+          "rev": 1374425387,
+          "ts": "2026-09-12T00:24:31Z",
+          "user": "Elli"
+        }
+      ]
+    },
+    {
+      "lang": "en",
+      "article": "Lamorne Morris",
+      "label": "Lamorne Morris",
+      "qid": "Q500628",
+      "topRev": 1393643731,
+      "more": true,
+      "lead": "File:Lamorne Morris Empire State.jpg",
+      "timeline": [
+        {
+          "file": "File:Lamorne Morris Empire State.jpg",
+          "rev": 1393643731,
+          "ts": "2026-12-28T05:21:47Z",
+          "user": "~2026-67022-81"
+        },
+        {
+          "file": "File:Lamorne Morris by Gage Skidmore (cropped).jpg",
+          "rev": 1391168855,
+          "ts": "2026-12-12T19:46:18Z",
+          "user": "~2026-63731-51"
+        }
+      ]
+    },
+    {
+      "lang": "en",
+      "article": "Lily Collins",
+      "label": "Lily Collins",
+      "qid": "Q229184",
+      "topRev": 1393469714,
+      "more": false,
+      "lead": "File:Lily Collins Emily in Paris-2.jpg",
+      "timeline": [
+        {
+          "file": "File:Lily Collins Emily in Paris-2.jpg",
+          "rev": 1393469714,
+          "ts": "2026-12-27T02:27:45Z",
+          "user": "PaulLim11"
+        },
+        {
+          "file": "File:Lily Collins Emily in Paris.jpg",
+          "rev": 1393337265,
+          "ts": "2026-12-26T03:50:43Z",
+          "user": "Keivan.f"
+        },
+        {
+          "file": "File:Lily Collins at Tolkien event (47748800552) (crop).jpg",
+          "rev": 1392082234,
+          "ts": "2026-12-17T16:28:28Z",
+          "user": "Amit.li0"
+        }
+      ]
+    },
+    {
+      "lang": "en",
+      "article": "Lucas Bravo",
+      "label": "Lucas Bravo",
+      "qid": "Q99460747",
+      "topRev": 1393310437,
+      "more": false,
+      "lead": "File:Lucas Bravo Emily in Paris.jpg",
+      "timeline": [
+        {
+          "file": "File:Lucas Bravo Emily in Paris.jpg",
+          "rev": 1393310437,
+          "ts": "2026-12-25T22:23:08Z",
+          "user": "~2026-64518-09"
+        },
+        {
+          "file": "File:Lucas Bravo.png",
+          "rev": 1390426663,
+          "ts": "2026-12-09T08:12:45Z",
+          "user": "Jvhertum"
+        },
+        {
+          "file": "File:Lucas Bravo 2020.jpg",
+          "rev": 1184383747,
+          "ts": "2023-11-10T02:32:14Z",
+          "user": "STAY Resúmenes"
+        }
+      ]
+    },
+    {
+      "lang": "en",
+      "article": "Martha Stewart",
+      "label": "Martha Stewart",
+      "qid": "Q234606",
+      "topRev": 1391339754,
+      "more": true,
+      "lead": "File:Martha stewart.jpg",
+      "timeline": [
+        {
+          "file": "File:Martha stewart.jpg",
+          "rev": 1391339754,
+          "ts": "2026-12-13T19:15:10Z",
+          "user": "Ser Amantio di Nicolao"
+        },
+        {
+          "file": "File:Martha Stewart (48926315347) (cropped).jpg",
+          "rev": 1389528771,
+          "ts": "2026-12-04T06:18:37Z",
+          "user": "GreenC bot"
+        }
+      ]
+    },
+    {
+      "lang": "en",
+      "article": "Minnie Driver",
+      "label": "Minnie Driver",
+      "qid": "Q229056",
+      "topRev": 1393371622,
+      "more": true,
+      "lead": "File:Minnie Driver Emily in Paris.jpg",
+      "timeline": [
+        {
+          "file": "File:Minnie Driver Emily in Paris.jpg",
+          "rev": 1393371622,
+          "ts": "2026-12-26T10:33:39Z",
+          "user": "JavaHurricane"
+        },
+        {
+          "file": "File:Minnie Driver 2010.jpg",
+          "rev": 1388620280,
+          "ts": "2026-11-29T02:06:23Z",
+          "user": "GreenC bot"
+        }
+      ]
+    },
+    {
+      "lang": "en",
+      "article": "Rob Riggle",
+      "label": "Rob Riggle",
+      "qid": "Q1616538",
+      "topRev": 1392134926,
+      "more": false,
+      "lead": "File:Rob Riggle.jpg",
+      "timeline": [
+        {
+          "file": "File:Rob Riggle.jpg",
+          "rev": 1392134926,
+          "ts": "2026-12-17T22:29:08Z",
+          "user": "FOIAit"
+        },
+        {
+          "file": "File:Rob Riggle Visits Camp Pendleton 2025 (cropped).jpg",
+          "rev": 1383635911,
+          "ts": "2026-11-03T21:13:21Z",
+          "user": "Red Director"
+        },
+        {
+          "file": "File:Rob Riggle SDCC 2014.jpg",
+          "rev": 1323216796,
+          "ts": "2025-11-20T12:06:17Z",
+          "user": "Emcgonigle"
+        }
+      ]
+    },
+    {
+      "lang": "en",
+      "article": "Sebastien Pillay",
+      "label": "Sebastien Pillay",
+      "qid": "Q114773617",
+      "topRev": 1393269430,
+      "more": false,
+      "lead": "File:COP31 - Sebastien Pillay 02 (cropped).jpg",
+      "timeline": [
+        {
+          "file": "File:COP31 - Sebastien Pillay 02 (cropped).jpg",
+          "rev": 1393269430,
+          "ts": "2026-12-25T14:28:05Z",
+          "user": "Sdcnjsdhbcsbckhbvkaf"
+        },
+        {
+          "file": "File:Sebastien Pillay (cropped).jpg",
+          "rev": 1378404378,
+          "ts": "2026-10-04T08:51:34Z",
+          "user": "PhuzBot"
+        }
+      ]
+    },
+    {
+      "lang": "en",
+      "article": "Cécile Paris",
+      "label": "Cécile Paris",
+      "qid": "Q58868559",
+      "topRev": 1393643483,
+      "more": false,
+      "lead": "File:NeurIPS 2026 - Cécile Paris 02 (cropped).jpg",
+      "timeline": [
+        {
+          "file": "File:NeurIPS 2026 - Cécile Paris 02 (cropped).jpg",
+          "rev": 1393643483,
+          "ts": "2026-12-28T05:18:09Z",
+          "user": "Xuthoria"
+        }
+      ]
+    },
+    {
+      "lang": "en",
+      "article": "Eduard Hovy",
+      "label": "Eduard Hovy",
+      "qid": "Q26924589",
+      "topRev": 1393639485,
+      "more": false,
+      "lead": "File:NeurIPS 2026 - Eduard Hovy 04 (cropped).jpg",
+      "timeline": [
+        {
+          "file": "File:NeurIPS 2026 - Eduard Hovy 04 (cropped).jpg",
+          "rev": 1393639485,
+          "ts": "2026-12-28T04:27:44Z",
+          "user": "Xuthoria"
+        }
+      ]
+    },
+    {
+      "lang": "en",
+      "article": "Bjørn Jamtveit",
+      "label": "Bjørn Jamtveit",
+      "qid": "Q17097331",
+      "topRev": 1393320907,
+      "more": false,
+      "lead": "File:Bjørn Jamtveit 02.jpg",
+      "timeline": [
+        {
+          "file": "File:Bjørn Jamtveit 02.jpg",
+          "rev": null,
+          "ts": null,
+          "user": null
+        }
+      ]
+    },
+    {
+      "lang": "es",
+      "article": "Estefanía Piñeres",
+      "label": "Estefanía Piñeres",
+      "qid": "Q95630994",
+      "topRev": 176290894,
+      "more": false,
+      "lead": "File:27th Latin GRAMMY Awards - Red Carpet 0091 - Estefanía Piñeres (cropped).jpg",
+      "timeline": [
+        {
+          "file": "File:27th Latin GRAMMY Awards - Red Carpet 0091 - Estefanía Piñeres (cropped).jpg",
+          "rev": null,
+          "ts": null,
+          "user": null
+        }
+      ]
+    },
+    {
+      "lang": "en",
+      "article": "Davante Adams",
+      "label": "Davante Adams",
+      "qid": "Q16149402",
+      "topRev": 1393070666,
+      "more": true,
+      "lead": "File:2026 Los Angeles Rams Training Camp Hosted at Loyola Marymount University - Davante Adams (cropped).jpg",
+      "timeline": [
+        {
+          "file": "File:2026 Los Angeles Rams Training Camp Hosted at Loyola Marymount University - Davante Adams (cropped).jpg",
+          "rev": 1393070666,
+          "ts": "2026-12-24T02:26:09Z",
+          "user": "Diddykong1130"
+        },
+        {
+          "file": "File:Davante Adams Packers vs WFT OCT2021 (cropped).jpg",
+          "rev": 1392941218,
+          "ts": "2026-12-23T03:45:36Z",
+          "user": "Jeffrey34555"
+        }
+      ]
+    },
+    {
+      "lang": "tr",
+      "article": "Zekeriya Yiğit Tekin",
+      "label": "Zek Tekin",
+      "qid": "Q135358726",
+      "topRev": 38886684,
+      "more": false,
+      "lead": "File:Zekeriya Yiğit Tekin 4 Galatasaray MB TBSL 20260926 (3) (cropped).JPG",
+      "timeline": [
+        {
+          "file": "File:Zekeriya Yiğit Tekin 4 Galatasaray MB TBSL 20260926 (3) (cropped).JPG",
+          "rev": null,
+          "ts": null,
+          "user": null
+        }
+      ]
+    },
+    {
+      "lang": "ja",
+      "article": "伊礼姫奈",
+      "label": "Himena Irei",
+      "qid": "Q111112321",
+      "topRev": 112253200,
+      "more": true,
+      "lead": "File:Himena Irei at the 2026 Busan International Film Festival 02 (cropped).jpg",
+      "timeline": [
+        {
+          "file": "File:Himena Irei at the 2026 Busan International Film Festival 02 (cropped).jpg",
+          "rev": null,
+          "ts": null,
+          "user": null
+        }
+      ]
+    },
+    {
+      "lang": "en",
+      "article": "Abdoulaye N'Doye",
+      "label": "Abdoulaye N'Doye",
+      "qid": "Q63949655",
+      "topRev": 1393310232,
+      "more": false,
+      "lead": "File:Abdoulaye N'Doye 11 SIG Strasbourg BCL 20261020 (1) (cropped).JPG",
+      "timeline": [
+        {
+          "file": "File:Abdoulaye N'Doye 11 SIG Strasbourg BCL 20261020 (1) (cropped).JPG",
+          "rev": 1393310232,
+          "ts": "2026-12-25T22:20:39Z",
+          "user": "Zafer"
+        },
+        {
+          "file": "File:Abdoulaye N'Doye (cropped).jpg",
+          "rev": 1393032993,
+          "ts": "2026-12-23T20:59:46Z",
+          "user": "Erincoktem"
+        }
+      ]
+    },
+    {
+      "lang": "es",
+      "article": "Alberto Sánchez Sixto",
+      "label": "Alberto Sánchez Sixto",
+      "qid": "Q46803182",
+      "topRev": 176886996,
+      "more": false,
+      "lead": "File:Alberto Sánchez Sixto 20261215 (1) (cropped).JPG",
+      "timeline": [
+        {
+          "file": "File:Alberto Sánchez Sixto 20261215 (1) (cropped).JPG",
+          "rev": null,
+          "ts": null,
+          "user": null
+        }
+      ]
+    },
+    {
+      "lang": "es",
+      "article": "Alessandro Magro",
+      "label": "Alessandro Magro",
+      "qid": "Q85859228",
+      "topRev": 175689763,
+      "more": false,
+      "lead": "File:Alessandro Magro BC Roma Eurocup 20260930 (1) (cropped).JPG",
+      "timeline": [
+        {
+          "file": "File:Alessandro Magro BC Roma Eurocup 20260930 (1) (cropped).JPG",
+          "rev": null,
+          "ts": null,
+          "user": null
+        }
+      ]
+    },
+    {
+      "lang": "arz",
+      "article": "انتوين تشيڤرير",
+      "label": "Antoine Chevrier",
+      "qid": "Q24529771",
+      "topRev": 12669141,
+      "more": false,
+      "lead": "File:Antoine Chevrier (basketball coach) 20261118 (cropped).JPG",
+      "timeline": [
+        {
+          "file": "File:Antoine Chevrier (basketball coach) 20261118 (cropped).JPG",
+          "rev": null,
+          "ts": null,
+          "user": null
+        }
+      ]
+    },
+    {
+      "lang": "fr",
+      "article": "Bruno Cingala-Mata",
+      "label": "Bruno Cingala-Mata",
+      "qid": "Q108328386",
+      "topRev": 242690054,
+      "more": false,
+      "lead": "File:Bruno Cingala-Mata 16 SIG Strasbourg BCL 20261020 (4) (cropped).JPG",
+      "timeline": [
+        {
+          "file": "File:Bruno Cingala-Mata 16 SIG Strasbourg BCL 20261020 (4) (cropped).JPG",
+          "rev": 242690054,
+          "ts": "2026-12-25T22:50:43Z",
+          "user": "Zafer"
+        }
+      ]
+    },
+    {
+      "lang": "de",
+      "article": "Daniele Baiesi",
+      "label": "Daniele Baiesi",
+      "qid": "Q81418408",
+      "topRev": 273338875,
+      "more": false,
+      "lead": "File:Daniele Baiesi Olimpia Milano EuroLeague 20261218.JPG",
+      "timeline": [
+        {
+          "file": "File:Daniele Baiesi Olimpia Milano EuroLeague 20261218.JPG",
+          "rev": null,
+          "ts": null,
+          "user": null
+        }
+      ]
+    },
+    {
+      "lang": "en",
+      "article": "Darius Thompson",
+      "label": "Darius Thompson",
+      "qid": "Q60048493",
+      "topRev": 1393168558,
+      "more": false,
+      "lead": "File:Darius Thompson 13 Olimpia Milano EuroLeague 20261218 (1) (cropped).JPG",
+      "timeline": [
+        {
+          "file": "File:Darius Thompson 13 Olimpia Milano EuroLeague 20261218 (1) (cropped).JPG",
+          "rev": 1393168558,
+          "ts": "2026-12-24T19:28:43Z",
+          "user": "Zafer"
+        },
+        {
+          "file": "File:Darius Thompson 13 Anadolu Efes Euroleague 20250326.jpg",
+          "rev": 1390051216,
+          "ts": "2026-12-07T06:04:36Z",
+          "user": "GreenC bot"
+        },
+        {
+          "file": "File:Darius Thompson 13 Valencia Basket Euroleague 20260116 (3).jpg",
+          "rev": 1362973086,
+          "ts": "2026-07-07T08:05:57Z",
+          "user": "Grizzlie15"
+        }
+      ]
+    },
+    {
+      "lang": "en",
+      "article": "Davide Bonora",
+      "label": "Davide Bonora",
+      "qid": "Q3019086",
+      "topRev": 1393307788,
+      "more": false,
+      "lead": "File:Davide Bonora BC Roma Eurocup 20260930 (cropped).JPG",
+      "timeline": [
+        {
+          "file": "File:Davide Bonora BC Roma Eurocup 20260930 (cropped).JPG",
+          "rev": 1393307788,
+          "ts": "2026-12-25T21:57:37Z",
+          "user": "Zafer"
+        }
+      ]
+    },
+    {
+      "lang": "it",
+      "article": "Devon Daniels",
+      "label": "Devon Daniels",
+      "qid": "Q100774924",
+      "topRev": 153992757,
+      "more": false,
+      "lead": "File:Devon Daniels 3 Legia Warszawa (basketball) 20261118 (6) (cropped).JPG",
+      "timeline": [
+        {
+          "file": "File:Devon Daniels 3 Legia Warszawa (basketball) 20261118 (6) (cropped).JPG",
+          "rev": null,
+          "ts": null,
+          "user": null
+        }
+      ]
+    },
+    {
+      "lang": "en",
+      "article": "Devon Hall",
+      "label": "Devon Hall",
+      "qid": "Q51120133",
+      "topRev": 1393169437,
+      "more": false,
+      "lead": "File:Devon Hall 22 Olimpia Milano EuroLeague 20261218 (3) (cropped).JPG",
+      "timeline": [
+        {
+          "file": "File:Devon Hall 22 Olimpia Milano EuroLeague 20261218 (3) (cropped).JPG",
+          "rev": 1393169437,
+          "ts": "2026-12-24T19:37:39Z",
+          "user": "Zafer"
+        },
+        {
+          "file": "File:Devon Hall 20 Fenerbahçe Basketbol TBSL 20250112 (2).jpg",
+          "rev": 1385740004,
+          "ts": "2026-11-15T00:45:18Z",
+          "user": "ZackBot"
+        },
+        {
+          "file": "File:Devon Hall 20 Fenerbahçe Basketbol EuroLeague 20250103 (1).jpg",
+          "rev": 1292211184,
+          "ts": "2025-05-25T19:47:27Z",
+          "user": "Gokhantig"
+        }
+      ]
+    },
+    {
+      "lang": "en",
+      "article": "Diego Flaccadori",
+      "label": "Diego Flaccadori",
+      "qid": "Q21587643",
+      "topRev": 1393170059,
+      "more": false,
+      "lead": "File:Diego Flaccadori 20261218 (1) (cropped).JPG",
+      "timeline": [
+        {
+          "file": "File:Diego Flaccadori 20261218 (1) (cropped).JPG",
+          "rev": 1393170059,
+          "ts": "2026-12-24T19:43:02Z",
+          "user": "Zafer"
+        },
+        {
+          "file": "File:2023-10-27 ALBA Berlin gegen Pallacanestro Olimpia Milano (EuroLeague 2023-24) by Sandro Halank–028.jpg",
+          "rev": 1383186562,
+          "ts": "2026-11-01T12:10:23Z",
+          "user": "Sbaio"
+        }
+      ]
+    },
+    {
+      "lang": "en",
+      "article": "Emilio Kovačić",
+      "label": "Emilio Kovačić",
+      "qid": "Q147900",
+      "topRev": 1393170426,
+      "more": false,
+      "lead": "File:Emilio Kovačić Olimpia Milano EuroLeague 20261218 (1) (cropped).JPG",
+      "timeline": [
+        {
+          "file": "File:Emilio Kovačić Olimpia Milano EuroLeague 20261218 (1) (cropped).JPG",
+          "rev": 1393170426,
+          "ts": "2026-12-24T19:46:32Z",
+          "user": "Zafer"
+        },
+        {
+          "file": "File:2022-06-17 ALBA Berlin gegen FC Bayern München (Basketball-Bundesliga 2021-22) by Sandro Halank–079.jpg",
+          "rev": 1388504348,
+          "ts": "2026-11-28T13:27:42Z",
+          "user": "Bearcat"
+        }
+      ]
+    },
+    {
+      "lang": "en",
+      "article": "Garrison Mathews",
+      "label": "Garrison Mathews",
+      "qid": "Q62015280",
+      "topRev": 1393146564,
+      "more": false,
+      "lead": "File:Garrison Mathews 24 Olimpia Milano EuroLeague 20261218 (5) (cropped).JPG",
+      "timeline": [
+        {
+          "file": "File:Garrison Mathews 24 Olimpia Milano EuroLeague 20261218 (5) (cropped).JPG",
+          "rev": 1393146564,
+          "ts": "2026-12-24T15:49:40Z",
+          "user": "ArnauC37"
+        },
+        {
+          "file": "File:Garrison Mathews 2020.jpg",
+          "rev": 1386854498,
+          "ts": "2026-11-21T01:17:00Z",
+          "user": "Rikster2"
+        },
+        {
+          "file": "File:Garrison Matthews.jpg",
+          "rev": 1265240488,
+          "ts": "2024-12-25T22:41:12Z",
+          "user": "Kline"
+        }
+      ]
+    },
+    {
+      "lang": "en",
+      "article": "Giampaolo Ricci",
+      "label": "Giampaolo Ricci",
+      "qid": "Q18812224",
+      "topRev": 1393171686,
+      "more": false,
+      "lead": "File:Giampaolo Ricci 17 Olimpia Milano EuroLeague 20261218 (3).JPG",
+      "timeline": [
+        {
+          "file": "File:Giampaolo Ricci 17 Olimpia Milano EuroLeague 20261218 (3).JPG",
+          "rev": 1393171686,
+          "ts": "2026-12-24T19:59:33Z",
+          "user": "Zafer"
+        },
+        {
+          "file": "File:Giampaolo Ricci 17 Olimpia Milan Euroleague 20260320 (1).jpg",
+          "rev": 1385797947,
+          "ts": "2026-11-15T07:00:59Z",
+          "user": "ZackBot"
+        },
+        {
+          "file": "File:2021-12-03 ALBA Berlin gegen Pallacanestro Olimpia Milano (EuroLeague 2021-22) by Sandro Halank–135.jpg",
+          "rev": 1338075667,
+          "ts": "2026-02-13T02:31:37Z",
+          "user": "WikiOriginal-9"
+        }
+      ]
+    },
+    {
+      "lang": "en",
+      "article": "György Golomán",
+      "label": "György Golomán",
+      "qid": "Q58308081",
+      "topRev": 1393510045,
+      "more": false,
+      "lead": "File:György Golomán 7 Legia Warszawa (basketball) 20261118 (11) (cropped).JPG",
+      "timeline": [
+        {
+          "file": "File:György Golomán 7 Legia Warszawa (basketball) 20261118 (11) (cropped).JPG",
+          "rev": 1393510045,
+          "ts": "2026-12-27T08:33:17Z",
+          "user": "Zafer"
+        },
+        {
+          "file": "File:György Golomán Hiopos Lleida 2025.png",
+          "rev": 1385798999,
+          "ts": "2026-11-15T07:11:39Z",
+          "user": "ZackBot"
+        },
+        {
+          "file": "File:Becton42019bcor.jpg",
+          "rev": 1317685426,
+          "ts": "2025-10-19T12:43:04Z",
+          "user": "Erincoktem"
+        }
+      ]
+    },
+    {
+      "lang": "en",
+      "article": "Heiko Rannula",
+      "label": "Heiko Rannula",
+      "qid": "Q111448542",
+      "topRev": 1393510704,
+      "more": false,
+      "lead": "File:Heiko Rannula Legia Warszawa (basketball) 20261118 (3) (cropped).JPG",
+      "timeline": [
+        {
+          "file": "File:Heiko Rannula Legia Warszawa (basketball) 20261118 (3) (cropped).JPG",
+          "rev": 1393510704,
+          "ts": "2026-12-27T08:39:47Z",
+          "user": "Zafer"
+        }
+      ]
+    },
+    {
+      "lang": "es",
+      "article": "Jakub Zamojski",
+      "label": "Jakub Zamojski",
+      "qid": "Q51530113",
+      "topRev": 176900231,
+      "more": false,
+      "lead": "File:Jakub Zamojski 20260930 (cropped).JPG",
+      "timeline": [
+        {
+          "file": "File:Jakub Zamojski 20260930 (cropped).JPG",
+          "rev": null,
+          "ts": null,
+          "user": null
+        }
+      ]
+    },
+    {
+      "lang": "en",
+      "article": "Jason Burnell",
+      "label": "Jason Burnell",
+      "qid": "Q65921487",
+      "topRev": 1393143406,
+      "more": false,
+      "lead": "File:Jason Burnell 0 Olimpia Milano EuroLeague 20261218 (4).JPG",
+      "timeline": [
+        {
+          "file": "File:Jason Burnell 0 Olimpia Milano EuroLeague 20261218 (4).JPG",
+          "rev": 1393143406,
+          "ts": "2026-12-24T15:11:50Z",
+          "user": "ArnauC37"
+        },
+        {
+          "file": "File:Jason Burnell (cropped).jpg",
+          "rev": 1383955163,
+          "ts": "2026-11-05T20:27:35Z",
+          "user": "Zdremon"
+        }
+      ]
+    },
+    {
+      "lang": "en",
+      "article": "Kevarrius Hayes",
+      "label": "Kevarrius Hayes",
+      "qid": "Q69501984",
+      "topRev": 1393163863,
+      "more": false,
+      "lead": "File:Kevarrius Hayes 13 KK Partizan Euroleague 20261215 (10) (cropped).JPG",
+      "timeline": [
+        {
+          "file": "File:Kevarrius Hayes 13 KK Partizan Euroleague 20261215 (10) (cropped).JPG",
+          "rev": 1393163863,
+          "ts": "2026-12-24T18:38:26Z",
+          "user": "Zafer"
+        },
+        {
+          "file": "File:2024-10-29 ALBA Berlin gegen Paris Basketball (EuroLeague 2024-25) by Sandro Halank–042.jpg",
+          "rev": 1385803191,
+          "ts": "2026-11-15T07:54:00Z",
+          "user": "ZackBot"
+        },
+        {
+          "file": "File:2024-10-29 ALBA Berlin gegen Paris Basketball (EuroLeague 2024-25) by Sandro Halank–050.jpg",
+          "rev": 1364951097,
+          "ts": "2026-07-19T13:27:52Z",
+          "user": "Zdremon"
+        }
+      ]
+    },
+    {
+      "lang": "en",
+      "article": "Kristers Zoriks",
+      "label": "Kristers Zoriks",
+      "qid": "Q100964234",
+      "topRev": 1393512017,
+      "more": false,
+      "lead": "File:Kristers Zoriks 6 Legia Warszawa (basketball) 20261118 (8) (cropped).JPG",
+      "timeline": [
+        {
+          "file": "File:Kristers Zoriks 6 Legia Warszawa (basketball) 20261118 (8) (cropped).JPG",
+          "rev": 1393512017,
+          "ts": "2026-12-27T08:53:49Z",
+          "user": "Zafer"
+        },
+        {
+          "file": "File:Kristers Zoriks 6 Legia Warszawa (basketball) 20261118 (5).JPG",
+          "rev": 1393511830,
+          "ts": "2026-12-27T08:51:45Z",
+          "user": "Zafer"
+        },
+        {
+          "file": "File:Kristers Zoriks Hiopos Lleida 2025.png",
+          "rev": 1385811151,
+          "ts": "2026-11-15T09:02:56Z",
+          "user": "ZackBot"
+        }
+      ]
+    },
+    {
+      "lang": "en",
+      "article": "Luca Banchi",
+      "label": "Luca Banchi",
+      "qid": "Q3838018",
+      "topRev": 1393175357,
+      "more": false,
+      "lead": "File:Luca Banchi Olimpia Milano EuroLeague 20261218 (1) (cropped).JPG",
+      "timeline": [
+        {
+          "file": "File:Luca Banchi Olimpia Milano EuroLeague 20261218 (1) (cropped).JPG",
+          "rev": 1393175357,
+          "ts": "2026-12-24T20:35:16Z",
+          "user": "Zafer"
+        },
+        {
+          "file": "File:Luca Banchi Anadolu Efes TBSL 20250524 (3) (cropped).jpg",
+          "rev": 1385755509,
+          "ts": "2026-11-15T02:16:09Z",
+          "user": "ZackBot"
+        },
+        {
+          "file": "File:Luka Banki pārbaudes spēlē pret Zviedriju (headshot).jpg",
+          "rev": 1326542277,
+          "ts": "2025-12-09T14:40:31Z",
+          "user": "B.J"
+        }
+      ]
+    },
+    {
+      "lang": "de",
+      "article": "Marc-Owen Fodzo Dada",
+      "label": "Marc-Owen Fodzo Dada",
+      "qid": "Q135247132",
+      "topRev": 273337206,
+      "more": false,
+      "lead": "File:Marc-Owen Fodzo Dada 1 ASVEL Basket Euroleague 20261117 (5) (cropped).JPG",
+      "timeline": [
+        {
+          "file": "File:Marc-Owen Fodzo Dada 1 ASVEL Basket Euroleague 20261117 (5) (cropped).JPG",
+          "rev": null,
+          "ts": null,
+          "user": null
+        }
+      ]
+    },
+    {
+      "lang": "es",
+      "article": "Mario Majkić",
+      "label": "Mario Majkić",
+      "qid": "Q75195995",
+      "topRev": 176900199,
+      "more": false,
+      "lead": "File:Mario Majkić 20260930 (1) (cropped).JPG",
+      "timeline": [
+        {
+          "file": "File:Mario Majkić 20260930 (1) (cropped).JPG",
+          "rev": null,
+          "ts": null,
+          "user": null
+        }
+      ]
+    },
+    {
+      "lang": "en",
+      "article": "Marko Simonović (basketball, born 1999)",
+      "label": "Marko Simonović",
+      "qid": "Q55622235",
+      "topRev": 1393305353,
+      "more": false,
+      "lead": "File:Marko Simonović (basketball, born 1999) 19 BC Roma Eurocup 20260930 (1) (cropped).JPG",
+      "timeline": [
+        {
+          "file": "File:Marko Simonović (basketball, born 1999) 19 BC Roma Eurocup 20260930 (1) (cropped).JPG",
+          "rev": 1393305353,
+          "ts": "2026-12-25T21:26:47Z",
+          "user": "Zafer"
+        },
+        {
+          "file": "File:Marko Simonović 19 Bahçeşehir Koleji SK TBSL 20241011 (1).jpg",
+          "rev": 1393159115,
+          "ts": "2026-12-24T17:52:43Z",
+          "user": "Itzcuauhtli11"
+        },
+        {
+          "file": "File:images (1).jpeg",
+          "rev": 1177544953,
+          "ts": "2023-09-28T02:04:32Z",
+          "user": "67.173.1.197"
+        }
+      ]
+    },
+    {
+      "lang": "en",
+      "article": "Mathieu Wojciechowski",
+      "label": "Mathieu Wojciechowski",
+      "qid": "Q3298902",
+      "topRev": 1393520927,
+      "more": false,
+      "lead": "File:Mathieu Wojciechowski 1 Legia Warszawa (basketball) 20261118 (1) (cropped).JPG",
+      "timeline": [
+        {
+          "file": "File:Mathieu Wojciechowski 1 Legia Warszawa (basketball) 20261118 (1) (cropped).JPG",
+          "rev": 1393520927,
+          "ts": "2026-12-27T10:23:10Z",
+          "user": "Zafer"
+        },
+        {
+          "file": "File:Mathieu Wojciechowski.jpg",
+          "rev": 1389992971,
+          "ts": "2026-12-06T22:42:52Z",
+          "user": "Brandon Downes"
+        }
+      ]
+    },
+    {
+      "lang": "de",
+      "article": "Mathis Dossou-Yovo",
+      "label": "Mathis Dossou-Yovo",
+      "qid": "Q57245229",
+      "topRev": 273337248,
+      "more": false,
+      "lead": "File:Mathis Dossou-Yovo 12 ASVEL Basket Euroleague 20261117 (2) (cropped).JPG",
+      "timeline": [
+        {
+          "file": "File:Mathis Dossou-Yovo 12 ASVEL Basket Euroleague 20261117 (2) (cropped).JPG",
+          "rev": null,
+          "ts": null,
+          "user": null
+        }
+      ]
+    },
+    {
+      "lang": "es",
+      "article": "Mehdi Difallah",
+      "label": "Mehdi Difallah",
+      "qid": "Q51955236",
+      "topRev": 176888243,
+      "more": false,
+      "lead": "File:Mehdi Difallah 20261015 (2) (cropped).JPG",
+      "timeline": [
+        {
+          "file": "File:Mehdi Difallah 20261015 (2) (cropped).JPG",
+          "rev": null,
+          "ts": null,
+          "user": null
+        }
+      ]
+    },
+    {
+      "lang": "en",
+      "article": "Michał Kolenda",
+      "label": "Michał Kolenda",
+      "qid": "Q48847147",
+      "topRev": 1393521411,
+      "more": false,
+      "lead": "File:Michał Kolenda 23 Legia Warszawa (basketball) 20261118 (6) (cropped).JPG",
+      "timeline": [
+        {
+          "file": "File:Michał Kolenda 23 Legia Warszawa (basketball) 20261118 (6) (cropped).JPG",
+          "rev": 1393521411,
+          "ts": "2026-12-27T10:30:33Z",
+          "user": "Zafer"
+        },
+        {
+          "file": "File:Michał Kolenda 23 Legia Warszawa (basketball) 20261118 (1) (cropped).JPG",
+          "rev": 1393521218,
+          "ts": "2026-12-27T10:27:30Z",
+          "user": "Zafer"
+        }
+      ]
+    },
+    {
+      "lang": "en",
+      "article": "Moses Wright",
+      "label": "Moses Wright",
+      "qid": "Q100963161",
+      "topRev": 1393142961,
+      "more": false,
+      "lead": "File:Moses Wright 5 Olimpia Milano EuroLeague 20261218 (4) (cropped).JPG",
+      "timeline": [
+        {
+          "file": "File:Moses Wright 5 Olimpia Milano EuroLeague 20261218 (4) (cropped).JPG",
+          "rev": 1393142961,
+          "ts": "2026-12-24T15:05:40Z",
+          "user": "ArnauC37"
+        },
+        {
+          "file": "File:Wabissa Bede Moses Wright (cropped).jpg",
+          "rev": 1392225868,
+          "ts": "2026-12-18T12:28:43Z",
+          "user": "Zdremon"
+        },
+        {
+          "file": "File:Moses Wright yelling with joy.png",
+          "rev": 1298464088,
+          "ts": "2025-07-02T17:25:50Z",
+          "user": "Hacker5934"
+        }
+      ]
+    },
+    {
+      "lang": "en",
+      "article": "Oliver Stević",
+      "label": "Oliver Stević",
+      "qid": "Q1103821",
+      "topRev": 1393164674,
+      "more": false,
+      "lead": "File:Oliver Stević KK Partizan Euroleague 20261015 (cropped).JPG",
+      "timeline": [
+        {
+          "file": "File:Oliver Stević KK Partizan Euroleague 20261015 (cropped).JPG",
+          "rev": 1393164674,
+          "ts": "2026-12-24T18:47:40Z",
+          "user": "Zafer"
+        },
+        {
+          "file": "File:CJB 19 20 41 OLIVER STEVIC DGL 8085.jpg",
+          "rev": 1385750876,
+          "ts": "2026-11-15T01:53:45Z",
+          "user": "ZackBot"
+        },
+        {
+          "file": "File:Oliver Stević.jpg",
+          "rev": 1048532091,
+          "ts": "2021-10-06T14:10:05Z",
+          "user": "Erincoktem"
+        }
+      ]
+    },
+    {
+      "lang": "en",
+      "article": "Ousmane Diop (basketball)",
+      "label": "Ousmane Diop",
+      "qid": "Q56248215",
+      "topRev": 1393178180,
+      "more": false,
+      "lead": "File:Ousmane Diop (basketball) 6 Olimpia Milano EuroLeague 20261218 (3) (cropped).JPG",
+      "timeline": [
+        {
+          "file": "File:Ousmane Diop (basketball) 6 Olimpia Milano EuroLeague 20261218 (3) (cropped).JPG",
+          "rev": 1393178180,
+          "ts": "2026-12-24T21:03:14Z",
+          "user": "Zafer"
+        },
+        {
+          "file": "File:Ousmane Diop (basketball) 6 Olimpia Milano EuroLeague 20261218 (4).JPG",
+          "rev": 1393143809,
+          "ts": "2026-12-24T15:17:27Z",
+          "user": "ArnauC37"
+        },
+        {
+          "file": "File:Ousmane Diop.jpg",
+          "rev": 1385812637,
+          "ts": "2026-11-15T09:16:32Z",
+          "user": "ZackBot"
+        }
+      ]
+    },
+    {
+      "lang": "en",
+      "article": "Pedro Martínez (basketball)",
+      "label": "Pedro Martínez",
+      "qid": "Q638473",
+      "topRev": 1393161392,
+      "more": false,
+      "lead": "File:Pedro Martínez Sánchez Real Madrid Baloncesto Euroleague 20261118 (1) (cropped).JPG",
+      "timeline": [
+        {
+          "file": "File:Pedro Martínez Sánchez Real Madrid Baloncesto Euroleague 20261118 (1) (cropped).JPG",
+          "rev": 1393161392,
+          "ts": "2026-12-24T18:13:32Z",
+          "user": "Zafer"
+        },
+        {
+          "file": "File:Pedro Martínez Sánchez Valencia Basket Euroleague 20260116 (7) (cropped).jpg",
+          "rev": 1388040041,
+          "ts": "2026-11-26T11:33:14Z",
+          "user": "LionmerterTHE"
+        },
+        {
+          "file": "File:Pedro Martínez (53070628953).jpg",
+          "rev": 1350345855,
+          "ts": "2026-04-21T11:48:38Z",
+          "user": "~2026-24135-30"
+        }
+      ]
+    },
+    {
+      "lang": "es",
+      "article": "Saulius Račys",
+      "label": "Saulius Racys",
+      "qid": "Q135900114",
+      "topRev": 176886442,
+      "more": false,
+      "lead": "File:Saulius Račys 20261117 (1) (cropped).JPG",
+      "timeline": [
+        {
+          "file": "File:Saulius Račys 20261117 (1) (cropped).JPG",
+          "rev": null,
+          "ts": null,
+          "user": null
+        }
+      ]
+    },
+    {
+      "lang": "de",
+      "article": "Stefan Ivanović",
+      "label": "Stefan Ivanović",
+      "qid": "Q109046884",
+      "topRev": 273356233,
+      "more": false,
+      "lead": "File:Stefan Ivanović BC Roma Eurocup 20260930 (1) (cropped).JPG",
+      "timeline": [
+        {
+          "file": "File:Stefan Ivanović BC Roma Eurocup 20260930 (1) (cropped).JPG",
+          "rev": null,
+          "ts": null,
+          "user": null
+        }
+      ]
+    },
+    {
+      "lang": "en",
+      "article": "Stefano Tonut",
+      "label": "Stefano Tonut",
+      "qid": "Q13710204",
+      "topRev": 1393178893,
+      "more": false,
+      "lead": "File:Stefano Tonut 7 Olimpia Milano EuroLeague 20261218 (2) (cropped).JPG",
+      "timeline": [
+        {
+          "file": "File:Stefano Tonut 7 Olimpia Milano EuroLeague 20261218 (2) (cropped).JPG",
+          "rev": 1393178893,
+          "ts": "2026-12-24T21:10:02Z",
+          "user": "Zafer"
+        },
+        {
+          "file": "File:Stefano Tonut 7 Olimpia Milan Euroleague 20260320 (1).jpg",
+          "rev": 1392229715,
+          "ts": "2026-12-18T13:15:06Z",
+          "user": "~2026-65780-12"
+        },
+        {
+          "file": "File:2023-10-26 ALBA Berlin Berlin gegen Pallacanestro Olimpia Milano (EuroLeague 2023-24) by Sandro Halank–022.jpg",
+          "rev": 1387801401,
+          "ts": "2026-11-25T14:35:14Z",
+          "user": "~2026-59630-42"
+        }
+      ]
+    },
+    {
+      "lang": "en",
+      "article": "Vanja Marinković",
+      "label": "Vanja Marinković",
+      "qid": "Q18010510",
+      "topRev": 1393166247,
+      "more": false,
+      "lead": "File:Vanja Marinković 9 KK Partizan Euroleague 20261215 (9) (cropped).JPG",
+      "timeline": [
+        {
+          "file": "File:Vanja Marinković 9 KK Partizan Euroleague 20261215 (9) (cropped).JPG",
+          "rev": 1393166247,
+          "ts": "2026-12-24T19:03:42Z",
+          "user": "Zafer"
+        },
+        {
+          "file": "File:Vanja Marinković 9 KK Partizan EuroLeague 20241101 (4) (cropped).jpg",
+          "rev": 1385764050,
+          "ts": "2026-11-15T03:01:36Z",
+          "user": "ZackBot"
+        },
+        {
+          "file": "File:2023-01-05 ALBA Berlin gegen Baskonia Vitoria-Gasteiz (EuroLeague 2022-23) by Sandro Halank–008.jpg",
+          "rev": 1254334234,
+          "ts": "2024-10-30T14:13:28Z",
+          "user": "SporkBot"
+        }
+      ]
+    },
+    {
+      "lang": "en",
+      "article": "Vincent Collet",
+      "label": "Vincent Collet",
+      "qid": "Q3384120",
+      "topRev": 1393158958,
+      "more": false,
+      "lead": "File:Vincent Collet ASVEL Basket Euroleague 20261117 (2) (cropped).JPG",
+      "timeline": [
+        {
+          "file": "File:Vincent Collet ASVEL Basket Euroleague 20261117 (2) (cropped).JPG",
+          "rev": 1393158958,
+          "ts": "2026-12-24T17:51:23Z",
+          "user": "Zafer"
+        },
+        {
+          "file": "File:Vincent Collet par Claude Truong-Ngoc juin 2014.jpg",
+          "rev": 1386566545,
+          "ts": "2026-11-19T05:08:58Z",
+          "user": "GreenC bot"
+        },
+        {
+          "file": "File:VincentCollet2.jpg",
+          "rev": 588058582,
+          "ts": "2013-12-28T11:59:38Z",
+          "user": "AirWolf"
+        }
+      ]
+    },
+    {
+      "lang": "en",
+      "article": "Vladimir Micov",
+      "label": "Vladimir Micov",
+      "qid": "Q1648028",
+      "topRev": 1393167005,
+      "more": false,
+      "lead": "File:Vladimir Micov 20261215 (2) (cropped).JPG",
+      "timeline": [
+        {
+          "file": "File:Vladimir Micov 20261215 (2) (cropped).JPG",
+          "rev": 1393167005,
+          "ts": "2026-12-24T19:12:16Z",
+          "user": "Zafer"
+        },
+        {
+          "file": "File:Vladimir Micov 5 AX Armani Exchange Olimpia Milan 20171130 (cropped).jpg",
+          "rev": 1387093053,
+          "ts": "2026-11-22T13:23:09Z",
+          "user": "Zdremon"
+        },
+        {
+          "file": "File:gettyimages.jpg",
+          "rev": 617305676,
+          "ts": "2014-07-17T12:05:43Z",
+          "user": "Clutch B"
+        }
+      ]
+    },
+    {
+      "lang": "pl",
+      "article": "Wojciech Tomaszewski (koszykarz)",
+      "label": "Wojciech Tomaszewski",
+      "qid": "Q125747858",
+      "topRev": 80704181,
+      "more": false,
+      "lead": "File:Wojciech Tomaszewski (basketball) 5 Legia Warszawa (basketball) 20261118 (2) (cropped).JPG",
+      "timeline": [
+        {
+          "file": "File:Wojciech Tomaszewski (basketball) 5 Legia Warszawa (basketball) 20261118 (2) (cropped).JPG",
+          "rev": null,
+          "ts": null,
+          "user": null
+        }
+      ]
+    },
+    {
+      "lang": "pl",
+      "article": "Zachary Freemantle",
+      "label": "Zachary Freemantle",
+      "qid": "Q141620395",
+      "topRev": 81609024,
+      "more": false,
+      "lead": "File:Zachary Freemantle 32 Legia Warszawa (basketball) 20261118 (6) (cropped).JPG",
+      "timeline": [
+        {
+          "file": "File:Zachary Freemantle 32 Legia Warszawa (basketball) 20261118 (6) (cropped).JPG",
+          "rev": null,
+          "ts": null,
+          "user": null
+        }
+      ]
+    },
+    {
+      "lang": "de",
+      "article": "Georg Pöhle",
+      "label": "Georg Pöhle",
+      "qid": "Q80292079",
+      "topRev": 273328860,
+      "more": false,
+      "lead": "File:2026-12-23 Georg Pöhle by mroptimax.jpg",
+      "timeline": [
+        {
+          "file": "File:2026-12-23 Georg Pöhle by mroptimax.jpg",
+          "rev": null,
+          "ts": null,
+          "user": null
+        }
+      ]
+    },
+    {
+      "lang": "de",
+      "article": "Tobias Heinzelmann (Handballspieler)",
+      "label": "Tobias Heinzelmann",
+      "qid": "Q123421969",
+      "topRev": 273328867,
+      "more": false,
+      "lead": "File:2026-12-23 Tobias Heinzelmann by mroptimax.jpg",
+      "timeline": [
+        {
+          "file": "File:2026-12-23 Tobias Heinzelmann by mroptimax.jpg",
+          "rev": null,
+          "ts": null,
+          "user": null
+        }
+      ]
+    },
+    {
+      "lang": "de",
+      "article": "Yonatan Dayan",
+      "label": "Yonatan Dayan",
+      "qid": "Q107089819",
+      "topRev": 273400693,
+      "more": false,
+      "lead": "File:2026-12-23 Yonatan Dayan by mroptimax.jpg",
+      "timeline": [
+        {
+          "file": "File:2026-12-23 Yonatan Dayan by mroptimax.jpg",
+          "rev": null,
+          "ts": null,
+          "user": null
+        }
+      ]
+    },
+    {
+      "lang": "en",
+      "article": "Paweł Pawlikowski",
+      "label": "Paweł Pawlikowski",
+      "qid": "Q1377022",
+      "topRev": 1393464919,
+      "more": false,
+      "lead": "File:Paweł Pawlikowski at the 2026 Cannes Film Festival (cropped).jpg",
+      "timeline": [
+        {
+          "file": "File:Paweł Pawlikowski at the 2026 Cannes Film Festival (cropped).jpg",
+          "rev": 1393464919,
+          "ts": "2026-12-27T01:50:19Z",
+          "user": "Peixo2"
+        },
+        {
+          "file": "File:Paweł Pawlikowski at the 2026 Cannes Film Festival 1 (cropped).jpg",
+          "rev": 1393136012,
+          "ts": "2026-12-24T13:39:59Z",
+          "user": "Stevenson a"
+        },
+        {
+          "file": "File:Paweł Pawlikowski fot. Aleksandra Modrzejewska.jpg",
+          "rev": 1385194624,
+          "ts": "2026-11-12T08:29:39Z",
+          "user": "GreenC bot"
+        }
+      ]
+    },
+    {
+      "lang": "en",
+      "article": "Adam McArthur",
+      "label": "Adam McArthur",
+      "qid": "Q21155071",
+      "topRev": 1393019984,
+      "more": false,
+      "lead": "File:Adam Mcarthur GalaxyCon Columbus 12-6-2026 0043.JPG",
+      "timeline": [
+        {
+          "file": "File:Adam Mcarthur GalaxyCon Columbus 12-6-2026 0043.JPG",
+          "rev": 1393019984,
+          "ts": "2026-12-23T19:14:54Z",
+          "user": "~2026-66321-91"
+        },
+        {
+          "file": "File:Adam McArthur (55044934168).jpg",
+          "rev": 1391520588,
+          "ts": "2026-12-14T20:05:56Z",
+          "user": "~2026-65151-76"
+        },
+        {
+          "file": "File:Adam McArthur by Gage Skidmore.jpg",
+          "rev": 1333093200,
+          "ts": "2026-01-15T17:42:29Z",
+          "user": "Poopdecktheoverlord"
+        }
+      ]
+    },
+    {
+      "lang": "en",
+      "article": "Alyssa Wong",
+      "label": "Alyssa Wong",
+      "qid": "Q24702422",
+      "topRev": 1393008586,
+      "more": false,
+      "lead": "File:Alyssa Wong GalaxyCon Columbus 12-5-2026 0191.jpg",
+      "timeline": [
+        {
+          "file": "File:Alyssa Wong GalaxyCon Columbus 12-5-2026 0191.jpg",
+          "rev": 1393008586,
+          "ts": "2026-12-23T17:23:51Z",
+          "user": "Npgeek73"
+        }
+      ]
+    },
+    {
+      "lang": "en",
+      "article": "Ashley Miller (screenwriter)",
+      "label": "Ashley Miller",
+      "qid": "Q4805527",
+      "topRev": 1393008369,
+      "more": false,
+      "lead": "File:Ashley Miller GalaxyCon Columbus 12-4-2026 0013.JPG",
+      "timeline": [
+        {
+          "file": "File:Ashley Miller GalaxyCon Columbus 12-4-2026 0013.JPG",
+          "rev": 1393008369,
+          "ts": "2026-12-23T17:21:22Z",
+          "user": "Npgeek73"
+        },
+        {
+          "file": "File:Cartoon Barroom ft Ashley Miller and Sarah Natochenny.jpg",
+          "rev": 1390134185,
+          "ts": "2026-12-07T18:48:24Z",
+          "user": "GreenC bot"
+        },
+        {
+          "file": "File:Ashley E. Miller by Gage Skidmore.jpg",
+          "rev": 1266853831,
+          "ts": "2025-01-02T14:37:32Z",
+          "user": "Jibunno"
+        }
+      ]
+    },
+    {
+      "lang": "en",
+      "article": "Charlie Hunnam",
+      "label": "Charlie Hunnam",
+      "qid": "Q356294",
+      "topRev": 1393005056,
+      "more": false,
+      "lead": "File:Charlie Hunnam GalaxyCon Columbus 12-6-2026 0076.JPG",
+      "timeline": [
+        {
+          "file": "File:Charlie Hunnam GalaxyCon Columbus 12-6-2026 0076.JPG",
+          "rev": 1393005056,
+          "ts": "2026-12-23T16:50:08Z",
+          "user": "Npgeek73"
+        },
+        {
+          "file": "File:Charlie Hunnam (53619946303).jpg",
+          "rev": 1390221634,
+          "ts": "2026-12-08T03:48:51Z",
+          "user": "~2026-63954-48"
+        },
+        {
+          "file": "File:Charlie Hunnam Photo Op GalaxyCon Richmond 2024.jpg",
+          "rev": 1299139642,
+          "ts": "2025-07-06T19:50:49Z",
+          "user": "Citation bot"
+        }
+      ]
+    },
+    {
+      "lang": "en",
+      "article": "Dan Parent",
+      "label": "Dan Parent",
+      "qid": "Q5214165",
+      "topRev": 1393004588,
+      "more": false,
+      "lead": "File:Dan Parent GalaxyCon Columbus 12-5-2026 0171.jpg",
+      "timeline": [
+        {
+          "file": "File:Dan Parent GalaxyCon Columbus 12-5-2026 0171.jpg",
+          "rev": 1393004588,
+          "ts": "2026-12-23T16:46:11Z",
+          "user": "Npgeek73"
+        },
+        {
+          "file": "File:Dan Parent by Gage Skidmore.jpg",
+          "rev": 1387141483,
+          "ts": "2026-11-22T19:26:03Z",
+          "user": "ZackBot"
+        },
+        {
+          "file": "File:Dan parent.png",
+          "rev": 1115870369,
+          "ts": "2022-10-13T16:56:25Z",
+          "user": "Bruce1ee"
+        }
+      ]
+    },
+    {
+      "lang": "en",
+      "article": "Dan Povenmire",
+      "label": "Dan Povenmire",
+      "qid": "Q935609",
+      "topRev": 1392945208,
+      "more": false,
+      "lead": "File:Dan Povenmire GalaxyCon Columbus 12-5-2026 0005.JPG",
+      "timeline": [
+        {
+          "file": "File:Dan Povenmire GalaxyCon Columbus 12-5-2026 0005.JPG",
+          "rev": 1392945208,
+          "ts": "2026-12-23T04:28:15Z",
+          "user": "PaulLim11"
+        },
+        {
+          "file": "File:Dan Povenmire 2020 (cropped).jpg",
+          "rev": 1392636380,
+          "ts": "2026-12-21T04:24:59Z",
+          "user": "Magical Golden Whip"
+        },
+        {
+          "file": "File:Dan Povenmire in 2025.jpg",
+          "rev": 1386368462,
+          "ts": "2026-11-18T04:24:51Z",
+          "user": "Marios pc"
+        }
+      ]
+    },
+    {
+      "lang": "en",
+      "article": "David Labrava",
+      "label": "David LaBrava",
+      "qid": "Q545831",
+      "topRev": 1393004350,
+      "more": false,
+      "lead": "File:David Labrava GalaxyCon Columbus 12-6-2026 0071.JPG",
+      "timeline": [
+        {
+          "file": "File:David Labrava GalaxyCon Columbus 12-6-2026 0071.JPG",
+          "rev": 1393004350,
+          "ts": "2026-12-23T16:44:22Z",
+          "user": "Npgeek73"
+        },
+        {
+          "file": "File:David Labrava Sons of Anarchy FX Premiere September 2014 (cropped).jpg",
+          "rev": 1387073989,
+          "ts": "2026-11-22T09:43:32Z",
+          "user": "PickleG13"
+        },
+        {
+          "file": "File:David Labrava SDCC 2014.jpg",
+          "rev": 1053298463,
+          "ts": "2021-11-03T02:54:00Z",
+          "user": "SchreiberBike"
+        }
+      ]
+    },
+    {
+      "lang": "en",
+      "article": "Dee Bradley Baker",
+      "label": "Dee Bradley Baker",
+      "qid": "Q837676",
+      "topRev": 1393003942,
+      "more": false,
+      "lead": "File:Dee Bradley Baker GalaxyCon Columbus 12-5-20260016.JPG",
+      "timeline": [
+        {
+          "file": "File:Dee Bradley Baker GalaxyCon Columbus 12-5-20260016.JPG",
+          "rev": 1393003942,
+          "ts": "2026-12-23T16:40:43Z",
+          "user": "Npgeek73"
+        },
+        {
+          "file": "File:Dee Bradley Baker by Gage Skidmore 2.jpg",
+          "rev": 1387384811,
+          "ts": "2026-11-23T18:55:51Z",
+          "user": "GreenC bot"
+        },
+        {
+          "file": "File:Dee Bradley Baker by Gage Skidmore.jpg",
+          "rev": 1226672226,
+          "ts": "2024-06-01T04:29:24Z",
+          "user": "Serial DSG J"
+        }
+      ]
+    },
+    {
+      "lang": "en",
+      "article": "Emily Hampshire",
+      "label": "Emily Hampshire",
+      "qid": "Q3052376",
+      "topRev": 1393653941,
+      "more": false,
+      "lead": "File:Emily Hampshire GalaxyCon Columbus 12-5-2026 0149.JPG",
+      "timeline": [
+        {
+          "file": "File:Emily Hampshire GalaxyCon Columbus 12-5-2026 0149.JPG",
+          "rev": 1393653941,
+          "ts": "2026-12-28T06:58:36Z",
+          "user": "~2026-57807-49"
+        },
+        {
+          "file": "File:Emily Hampshire 2024 Canadian Screen Awards.jpg",
+          "rev": 1392874225,
+          "ts": "2026-12-22T18:59:06Z",
+          "user": "Pre85"
+        },
+        {
+          "file": "File:Emily Hampshire at CFC ANNUAL BBQ 2012 (cropped2).jpg",
+          "rev": 1232568082,
+          "ts": "2024-07-04T11:57:11Z",
+          "user": "Tschach"
+        }
+      ]
+    },
+    {
+      "lang": "en",
+      "article": "Erik Knudsen",
+      "label": "Erik Knudsen",
+      "qid": "Q461300",
+      "topRev": 1393001676,
+      "more": false,
+      "lead": "File:Erik Knudsen GalaxyCon Columbus 12-5-2026 0201.jpg",
+      "timeline": [
+        {
+          "file": "File:Erik Knudsen GalaxyCon Columbus 12-5-2026 0201.jpg",
+          "rev": 1393001676,
+          "ts": "2026-12-23T16:18:38Z",
+          "user": "Npgeek73"
+        },
+        {
+          "file": "File:Erik Knudsen at FanExpo 2012-1.jpg",
+          "rev": 1384540362,
+          "ts": "2026-11-08T19:40:38Z",
+          "user": "Mustbeotherwise"
+        },
+        {
+          "file": "File:Erik Knudseon 2006.jpg",
+          "rev": 1384430417,
+          "ts": "2026-11-08T05:12:37Z",
+          "user": "Danielmatthewsbabymama"
+        }
+      ]
+    },
+    {
+      "lang": "en",
+      "article": "Fabien Frankel",
+      "label": "Fabien Frankel",
+      "qid": "Q64875657",
+      "topRev": 1393001373,
+      "more": false,
+      "lead": "File:Fabien Frankel GalaxyCon Columbus 12-5-2026 0089.JPG",
+      "timeline": [
+        {
+          "file": "File:Fabien Frankel GalaxyCon Columbus 12-5-2026 0089.JPG",
+          "rev": 1393001373,
+          "ts": "2026-12-23T16:15:45Z",
+          "user": "Npgeek73"
+        },
+        {
+          "file": "File:Fabien Frankel HOTD Premiere Series 3.jpg",
+          "rev": 1381334022,
+          "ts": "2026-10-21T18:17:12Z",
+          "user": "Sock"
+        },
+        {
+          "file": "File:Fabien Frankel at FYC 2024.jpg",
+          "rev": 1343939844,
+          "ts": "2026-03-17T08:56:52Z",
+          "user": "Ammobaba2"
+        }
+      ]
+    },
+    {
+      "lang": "en",
+      "article": "Francis Manapul",
+      "label": "Francis Manapul",
+      "qid": "Q3081574",
+      "topRev": 1393001036,
+      "more": false,
+      "lead": "File:Francis Manapul GalaxyCon Columbus 12-5-2026 0178.jpg",
+      "timeline": [
+        {
+          "file": "File:Francis Manapul GalaxyCon Columbus 12-5-2026 0178.jpg",
+          "rev": 1393001036,
+          "ts": "2026-12-23T16:12:08Z",
+          "user": "Npgeek73"
+        },
+        {
+          "file": "File:10.10.10FrancisManapulByLuigiNovi1.jpg",
+          "rev": 1387145048,
+          "ts": "2026-11-22T19:44:18Z",
+          "user": "ZackBot"
+        },
+        {
+          "file": "File:Francis Manapul.JPG",
+          "rev": 385899714,
+          "ts": "2010-09-20T12:21:00Z",
+          "user": "Yobot"
+        }
+      ]
+    },
+    {
+      "lang": "en",
+      "article": "Joseph Mazzello",
+      "label": "Joseph Mazzello",
+      "qid": "Q447872",
+      "topRev": 1393000441,
+      "more": false,
+      "lead": "File:Joseph Mazzello GalaxyCon Columbus 12-5-2026 0076.JPG",
+      "timeline": [
+        {
+          "file": "File:Joseph Mazzello GalaxyCon Columbus 12-5-2026 0076.JPG",
+          "rev": 1393000441,
+          "ts": "2026-12-23T16:06:17Z",
+          "user": "Npgeek73"
+        },
+        {
+          "file": "File:Joseph Mazzello Photo Op GalaxyCon Raleigh 2025.jpg",
+          "rev": 1391773691,
+          "ts": "2026-12-15T23:41:00Z",
+          "user": "~2026-65374-94"
+        },
+        {
+          "file": "File:Joseph Mazzello 2010 (cropped).jpg",
+          "rev": 1261576968,
+          "ts": "2024-12-06T20:43:44Z",
+          "user": "All Hallow's Wraith"
+        }
+      ]
+    },
+    {
+      "lang": "en",
+      "article": "Mark A. Altman",
+      "label": "Mark A. Altman",
+      "qid": "Q6766439",
+      "topRev": 1393000248,
+      "more": false,
+      "lead": "File:Mark A. Altman GalaxyCon Columbus 12-4-2026 0036.JPG",
+      "timeline": [
+        {
+          "file": "File:Mark A. Altman GalaxyCon Columbus 12-4-2026 0036.JPG",
+          "rev": 1393000248,
+          "ts": "2026-12-23T16:04:08Z",
+          "user": "Npgeek73"
+        },
+        {
+          "file": "File:Mark A. Altman by Gage Skidmore.jpg",
+          "rev": 1379787635,
+          "ts": "2026-10-11T23:20:17Z",
+          "user": "PrimeBOT"
+        }
+      ]
+    },
+    {
+      "lang": "en",
+      "article": "Nico Tortorella",
+      "label": "Nico Tortorella",
+      "qid": "Q185679",
+      "topRev": 1393307527,
+      "more": true,
+      "lead": "File:Nico Tortorella GalaxyCon Columbus 12-5-2026 0204.jpg",
+      "timeline": [
+        {
+          "file": "File:Nico Tortorella GalaxyCon Columbus 12-5-2026 0204.jpg",
+          "rev": 1393307527,
+          "ts": "2026-12-25T21:55:06Z",
+          "user": "~2026-61239-30"
+        },
+        {
+          "file": "File:Nico Tortoella.jpg",
+          "rev": 1292310306,
+          "ts": "2025-05-26T08:59:03Z",
+          "user": "AadamK"
+        }
+      ]
+    },
+    {
+      "lang": "en",
+      "article": "Nolan North",
+      "label": "Nolan North",
+      "qid": "Q1147104",
+      "topRev": 1392999769,
+      "more": false,
+      "lead": "File:Nolan North GalaxyCon Columbus 12-6-2026 0098.JPG",
+      "timeline": [
+        {
+          "file": "File:Nolan North GalaxyCon Columbus 12-6-2026 0098.JPG",
+          "rev": 1392999769,
+          "ts": "2026-12-23T15:58:36Z",
+          "user": "Npgeek73"
+        },
+        {
+          "file": "File:Nolan North (55036616003).jpg",
+          "rev": 1392273397,
+          "ts": "2026-12-18T19:52:01Z",
+          "user": "Tt2460"
+        },
+        {
+          "file": "File:Nolan North SDCC 2019 (48378567156) (cropped).jpg",
+          "rev": 1358019806,
+          "ts": "2026-06-06T02:04:07Z",
+          "user": "~2026-33471-06"
+        }
+      ]
+    },
+    {
+      "lang": "en",
+      "article": "Patrick Warburton",
+      "label": "Patrick Warburton",
+      "qid": "Q343564",
+      "topRev": 1392999400,
+      "more": false,
+      "lead": "File:Patrick Warburton GalaxyCon Columbus 12-5-2026 0208.jpg",
+      "timeline": [
+        {
+          "file": "File:Patrick Warburton GalaxyCon Columbus 12-5-2026 0208.jpg",
+          "rev": 1392999400,
+          "ts": "2026-12-23T15:54:17Z",
+          "user": "Npgeek73"
+        },
+        {
+          "file": "File:Patrick Warburton (53630834707).jpg",
+          "rev": 1388368643,
+          "ts": "2026-11-27T21:58:27Z",
+          "user": "GreenC bot"
+        },
+        {
+          "file": "File:Patrick Warburton Photo Op GalaxyCon Richmond 2024.jpg",
+          "rev": 1307483559,
+          "ts": "2025-08-23T22:35:57Z",
+          "user": "SNUGGUMS"
+        }
+      ]
+    },
+    {
+      "lang": "en",
+      "article": "Ron Perlman",
+      "label": "Ron Perlman",
+      "qid": "Q220698",
+      "topRev": 1393337659,
+      "more": true,
+      "lead": "File:Ron Perlman GalaxyCon Columbus 12-6-2026 0060.JPG",
+      "timeline": [
+        {
+          "file": "File:Ron Perlman GalaxyCon Columbus 12-6-2026 0060.JPG",
+          "rev": 1393337659,
+          "ts": "2026-12-26T03:55:48Z",
+          "user": "Katal003"
+        },
+        {
+          "file": "File:Ron Perlman 2022 (cropped).jpg",
+          "rev": 1392744864,
+          "ts": "2026-12-21T21:55:53Z",
+          "user": "~2026-66144-79"
+        }
+      ]
+    },
+    {
+      "lang": "en",
+      "article": "Stephen Amell",
+      "label": "Stephen Amell",
+      "qid": "Q616960",
+      "topRev": 1393604821,
+      "more": false,
+      "lead": "File:Stephen Amell GalaxyCon Columbus 12-5-2026 0106.JPG",
+      "timeline": [
+        {
+          "file": "File:Stephen Amell GalaxyCon Columbus 12-5-2026 0106.JPG",
+          "rev": 1393604821,
+          "ts": "2026-12-27T22:58:26Z",
+          "user": "PRRfan"
+        },
+        {
+          "file": "File:Stephen Amell (52773145678).jpg",
+          "rev": 1388378312,
+          "ts": "2026-11-27T23:01:47Z",
+          "user": "GreenC bot"
+        },
+        {
+          "file": "File:Stephen Amell, HVFFL London 2017.jpg",
+          "rev": 1275283766,
+          "ts": "2025-02-12T03:09:53Z",
+          "user": "Halaena Rheeys"
+        }
+      ]
+    },
+    {
+      "lang": "en",
+      "article": "Tom DeFalco",
+      "label": "Tom DeFalco",
+      "qid": "Q703897",
+      "topRev": 1392994729,
+      "more": true,
+      "lead": "File:Tom DeFalco GalaxyCon Columbus 12-6-2026 0170.jpg",
+      "timeline": [
+        {
+          "file": "File:Tom DeFalco GalaxyCon Columbus 12-6-2026 0170.jpg",
+          "rev": 1392994729,
+          "ts": "2026-12-23T15:05:17Z",
+          "user": "Npgeek73"
+        },
+        {
+          "file": "File:10.10.10TomDeFalcoByLuigiNovi.jpg",
+          "rev": 1387133804,
+          "ts": "2026-11-22T18:42:09Z",
+          "user": "ZackBot"
+        }
+      ]
+    },
+    {
+      "lang": "en",
+      "article": "Tommy Flanagan (actor)",
+      "label": "Tommy Flanagan",
+      "qid": "Q134133",
+      "topRev": 1392995572,
+      "more": false,
+      "lead": "File:Tommy Flanagan GalaxyCon Columbus 12-6-2026 0063.JPG",
+      "timeline": [
+        {
+          "file": "File:Tommy Flanagan GalaxyCon Columbus 12-6-2026 0063.JPG",
+          "rev": 1392995572,
+          "ts": "2026-12-23T15:14:43Z",
+          "user": "Npgeek73"
+        },
+        {
+          "file": "File:Tommy Flanagan by Gage Skidmore.jpg",
+          "rev": 1387937709,
+          "ts": "2026-11-26T02:33:08Z",
+          "user": "GreenC bot"
+        },
+        {
+          "file": "File:Flanagan by Gage Skidmore.jpg",
+          "rev": 1077719317,
+          "ts": "2022-03-17T21:14:11Z",
+          "user": "108.21.74.74"
+        }
+      ]
+    },
+    {
+      "lang": "en",
+      "article": "Andrea Guasch",
+      "label": "Andrea Guasch",
+      "qid": "Q459320",
+      "topRev": 1392725755,
+      "more": false,
+      "lead": "File:Málaga Film Festival 2026 - Andrea Guasch - 1 (cropped).jpg",
+      "timeline": [
+        {
+          "file": "File:Málaga Film Festival 2026 - Andrea Guasch - 1 (cropped).jpg",
+          "rev": 1392725755,
+          "ts": "2026-12-21T19:21:44Z",
+          "user": "Asqueladd"
+        },
+        {
+          "file": "File:Andrea Guasch.webp",
+          "rev": 1311929758,
+          "ts": "2025-09-17T18:04:48Z",
+          "user": "Tassedethe"
+        },
+        {
+          "file": "File:Andrea-guasch-galeria-5.jpg",
+          "rev": 1277777073,
+          "ts": "2025-02-26T17:22:57Z",
+          "user": "Onatic"
+        }
+      ]
+    },
+    {
+      "lang": "en",
+      "article": "Clara Alvarado",
+      "label": "Clara Alvarado",
+      "qid": "Q21069270",
+      "topRev": 1392932276,
+      "more": false,
+      "lead": "File:Málaga Film Festival 2026 - Clara Alvarado - 1 (cropped).jpg",
+      "timeline": [
+        {
+          "file": "File:Málaga Film Festival 2026 - Clara Alvarado - 1 (cropped).jpg",
+          "rev": 1392932276,
+          "ts": "2026-12-23T02:30:50Z",
+          "user": "Asqueladd"
+        },
+        {
+          "file": "File:CA-LBV 08.jpg",
+          "rev": 1371066630,
+          "ts": "2026-08-24T11:20:10Z",
+          "user": "Jevansen"
+        }
+      ]
+    },
+    {
+      "lang": "ca",
+      "article": "Isa Calderón",
+      "label": "Isa Calderón",
+      "qid": "Q103959753",
+      "topRev": 39411422,
+      "more": false,
+      "lead": "File:Málaga Film Festival 2026 - Isa Calderón - 1 (cropped).jpg",
+      "timeline": [
+        {
+          "file": "File:Málaga Film Festival 2026 - Isa Calderón - 1 (cropped).jpg",
+          "rev": null,
+          "ts": null,
+          "user": null
+        }
+      ]
+    },
+    {
+      "lang": "en",
+      "article": "Iván Luengo",
+      "label": "Iván Luengo",
+      "qid": "Q20666976",
+      "topRev": 1393027779,
+      "more": false,
+      "lead": "File:Málaga Film Festival 2026 - Iván Luengo - 1 (cropped).jpg",
+      "timeline": [
+        {
+          "file": "File:Málaga Film Festival 2026 - Iván Luengo - 1 (cropped).jpg",
+          "rev": 1393027779,
+          "ts": "2026-12-23T20:26:19Z",
+          "user": "Asqueladd"
+        }
+      ]
+    },
+    {
+      "lang": "uk",
+      "article": "Мафальда Карбонелл",
+      "label": "Mafalda Carbonell",
+      "qid": "Q96970606",
+      "topRev": 45149059,
+      "more": false,
+      "lead": "File:Málaga Film Festival 2026 - Mafalda Carbonell - 1 (cropped).jpg",
+      "timeline": [
+        {
+          "file": "File:Málaga Film Festival 2026 - Mafalda Carbonell - 1 (cropped).jpg",
+          "rev": null,
+          "ts": null,
+          "user": null
+        }
+      ]
+    },
+    {
+      "lang": "es",
+      "article": "Manuel Francisco Reina",
+      "label": "Manuel Francisco Reina",
+      "qid": "Q5993014",
+      "topRev": 172338188,
+      "more": false,
+      "lead": "File:Málaga Film Festival 2026 - Manuel Francisco Reina - 1 (cropped).jpg",
+      "timeline": [
+        {
+          "file": "File:Málaga Film Festival 2026 - Manuel Francisco Reina - 1 (cropped).jpg",
+          "rev": null,
+          "ts": null,
+          "user": null
+        }
+      ]
+    },
+    {
+      "lang": "es",
+      "article": "Valeria Camporesi",
+      "label": "Valeria Camporesi",
+      "qid": "Q29138949",
+      "topRev": 164338848,
+      "more": false,
+      "lead": "File:Málaga Film Festival 2026 - Valeria Camporesi - 1 (cropped).jpg",
+      "timeline": [
+        {
+          "file": "File:Málaga Film Festival 2026 - Valeria Camporesi - 1 (cropped).jpg",
+          "rev": null,
+          "ts": null,
+          "user": null
+        }
+      ]
+    },
+    {
+      "lang": "en",
+      "article": "Brice Sensabaugh",
+      "label": "Brice Sensabaugh",
+      "qid": "Q116258755",
+      "topRev": 1388656765,
+      "more": false,
+      "lead": "File:BRICE SENSABAUGH raises the ball for a one-handed shot against the LA Clippers, November 17, 2026.jpg",
+      "timeline": [
+        {
+          "file": "File:BRICE SENSABAUGH raises the ball for a one-handed shot against the LA Clippers, November 17, 2026.jpg",
+          "rev": 1388656765,
+          "ts": "2026-11-29T06:58:06Z",
+          "user": "Lowkeypedia"
+        },
+        {
+          "file": "File:Brice Sensabaugh (cropped).jpg",
+          "rev": 1386394096,
+          "ts": "2026-11-18T07:40:50Z",
+          "user": "Nintendoswitchfan"
+        }
+      ]
+    },
+    {
+      "lang": "en",
+      "article": "Darryn Peterson",
+      "label": "Darryn Peterson",
+      "qid": "Q122973705",
+      "topRev": 1391177808,
+      "more": false,
+      "lead": "File:DARRYN PETERSON sets up for a shot against the LA Clippers, November 17, 2026.jpg",
+      "timeline": [
+        {
+          "file": "File:DARRYN PETERSON sets up for a shot against the LA Clippers, November 17, 2026.jpg",
+          "rev": 1391177808,
+          "ts": "2026-12-12T20:54:35Z",
+          "user": "Rikster2"
+        },
+        {
+          "file": "File:7th grade Darryn peterson AAU game full body.jpg",
+          "rev": 1385675656,
+          "ts": "2026-11-14T17:22:50Z",
+          "user": "Nintendoswitchfan"
+        },
+        {
+          "file": "File:7th grade Darryn peterson AAU game headshot.jpg",
+          "rev": 1364190803,
+          "ts": "2026-07-15T02:01:07Z",
+          "user": "Bobz94"
+        }
+      ]
+    },
+    {
+      "lang": "en",
+      "article": "Keyonte George",
+      "label": "Keyonte George",
+      "qid": "Q108576613",
+      "topRev": 1393647274,
+      "more": false,
+      "lead": "File:KEYONTE GEORGE sets up for a shot against the LA Clippers, November 17, 2026 (cropped).jpg",
+      "timeline": [
+        {
+          "file": "File:KEYONTE GEORGE sets up for a shot against the LA Clippers, November 17, 2026 (cropped).jpg",
+          "rev": 1393647274,
+          "ts": "2026-12-28T05:56:11Z",
+          "user": "Hsnkn"
+        },
+        {
+          "file": "File:Keyonte George Jan 14 2026.jpg",
+          "rev": 1385810079,
+          "ts": "2026-11-15T08:51:40Z",
+          "user": "ZackBot"
+        },
+        {
+          "file": "File:Keyonte George 1.jpg",
+          "rev": 1231227921,
+          "ts": "2024-06-27T05:22:47Z",
+          "user": "1meyyy"
+        }
+      ]
+    },
+    {
+      "lang": "en",
+      "article": "Kobe Sanders",
+      "label": "Kobe Sanders",
+      "qid": "Q106818762",
+      "topRev": 1388657363,
+      "more": false,
+      "lead": "File:KOBE SANDERS gathers the ball against the Utah Jazz, November 2026.jpg",
+      "timeline": [
+        {
+          "file": "File:KOBE SANDERS gathers the ball against the Utah Jazz, November 2026.jpg",
+          "rev": 1388657363,
+          "ts": "2026-11-29T07:03:53Z",
+          "user": "Lowkeypedia"
+        },
+        {
+          "file": "File:Kobesandersoceanside (cropped).jpg",
+          "rev": 1379938853,
+          "ts": "2026-10-12T20:29:41Z",
+          "user": "Red Director"
+        }
+      ]
+    },
+    {
+      "lang": "en",
+      "article": "Kris Dunn",
+      "label": "Kris Dunn",
+      "qid": "Q6437162",
+      "topRev": 1393000251,
+      "more": false,
+      "lead": "File:KRIS DUNN dribbles across midcourt against the Utah Jazz, November 17, 2026.jpg",
+      "timeline": [
+        {
+          "file": "File:KRIS DUNN dribbles across midcourt against the Utah Jazz, November 17, 2026.jpg",
+          "rev": 1393000251,
+          "ts": "2026-12-23T16:04:09Z",
+          "user": "CalDoesIt"
+        },
+        {
+          "file": "File:Kris Dunn.jpg",
+          "rev": 1387057372,
+          "ts": "2026-11-22T06:03:51Z",
+          "user": "GreenC bot"
+        },
+        {
+          "file": "File:Kris Dunn Chicago Bulls 2020 (cropped).jpg",
+          "rev": 1077149874,
+          "ts": "2022-03-14T19:25:35Z",
+          "user": "Mandomanny313"
+        }
+      ]
+    },
+    {
+      "lang": "en",
+      "article": "Max Strus",
+      "label": "Max Strus",
+      "qid": "Q65952023",
+      "topRev": 1393647587,
+      "more": false,
+      "lead": "File:MAX STRUS shoots over SVI MYKHAILIUK, November 2026 (cropped).jpg",
+      "timeline": [
+        {
+          "file": "File:MAX STRUS shoots over SVI MYKHAILIUK, November 2026 (cropped).jpg",
+          "rev": 1393647587,
+          "ts": "2026-12-28T05:58:40Z",
+          "user": "Hsnkn"
+        },
+        {
+          "file": "File:Max Strus - 53368732580 (cropped).jpg",
+          "rev": 1392392452,
+          "ts": "2026-12-19T15:15:59Z",
+          "user": "Fixer88"
+        },
+        {
+          "file": "File:Max Strus at 2023 Miami Heat Family Festival (cropped).jpg",
+          "rev": 1353371190,
+          "ts": "2026-05-09T22:04:15Z",
+          "user": "~2026-27503-96"
+        }
+      ]
+    },
+    {
+      "lang": "en",
+      "article": "Sviatoslav Mykhailiuk",
+      "label": "Sviatoslav Mykhailiuk",
+      "qid": "Q14901752",
+      "topRev": 1388657121,
+      "more": true,
+      "lead": "File:SVI MYKHAILIUK brings the ball upcourt against the LA Clippers, November 17, 2026.jpg",
+      "timeline": [
+        {
+          "file": "File:SVI MYKHAILIUK brings the ball upcourt against the LA Clippers, November 17, 2026.jpg",
+          "rev": 1388657121,
+          "ts": "2026-11-29T07:01:23Z",
+          "user": "Lowkeypedia"
+        },
+        {
+          "file": "File:Sviatoslav Mykhailiuk Kansas (cropped).jpg",
+          "rev": 1387482285,
+          "ts": "2026-11-24T03:35:47Z",
+          "user": "~2026-61891-61"
+        }
+      ]
     }
   ],
   "depth": 4,
   "bg": {
     "lastFull": "2026-12-01T19:59:15.532Z",
-    "lastRun": "2026-12-21T10:42:12.052Z",
+    "lastRun": "2026-12-28T11:37:34.802Z",
     "lastMode": "new"
   }
 }
