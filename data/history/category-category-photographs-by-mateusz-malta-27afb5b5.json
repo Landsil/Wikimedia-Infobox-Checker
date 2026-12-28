@@ -2,16 +2,16 @@
   "schema": 1,
   "algoVersion": 3,
   "identity": "category|Category:Photographs by Mateusz Malta",
-  "asOf": "2026-12-21T10:29:58.829Z",
+  "asOf": "2026-12-28T11:24:41.559Z",
   "input": {
     "type": "category",
     "title": "Category:Photographs by Mateusz Malta"
   },
   "type": "category",
   "count": 3,
-  "addedThrough": "2026-12-20T23:54:19Z",
+  "addedThrough": "2026-12-23T02:52:37Z",
   "uncapped": true,
-  "scanned": 342,
+  "scanned": 343,
   "pending": [],
   "done": [
     "en:Alasdair Beckett-King",
@@ -486,7 +486,7 @@
       "qid": "Q235772",
       "topRev": 1375333206,
       "more": false,
-      "lead": "File:Keisha Buchanan at SXSW London 2026.jpg",
+      "lead": "File:Keisha Buchanan at SXSW London 2026 (cropped).jpg",
       "timeline": [
         {
           "file": "File:Keisha Buchanan at SXSW London 2026.jpg",
@@ -1810,7 +1810,7 @@
   "depth": 1,
   "bg": {
     "lastFull": "2026-12-01T19:06:00.102Z",
-    "lastRun": "2026-12-21T10:29:58.829Z",
+    "lastRun": "2026-12-28T11:24:41.559Z",
     "lastMode": "new"
   }
 }
