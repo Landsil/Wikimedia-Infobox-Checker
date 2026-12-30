@@ -1,14 +1,14 @@
 {
-  "release": "tv-1.2.3_fd-20260311_ie-20230426_fl-20230503_pl-20230427",
-  "generated": "2026-12-03T05:31:07.897Z",
+  "release": "tv-1.4.0_fd-20260311_ie-20230426_fl-20230503_pl-20230427",
+  "generated": "2026-12-30T13:05:48.945Z",
   "min_age_days": 14,
   "runtime": {
     "package": "@mediapipe/tasks-vision",
-    "version": "1.2.3",
-    "published": "2026-11-11T22:49:09.236Z",
+    "version": "1.4.0",
+    "published": "2026-12-11T21:49:41.737Z",
     "explicit": false,
-    "tarball": "https://registry.npmjs.org/@mediapipe/tasks-vision/-/tasks-vision-1.2.3.tgz",
-    "integrity": "sha512-sxJyfhbN+EamexhaaCmUlw7v8vWWMum7VDsORe6d4c8Dk/xlI4qiIgoSw9cE9hpvYhVRRVLIA8y605FbqWkNeQ=="
+    "tarball": "https://registry.npmjs.org/@mediapipe/tasks-vision/-/tasks-vision-1.4.0.tgz",
+    "integrity": "sha512-XWynWyK9Zv9b7EjFt9gIRLe9GYUubpi0r7y8Tsr/4uoharaPxG1SpntU8l0XT47QenylzuvXnjQBzgnuAamc/g=="
   },
   "models": {
     "face_detector_full_range": {
@@ -33,53 +33,53 @@
     }
   },
   "license": "Apache-2.0",
-  "total_bytes": 29896128,
+  "total_bytes": 29985886,
   "files": [
     {
       "name": "vision_bundle.mjs",
-      "path": "vendor/mediapipe/tv-1.2.3_fd-20260311_ie-20230426_fl-20230503_pl-20230427/vision_bundle.mjs",
-      "bytes": 155990,
-      "sha256": "fb0c02c296f44ce0cc324ba16bd646d8773eb4a7847db4019cc4d0430db7a9b5",
-      "source": "https://www.npmjs.com/package/@mediapipe/tasks-vision/v/1.2.3 (vision_bundle.mjs)"
+      "path": "vendor/mediapipe/tv-1.4.0_fd-20260311_ie-20230426_fl-20230503_pl-20230427/vision_bundle.mjs",
+      "bytes": 156393,
+      "sha256": "17897aaa970254b67480e15e574a07eefff881b837e64e686e0b09ccd1db80e6",
+      "source": "https://www.npmjs.com/package/@mediapipe/tasks-vision/v/1.4.0 (vision_bundle.mjs)"
     },
     {
       "name": "vision_wasm_internal.js",
-      "path": "vendor/mediapipe/tv-1.2.3_fd-20260311_ie-20230426_fl-20230503_pl-20230427/vision_wasm_internal.js",
-      "bytes": 336624,
-      "sha256": "2aa5fd3fdd3d8208cd7587df0bb19fb6925c4ea16a76dd025aedc1f64d6a6309",
-      "source": "https://www.npmjs.com/package/@mediapipe/tasks-vision/v/1.2.3 (wasm/vision_wasm_internal.js)"
+      "path": "vendor/mediapipe/tv-1.4.0_fd-20260311_ie-20230426_fl-20230503_pl-20230427/vision_wasm_internal.js",
+      "bytes": 336883,
+      "sha256": "6923fb81cd329cc178bf6431810b075a5318ed82d4727ed0c14b99b4657159bb",
+      "source": "https://www.npmjs.com/package/@mediapipe/tasks-vision/v/1.4.0 (wasm/vision_wasm_internal.js)"
     },
     {
       "name": "vision_wasm_internal.wasm",
-      "path": "vendor/mediapipe/tv-1.2.3_fd-20260311_ie-20230426_fl-20230503_pl-20230427/vision_wasm_internal.wasm",
-      "bytes": 14665716,
-      "sha256": "225bc06c0f51a9cf31fea0e9e0b0243e9e01fb5ef332cc1a7fa6656dbdfdaabf",
-      "source": "https://www.npmjs.com/package/@mediapipe/tasks-vision/v/1.2.3 (wasm/vision_wasm_internal.wasm)"
+      "path": "vendor/mediapipe/tv-1.4.0_fd-20260311_ie-20230426_fl-20230503_pl-20230427/vision_wasm_internal.wasm",
+      "bytes": 14754812,
+      "sha256": "f576c8eb51efd419e700b13c5802cfb9df1d150e1ada442a73eb1194bb2683e3",
+      "source": "https://www.npmjs.com/package/@mediapipe/tasks-vision/v/1.4.0 (wasm/vision_wasm_internal.wasm)"
     },
     {
       "name": "blaze_face_full_range.tflite",
-      "path": "vendor/mediapipe/tv-1.2.3_fd-20260311_ie-20230426_fl-20230503_pl-20230427/blaze_face_full_range.tflite",
+      "path": "vendor/mediapipe/tv-1.4.0_fd-20260311_ie-20230426_fl-20230503_pl-20230427/blaze_face_full_range.tflite",
       "bytes": 1083786,
       "sha256": "3698b18f063835bc609069ef052228fbe86d9c9a6dc8dcb7c7c2d69aed2b181b",
       "source": "https://storage.googleapis.com/mediapipe-models/face_detector/blaze_face_full_range/float16/latest/blaze_face_full_range.tflite"
     },
     {
       "name": "mobilenet_v3_small.tflite",
-      "path": "vendor/mediapipe/tv-1.2.3_fd-20260311_ie-20230426_fl-20230503_pl-20230427/mobilenet_v3_small.tflite",
+      "path": "vendor/mediapipe/tv-1.4.0_fd-20260311_ie-20230426_fl-20230503_pl-20230427/mobilenet_v3_small.tflite",
       "bytes": 4117670,
       "sha256": "bbbb4c51a55a53905af1daec995ca1aae355046f8839bb8c9f5ce9271394bc40",
       "source": "https://storage.googleapis.com/mediapipe-models/image_embedder/mobilenet_v3_small/float32/latest/mobilenet_v3_small.tflite"
     },
     {
       "name": "face_landmarker.task",
-      "path": "vendor/mediapipe/tv-1.2.3_fd-20260311_ie-20230426_fl-20230503_pl-20230427/face_landmarker.task",
+      "path": "vendor/mediapipe/tv-1.4.0_fd-20260311_ie-20230426_fl-20230503_pl-20230427/face_landmarker.task",
       "bytes": 3758596,
       "sha256": "64184e229b263107bc2b804c6625db1341ff2bb731874b0bcc2fe6544e0bc9ff",
       "source": "https://storage.googleapis.com/mediapipe-models/face_landmarker/face_landmarker/float16/latest/face_landmarker.task"
     },
     {
       "name": "pose_landmarker_lite.task",
-      "path": "vendor/mediapipe/tv-1.2.3_fd-20260311_ie-20230426_fl-20230503_pl-20230427/pose_landmarker_lite.task",
+      "path": "vendor/mediapipe/tv-1.4.0_fd-20260311_ie-20230426_fl-20230503_pl-20230427/pose_landmarker_lite.task",
       "bytes": 5777746,
       "sha256": "59929e1d1ee95287735ddd833b19cf4ac46d29bc7afddbbf6753c459690d574a",
       "source": "https://storage.googleapis.com/mediapipe-models/pose_landmarker/pose_landmarker_lite/float16/latest/pose_landmarker_lite.task"
