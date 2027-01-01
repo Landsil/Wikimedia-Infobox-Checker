@@ -2,7 +2,7 @@
   "schema": 1,
   "algoVersion": 3,
   "identity": "category|Category:Photographs by Mateusz Malta",
-  "asOf": "2026-12-28T11:24:41.559Z",
+  "asOf": "2027-01-01T09:39:28.583Z",
   "input": {
     "type": "category",
     "title": "Category:Photographs by Mateusz Malta"
@@ -357,27 +357,28 @@
       "article": "Esther Perel",
       "label": "Esther Perel",
       "qid": "Q17388335",
-      "topRev": 1376901927,
+      "topRev": 1394252250,
       "more": false,
-      "lead": "File:Esther Perel at SXSW London 2026 (cropped).jpg",
+      "lead": "File:Esther Perel portrait at South by Southwest, 2026 - photographed by Jay Dixit - 04840.jpg",
+      "outside": true,
       "timeline": [
         {
-          "file": "File:Esther Perel at SXSW London 2026.jpg",
-          "rev": 1376901927,
-          "ts": "2026-09-26T21:56:05Z",
-          "user": "FlammableBot"
+          "file": "File:Esther Perel portrait at South by Southwest, 2026 - photographed by Jay Dixit - 04840.jpg",
+          "rev": 1394252250,
+          "ts": "2026-12-31T17:46:15Z",
+          "user": "Jaydixit"
+        },
+        {
+          "file": "File:Esther Perel at SXSW London 2026 (cropped).jpg",
+          "rev": 1393026565,
+          "ts": "2026-12-23T20:15:38Z",
+          "user": "Filmssssssssssss"
         },
         {
           "file": "File:Esther Perel 2017.jpg",
           "rev": 1357367709,
           "ts": "2026-06-02T06:20:43Z",
           "user": "Blainster"
-        },
-        {
-          "file": "File:Esther Perel in Boston 2017.jpg",
-          "rev": 916677224,
-          "ts": "2019-09-20T02:21:25Z",
-          "user": "Monkbot"
         }
       ]
     },
@@ -1809,8 +1810,8 @@
   ],
   "depth": 1,
   "bg": {
-    "lastFull": "2026-12-01T19:06:00.102Z",
-    "lastRun": "2026-12-28T11:24:41.559Z",
-    "lastMode": "new"
+    "lastFull": "2027-01-01T09:39:28.583Z",
+    "lastRun": "2027-01-01T09:39:28.583Z",
+    "lastMode": "full"
   }
 }
